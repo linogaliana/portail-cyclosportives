@@ -1,0 +1,3287 @@
+{
+  "source": "https://www.velo-cyclosport.com/agenda/cyclosportives-2027.html",
+  "genere_le": "2026-12-30",
+  "annee": 2027,
+  "epreuves": [
+    {
+      "id": 92360,
+      "nom": "Tour du Golfe by Maxxis",
+      "date": "2027-01-17",
+      "lieu": "La Croix-Valmer",
+      "dept_code": "83",
+      "dept_nom": "Var",
+      "region": "Provence-Alpes-Côte d'Azur",
+      "lat": 43.206521,
+      "lon": 6.568811,
+      "difficulte": 10.07,
+      "parcours": [
+        {
+          "km": 110,
+          "dplus": 1880
+        }
+      ],
+      "distance_max": 110,
+      "dplus_max": 1880,
+      "description": "Tour du Golfe by Maxxis Parcours de 110 km (1880 m D+)",
+      "site": "https://www.facebook.com/p/Tour-Du-Golfe-61567188754375/",
+      "url_source": "https://www.velo-cyclosport.com/agenda/index.php?var=92360&nav3=2"
+    },
+    {
+      "id": 92351,
+      "nom": "Plaimont Jean-Luc Garnier",
+      "date": "2027-02-14",
+      "lieu": "Ju-Belloc",
+      "dept_code": "32",
+      "dept_nom": "Gers",
+      "region": "Occitanie",
+      "lat": 43.583092,
+      "lon": 0.005446,
+      "difficulte": 6.12,
+      "parcours": [
+        {
+          "km": 90,
+          "dplus": 800
+        }
+      ],
+      "distance_max": 90,
+      "dplus_max": 800,
+      "description": "Plaimont Jean-Luc Garnier - 29° édition Parcours de 90 km (800 m D+)",
+      "site": "https://www.usp-cyclisme.com",
+      "url_source": "https://www.velo-cyclosport.com/agenda/index.php?var=92351&nav3=2"
+    },
+    {
+      "id": 92514,
+      "nom": "Le Tour de l'Hortus",
+      "date": "2027-02-21",
+      "lieu": "Valflaunès",
+      "dept_code": "34",
+      "dept_nom": "Hérault",
+      "region": "Occitanie",
+      "lat": 43.800175,
+      "lon": 3.874341,
+      "difficulte": 9.32,
+      "parcours": [
+        {
+          "km": 110,
+          "dplus": 1625
+        },
+        {
+          "km": 88,
+          "dplus": 1300
+        }
+      ],
+      "distance_max": 110,
+      "dplus_max": 1625,
+      "description": "Le Tour de l’Hortus Parcours de 110 km (1625 m D+) ou 88 km (1300 m D+). 5 ou 4 boucles à parcourir d’un circuit de 22 km",
+      "site": "https://www.montagnac-ac.com",
+      "url_source": "https://www.velo-cyclosport.com/agenda/index.php?var=92514&nav3=2"
+    },
+    {
+      "id": 92530,
+      "nom": "GFNY Cannes",
+      "date": "2027-03-07",
+      "lieu": "Cannes",
+      "dept_code": "06",
+      "dept_nom": "Alpes-Maritimes",
+      "region": "Provence-Alpes-Côte d'Azur",
+      "lat": 43.552847,
+      "lon": 7.017369,
+      "difficulte": 10.97,
+      "parcours": [
+        {
+          "km": 115,
+          "dplus": 2160
+        },
+        {
+          "km": 59,
+          "dplus": 1060
+        }
+      ],
+      "distance_max": 115,
+      "dplus_max": 2160,
+      "description": "GFNY Cannes - 6° édition Parcours de 115 km (2160 m D+), 59 km (1060 m D+)",
+      "site": "https://cannes.gfny.com/",
+      "url_source": "https://www.velo-cyclosport.com/agenda/index.php?var=92530&nav3=2"
+    },
+    {
+      "id": 92342,
+      "nom": "La Jacques Gouin",
+      "date": "2027-03-07",
+      "lieu": "Mennecy",
+      "dept_code": "91",
+      "dept_nom": "Essonne",
+      "region": "Île-de-France",
+      "lat": 48.559692,
+      "lon": 2.418928,
+      "difficulte": 7.16,
+      "parcours": [
+        {
+          "km": 115,
+          "dplus": 930
+        },
+        {
+          "km": 60,
+          "dplus": null
+        }
+      ],
+      "distance_max": 115,
+      "dplus_max": 930,
+      "description": "La Jacques Gouin - 30° édition Parcours de 115 km et 930 m D+ Egalement parcours randonnées de 60 km",
+      "site": "https://velostarorganisation.com/",
+      "url_source": "https://www.velo-cyclosport.com/agenda/index.php?var=92342&nav3=2"
+    },
+    {
+      "id": 92374,
+      "nom": "Les Héros",
+      "date": "2027-03-14",
+      "lieu": "Saint-Vulbas",
+      "dept_code": "01",
+      "dept_nom": "Ain",
+      "region": "Auvergne-Rhône-Alpes",
+      "lat": 45.832913,
+      "lon": 5.290324,
+      "difficulte": 11.28,
+      "parcours": [
+        {
+          "km": 140,
+          "dplus": 2051
+        },
+        {
+          "km": 85,
+          "dplus": 1235
+        },
+        {
+          "km": 60,
+          "dplus": 400
+        }
+      ],
+      "distance_max": 140,
+      "dplus_max": 2051,
+      "description": "Cyclosportive Les Héros - 4° édition Parcours de 140 km (2051 m D+), 85 km (1235 m D+) et 60 km (400 m D+)",
+      "site": "https://www.ainvelovintage.com/lesheros",
+      "url_source": "https://www.velo-cyclosport.com/agenda/index.php?var=92374&nav3=2"
+    },
+    {
+      "id": 92566,
+      "nom": "Ekoi Challenge",
+      "date": "2027-03-21",
+      "lieu": "Fréjus",
+      "dept_code": "83",
+      "dept_nom": "Var",
+      "region": "Provence-Alpes-Côte d'Azur",
+      "lat": 43.41676,
+      "lon": 6.735113,
+      "difficulte": 12.64,
+      "parcours": [
+        {
+          "km": 165,
+          "dplus": 2304
+        },
+        {
+          "km": 119,
+          "dplus": 1454
+        },
+        {
+          "km": 65,
+          "dplus": 735
+        },
+        {
+          "km": 33,
+          "dplus": null
+        }
+      ],
+      "distance_max": 165,
+      "dplus_max": 2304,
+      "description": "Ekoi Challenge - 1° édition Parcours de 165 km (2304 m D+), 119 km (1454 m D+), 65 km (735 m D+) Rando de 33 km La veille, parcours gravel",
+      "site": "https://ekoichallenge.com/",
+      "url_source": "https://www.velo-cyclosport.com/agenda/index.php?var=92566&nav3=2"
+    },
+    {
+      "id": 92515,
+      "nom": "La Beuchigue",
+      "date": "2027-03-28",
+      "lieu": "Saint-Sever",
+      "dept_code": "40",
+      "dept_nom": "Landes",
+      "region": "Nouvelle-Aquitaine",
+      "lat": 43.759137,
+      "lon": -0.574221,
+      "difficulte": 11.82,
+      "parcours": [
+        {
+          "km": 145,
+          "dplus": 2200
+        },
+        {
+          "km": 80,
+          "dplus": 900
+        }
+      ],
+      "distance_max": 145,
+      "dplus_max": 2200,
+      "description": "La Beuchigue - 5° édition Parcours de 145 km (2200 m D+) et 80 km (900 m D+)",
+      "site": "https://www.labeuchigue.com",
+      "url_source": "https://www.velo-cyclosport.com/agenda/index.php?var=92515&nav3=2"
+    },
+    {
+      "id": 92346,
+      "nom": "Tour du Pays d'Apt Cyclo",
+      "date": "2027-03-28",
+      "lieu": "Apt",
+      "dept_code": "84",
+      "dept_nom": "Vaucluse",
+      "region": "Provence-Alpes-Côte d'Azur",
+      "lat": 43.876452,
+      "lon": 5.395439,
+      "difficulte": null,
+      "parcours": [
+        {
+          "km": 85,
+          "dplus": null
+        }
+      ],
+      "distance_max": 85,
+      "dplus_max": null,
+      "description": "Tour du Pays d’Apt Cyclo - 3° édition 85 km avec 5 tours de 17 km",
+      "site": "https://veloclubapt.fr/tour-cyclo",
+      "url_source": "https://www.velo-cyclosport.com/agenda/index.php?var=92346&nav3=2"
+    },
+    {
+      "id": 92433,
+      "nom": "La Vendéenne",
+      "date": "2027-04-03",
+      "lieu": "Saint Mars La Réorthe",
+      "dept_code": "85",
+      "dept_nom": "Vendée",
+      "region": "Pays de la Loire",
+      "lat": 46.860438,
+      "lon": -0.919423,
+      "difficulte": null,
+      "parcours": [
+        {
+          "km": 135,
+          "dplus": 1460
+        },
+        {
+          "km": 85,
+          "dplus": null
+        },
+        {
+          "km": 50,
+          "dplus": null
+        }
+      ],
+      "distance_max": 135,
+      "dplus_max": 1460,
+      "description": "La Vendéenne - 6° édition 3 parcours de 135 km (1460 m D+), 85 km ou 50 km Les parcours vous feront découvrir le bocage vendéen et ses collines caractéristiques, avec les plus belles \"bosses\" du coin et notamment le Mont des Alouettes ou encore le point culminant de la Vendée avec des pentes à plus de 15%",
+      "site": "https://lavendeenne-cyclo.webnode.fr",
+      "url_source": "https://www.velo-cyclosport.com/agenda/index.php?var=92433&nav3=2"
+    },
+    {
+      "id": 92375,
+      "nom": "L'agglomérée",
+      "date": "2027-04-04",
+      "lieu": "Tulle",
+      "dept_code": "19",
+      "dept_nom": "Corrèze",
+      "region": "Nouvelle-Aquitaine",
+      "lat": 45.277098,
+      "lon": 1.776507,
+      "difficulte": 9.2,
+      "parcours": [
+        {
+          "km": 108,
+          "dplus": 1600
+        },
+        {
+          "km": 89,
+          "dplus": 1420
+        },
+        {
+          "km": 64,
+          "dplus": 690
+        },
+        {
+          "km": 40,
+          "dplus": null
+        }
+      ],
+      "distance_max": 108,
+      "dplus_max": 1600,
+      "description": "L’agglomérée - 5° édition Parcours de 108 km (1600 m D+), 89 km (1420 m D+) Egalement parcours de 64 km (690 m D+) Egalement rando VTT (30 ou 40 km) et randonnées pédestres",
+      "site": "https://lagglomeree.agglo-tulle.fr/",
+      "url_source": "https://www.velo-cyclosport.com/agenda/index.php?var=92375&nav3=2"
+    },
+    {
+      "id": 92365,
+      "nom": "La Corima Drôme Provençale",
+      "date": "2027-04-04",
+      "lieu": "Montélimar",
+      "dept_code": "26",
+      "dept_nom": "Drôme",
+      "region": "Auvergne-Rhône-Alpes",
+      "lat": 44.556944,
+      "lon": 4.749496,
+      "difficulte": 11.41,
+      "parcours": [
+        {
+          "km": 148,
+          "dplus": 2023
+        },
+        {
+          "km": 125,
+          "dplus": 1537
+        },
+        {
+          "km": 109,
+          "dplus": null
+        },
+        {
+          "km": 89,
+          "dplus": 1169
+        },
+        {
+          "km": 88,
+          "dplus": null
+        },
+        {
+          "km": 62,
+          "dplus": null
+        },
+        {
+          "km": 61,
+          "dplus": 504
+        }
+      ],
+      "distance_max": 148,
+      "dplus_max": 2023,
+      "description": "La Corima Drôme Provençale - 16° édition Trophée Label d’Or Parcours de 148 km (2023 m de D+), 125 km (1537 m D+), 89 km (1169 m D+) Départs séparés pour les 3 parcours Et également un parcours cyclotouriste de 61 km (504 m D+) La veille, le samedi, 3 parcours gravel (62 km, 88 km et 109 km)",
+      "site": "https://www.corimadromeprovencale.com",
+      "url_source": "https://www.velo-cyclosport.com/agenda/index.php?var=92365&nav3=2"
+    },
+    {
+      "id": 92322,
+      "nom": "La Mercan'Tour Madone Peille",
+      "date": "2027-04-04",
+      "lieu": "Peille",
+      "dept_code": "06",
+      "dept_nom": "Alpes-Maritimes",
+      "region": "Provence-Alpes-Côte d'Azur",
+      "lat": 43.804488,
+      "lon": 7.403465,
+      "difficulte": 12.67,
+      "parcours": [
+        {
+          "km": 110,
+          "dplus": 2835
+        },
+        {
+          "km": 78,
+          "dplus": 1955
+        }
+      ],
+      "distance_max": 110,
+      "dplus_max": 2835,
+      "description": "La Mercan’Tour Madone Peille - 11° édition Parcours de 110 km (2835 m D+) avec le col Saint-Roch, le col de l’Ablé et le col de la Madone). Egalement parcours de 78 km (1955 m D+) Arrivée au sommet du col de la Madone (km 100 pour le grand parcours et km 67 pour le petit parcours)",
+      "site": "https://granfondomercantour.com/mercantour-madone-peille",
+      "url_source": "https://www.velo-cyclosport.com/agenda/index.php?var=92322&nav3=2"
+    },
+    {
+      "id": 92376,
+      "nom": "Paris - Roubaix Challenge",
+      "date": "2027-04-10",
+      "lieu": "Busigny",
+      "dept_code": "59",
+      "dept_nom": "Nord",
+      "region": "Hauts-de-France",
+      "lat": 50.035042,
+      "lon": 3.469127,
+      "difficulte": null,
+      "parcours": [
+        {
+          "km": 170,
+          "dplus": null
+        },
+        {
+          "km": 145,
+          "dplus": null
+        },
+        {
+          "km": 70,
+          "dplus": null
+        }
+      ],
+      "distance_max": 170,
+      "dplus_max": null,
+      "description": "Paris - Roubaix Challenge - 16° édition Parcours de 170 km (30 secteurs pavés), de 145 km (19 secteurs pavés) et de 70 km (8 secteurs pavés) Départ de Busigny pour le parcours de 170 km et de Roubaix pour les autres parcours Arrivée au vélodrome de Roubaix.",
+      "site": "https://www.parisroubaixchallenge.com/",
+      "url_source": "https://www.velo-cyclosport.com/agenda/index.php?var=92376&nav3=2"
+    },
+    {
+      "id": 92532,
+      "nom": "Défi 47",
+      "date": "2027-04-11",
+      "lieu": "Prayssas",
+      "dept_code": "47",
+      "dept_nom": "Lot-et-Garonne",
+      "region": "Nouvelle-Aquitaine",
+      "lat": 44.289622,
+      "lon": 0.504831,
+      "difficulte": 9.42,
+      "parcours": [
+        {
+          "km": 130,
+          "dplus": 1500
+        },
+        {
+          "km": 80,
+          "dplus": 1000
+        },
+        {
+          "km": 47,
+          "dplus": 500
+        },
+        {
+          "km": 30,
+          "dplus": 200
+        }
+      ],
+      "distance_max": 130,
+      "dplus_max": 1500,
+      "description": "DEFI 47 - La Cyclosportive du Lot-et-Garonne - 10° édition Parcours de 130 km (1500 m D+), 80 km (1000 m D+) Rando de 47 km (500m D+) ou 30 km (200 m D+)",
+      "site": "https://defi47.fr",
+      "url_source": "https://www.velo-cyclosport.com/agenda/index.php?var=92532&nav3=2"
+    },
+    {
+      "id": 92531,
+      "nom": "Poli Sainte-Baume",
+      "date": "2027-04-11",
+      "lieu": "La Cadière d'Azur",
+      "dept_code": "83",
+      "dept_nom": "Var",
+      "region": "Provence-Alpes-Côte d'Azur",
+      "lat": 43.196218,
+      "lon": 5.755173,
+      "difficulte": 9.72,
+      "parcours": [
+        {
+          "km": 130,
+          "dplus": 1600
+        },
+        {
+          "km": 90,
+          "dplus": 1170
+        }
+      ],
+      "distance_max": 130,
+      "dplus_max": 1600,
+      "description": "Poli Sainte-Baume - 7° édition (date à confirmer) Parcours de 130 km (1600 m D+) et 90 km (1170 m D+)",
+      "site": "https://www.cyclismeouestvar.fr",
+      "url_source": "https://www.velo-cyclosport.com/agenda/index.php?var=92531&nav3=2"
+    },
+    {
+      "id": 92483,
+      "nom": "La Lazaridès",
+      "date": "2027-04-17",
+      "lieu": "Cannes",
+      "dept_code": "06",
+      "dept_nom": "Alpes-Maritimes",
+      "region": "Provence-Alpes-Côte d'Azur",
+      "lat": 43.569011,
+      "lon": 7.009363,
+      "difficulte": 12.93,
+      "parcours": [
+        {
+          "km": 157,
+          "dplus": 2500
+        },
+        {
+          "km": 106,
+          "dplus": 1800
+        }
+      ],
+      "distance_max": 157,
+      "dplus_max": 2500,
+      "description": "La Lazaridès - challenge Granfondo Alpes-Maritimes Parcours de 157 km (2500 m D+), 106 km (1800 m D+)",
+      "site": "https://lazarides.fr",
+      "url_source": "https://www.velo-cyclosport.com/agenda/index.php?var=92483&nav3=2"
+    },
+    {
+      "id": 92538,
+      "nom": "Les Rondes de la Clairette",
+      "date": "2027-04-18",
+      "lieu": "Vercheny",
+      "dept_code": "26",
+      "dept_nom": "Drôme",
+      "region": "Auvergne-Rhône-Alpes",
+      "lat": 44.699451,
+      "lon": 5.252243,
+      "difficulte": 14.48,
+      "parcours": [
+        {
+          "km": 150,
+          "dplus": 3200
+        },
+        {
+          "km": 92,
+          "dplus": 2600
+        },
+        {
+          "km": 60,
+          "dplus": 760
+        },
+        {
+          "km": 30,
+          "dplus": null
+        }
+      ],
+      "distance_max": 150,
+      "dplus_max": 3200,
+      "description": "Les Rondes de la Clairette Parcours de 150 km (3200 m D+), 92 km (2600 m D+) Egalement parcours de 60 km (760 m D+) et parcours gravel de 30 km",
+      "site": "https://lesrondesclairettes.com",
+      "url_source": "https://www.velo-cyclosport.com/agenda/index.php?var=92538&nav3=2"
+    },
+    {
+      "id": 92527,
+      "nom": "Motz-Chautagne Tour",
+      "date": "2027-04-18",
+      "lieu": "Motz",
+      "dept_code": "73",
+      "dept_nom": "Savoie",
+      "region": "Auvergne-Rhône-Alpes",
+      "lat": 45.919511,
+      "lon": 5.84799,
+      "difficulte": 10.29,
+      "parcours": [
+        {
+          "km": 111,
+          "dplus": 1949
+        },
+        {
+          "km": 81,
+          "dplus": 1395
+        },
+        {
+          "km": 51,
+          "dplus": 756
+        },
+        {
+          "km": 30,
+          "dplus": null
+        }
+      ],
+      "distance_max": 111,
+      "dplus_max": 1949,
+      "description": "Motz-Chautagne Tour - 6° édition Parcours de 111 km (1949 m D+), 81 km (1395 m D+), 51 km (756 m D+) La veille, chrono de 30 km en solo ou en équipe",
+      "site": "https://motz-chautagnetour.com/",
+      "url_source": "https://www.velo-cyclosport.com/agenda/index.php?var=92527&nav3=2"
+    },
+    {
+      "id": 92550,
+      "nom": "Cyclo Sud Bourgogne",
+      "date": "2027-04-24",
+      "lieu": "Viré",
+      "dept_code": "71",
+      "dept_nom": "Saône-et-Loire",
+      "region": "Bourgogne-Franche-Comté",
+      "lat": 46.448616,
+      "lon": 4.842058,
+      "difficulte": 10.83,
+      "parcours": [
+        {
+          "km": 122,
+          "dplus": 2050
+        },
+        {
+          "km": 84,
+          "dplus": 1365
+        },
+        {
+          "km": 51,
+          "dplus": 700
+        }
+      ],
+      "distance_max": 122,
+      "dplus_max": 2050,
+      "description": "Cyclo Sud Bourgogne - Cyclo’Tour Matériel Vélo Parcours de 122 km (2050 m D+), 84 km (1365 m D+), 51 km (700 m D+)",
+      "site": "https://cycling-challenge.fr/cyclo-sud-bourgogne-3",
+      "url_source": "https://www.velo-cyclosport.com/agenda/index.php?var=92550&nav3=2"
+    },
+    {
+      "id": 92355,
+      "nom": "GF Provence Occitane",
+      "date": "2027-04-25",
+      "lieu": "Cornillon",
+      "dept_code": "30",
+      "dept_nom": "Gard",
+      "region": "Occitanie",
+      "lat": 44.224348,
+      "lon": 4.488712,
+      "difficulte": 12.35,
+      "parcours": [
+        {
+          "km": 155,
+          "dplus": 2300
+        },
+        {
+          "km": 113,
+          "dplus": 1655
+        },
+        {
+          "km": 50,
+          "dplus": 660
+        }
+      ],
+      "distance_max": 155,
+      "dplus_max": 2300,
+      "description": "Colnago GF Provence Occitane - 6° édition Parcours de 155 km (2300 m D+), 113 km (1655 m D+) et 50 km (660 m D+)",
+      "site": "https://gfprovenceoccitane.com",
+      "url_source": "https://www.velo-cyclosport.com/agenda/index.php?var=92355&nav3=2"
+    },
+    {
+      "id": 92436,
+      "nom": "La Flèche Bisontine",
+      "date": "2027-04-25",
+      "lieu": "Besançon",
+      "dept_code": "25",
+      "dept_nom": "Doubs",
+      "region": "Bourgogne-Franche-Comté",
+      "lat": 47.237829,
+      "lon": 6.024054,
+      "difficulte": 9.9,
+      "parcours": [
+        {
+          "km": 133,
+          "dplus": 1635
+        },
+        {
+          "km": 82,
+          "dplus": 1200
+        }
+      ],
+      "distance_max": 133,
+      "dplus_max": 1635,
+      "description": "La Flèche Bisontine - 4° édition Parcours de 133 km (1635 m D+) ou 82 km (1200 m D+)",
+      "site": "https://www.laflechebisontine.fr",
+      "url_source": "https://www.velo-cyclosport.com/agenda/index.php?var=92436&nav3=2"
+    },
+    {
+      "id": 92381,
+      "nom": "La René Privat",
+      "date": "2027-04-25",
+      "lieu": "Saint-Sauveur-de-Montagut",
+      "dept_code": "07",
+      "dept_nom": "Ardèche",
+      "region": "Auvergne-Rhône-Alpes",
+      "lat": 44.821957,
+      "lon": 4.580015,
+      "difficulte": 12.05,
+      "parcours": [
+        {
+          "km": 132,
+          "dplus": 2412
+        },
+        {
+          "km": 84,
+          "dplus": 1532
+        },
+        {
+          "km": 56,
+          "dplus": 737
+        }
+      ],
+      "distance_max": 132,
+      "dplus_max": 2412,
+      "description": "La René Privat - 2° édition Parcours de 132 km (2412 m D+), 84 km (1532 m D+) Rando de 56 km (737 m D+)",
+      "site": "https://www.reneprivatenardeche.fr",
+      "url_source": "https://www.velo-cyclosport.com/agenda/index.php?var=92381&nav3=2"
+    },
+    {
+      "id": 92533,
+      "nom": "Le Raid du Bugey",
+      "date": "2027-04-25",
+      "lieu": "Lagnieu",
+      "dept_code": "01",
+      "dept_nom": "Ain",
+      "region": "Auvergne-Rhône-Alpes",
+      "lat": 45.89817,
+      "lon": 5.350773,
+      "difficulte": 11.97,
+      "parcours": [
+        {
+          "km": 130,
+          "dplus": 2400
+        },
+        {
+          "km": 80,
+          "dplus": 1680
+        },
+        {
+          "km": 50,
+          "dplus": 1200
+        },
+        {
+          "km": 49,
+          "dplus": null
+        }
+      ],
+      "distance_max": 130,
+      "dplus_max": 2400,
+      "description": "Le Raid du Bugey, épreuve cyclosportive et randonnée cycliste à but humanitaire, organisée par l’association Déchaine Ton Coeur au profit de la recherche médicale sur la LEUCEMIE. Trophée Passion Départ et arrivée, salle polyvalente de Lagnieu (49 km à l’est de Lyon) Parcours cyclosportifs de 130 km (2400 m D+) et 80 km (1680 m D+) Parcours randonnée de 80 km (1680 m D+) et 50 km (1200 m D+)",
+      "site": null,
+      "url_source": "https://www.velo-cyclosport.com/agenda/index.php?var=92533&nav3=2"
+    },
+    {
+      "id": 92391,
+      "nom": "Thonon Cycling Race",
+      "date": "2027-04-25",
+      "lieu": "Thonon-les-Bains",
+      "dept_code": "74",
+      "dept_nom": "Haute-Savoie",
+      "region": "Auvergne-Rhône-Alpes",
+      "lat": 46.373565,
+      "lon": 6.477635,
+      "difficulte": 11.14,
+      "parcours": [
+        {
+          "km": 111,
+          "dplus": 2250
+        },
+        {
+          "km": 90,
+          "dplus": 1466
+        },
+        {
+          "km": 57,
+          "dplus": 1118
+        },
+        {
+          "km": 56,
+          "dplus": 800
+        },
+        {
+          "km": 55,
+          "dplus": 616
+        }
+      ],
+      "distance_max": 111,
+      "dplus_max": 2250,
+      "description": "Thonon Cycling Race - 7° édition Parcours de 111 km (2250 m D+), 90 km (1466 m D+), 57 km (1118 m D+) Egalement rando de 56 km (800 m D+) Le samedi, parcours gravel de 55 km (616 m D+)",
+      "site": "https://thonon-cyclingrace.fr",
+      "url_source": "https://www.velo-cyclosport.com/agenda/index.php?var=92391&nav3=2"
+    },
+    {
+      "id": 92543,
+      "nom": "Les 12 heures vélo de Magny-Cours",
+      "date": "2027-05-01",
+      "lieu": "Magny-Cours",
+      "dept_code": "58",
+      "dept_nom": "Nièvre",
+      "region": "Bourgogne-Franche-Comté",
+      "lat": 46.883895,
+      "lon": 3.15205,
+      "difficulte": null,
+      "parcours": [],
+      "distance_max": null,
+      "dplus_max": null,
+      "description": "Les 12 heures vélo de Magny-Cours En solo, en équipe de 2 / 4 / 6 ou en roulage libre, sur le mythique circuit de Magny-Cours (circuit de 4,4 km)",
+      "site": "https://www.circuitmagnycours.com/evenement/12-heures-velo/",
+      "url_source": "https://www.velo-cyclosport.com/agenda/index.php?var=92543&nav3=2"
+    },
+    {
+      "id": 92435,
+      "nom": "Les Trois Cols Materiel Velo.com",
+      "date": "2027-05-06",
+      "lieu": "La Tour-de-Salvagny",
+      "dept_code": "69",
+      "dept_nom": "Rhône",
+      "region": "Auvergne-Rhône-Alpes",
+      "lat": 45.811689,
+      "lon": 4.714181,
+      "difficulte": 12.99,
+      "parcours": [
+        {
+          "km": 140,
+          "dplus": 2660
+        },
+        {
+          "km": 97,
+          "dplus": 1710
+        },
+        {
+          "km": 56,
+          "dplus": null
+        }
+      ],
+      "distance_max": 140,
+      "dplus_max": 2660,
+      "description": "Cyclosportive \"Les 3 cols Matériel-vélo.com\" à La Tour-de-Salvagny, Rhône(69) - 45° édition Trophée Passion Parcours cyclosportif de 140 km (2660 m D+) ou 97 km (1710 m) Rando de 56 km Lieu de départ et d’arrivée : Parc de l’Hippodrome de la Tour de Salvagny Prix : Cyclosportive 40€, randonnée 15€ Nombre de participants : 1100 participants en moyenne",
+      "site": "https://3cols.fr/",
+      "url_source": "https://www.velo-cyclosport.com/agenda/index.php?var=92435&nav3=2"
+    },
+    {
+      "id": 92484,
+      "nom": "Granfondo La Vençoise",
+      "date": "2027-05-08",
+      "lieu": "Vence",
+      "dept_code": "06",
+      "dept_nom": "Alpes-Maritimes",
+      "region": "Provence-Alpes-Côte d'Azur",
+      "lat": 43.722729,
+      "lon": 7.113276,
+      "difficulte": 13.05,
+      "parcours": [
+        {
+          "km": 132,
+          "dplus": 2800
+        },
+        {
+          "km": 91,
+          "dplus": 2100
+        },
+        {
+          "km": 12,
+          "dplus": null
+        }
+      ],
+      "distance_max": 132,
+      "dplus_max": 2800,
+      "description": "Granfondo La Vençoise 32° édition - Challenge Granfondo Alpes-Maritimes Parcours de 132 km (2800 m D+) (132 km chronométrés) et 91 km (2100 m D+) Arrivée chronométrée au sommet du col de Vence, les 12 km pour revenir à Vence sont non chronométrés",
+      "site": "https://granfondovencoise.com",
+      "url_source": "https://www.velo-cyclosport.com/agenda/index.php?var=92484&nav3=2"
+    },
+    {
+      "id": 92393,
+      "nom": "L'Aindinoise - Grand Colombier",
+      "date": "2027-05-08",
+      "lieu": "Belley",
+      "dept_code": "01",
+      "dept_nom": "Ain",
+      "region": "Auvergne-Rhône-Alpes",
+      "lat": 45.76096,
+      "lon": 5.686346,
+      "difficulte": 14.83,
+      "parcours": [
+        {
+          "km": 145,
+          "dplus": 3400
+        },
+        {
+          "km": 86,
+          "dplus": 1436
+        },
+        {
+          "km": 85,
+          "dplus": 2426
+        }
+      ],
+      "distance_max": 145,
+      "dplus_max": 3400,
+      "description": "L’Aindinoise - Grand Colombier - 7° édition Parcours de 145 km (3400 m D+), 85 km (2426 m D+) et 86 km (1436 m D+)",
+      "site": "https://aindinoise.com",
+      "url_source": "https://www.velo-cyclosport.com/agenda/index.php?var=92393&nav3=2"
+    },
+    {
+      "id": 92542,
+      "nom": "La Route Thermale",
+      "date": "2027-05-08",
+      "lieu": "Vittel",
+      "dept_code": "88",
+      "dept_nom": "Vosges",
+      "region": "Grand Est",
+      "lat": 48.202541,
+      "lon": 5.943497,
+      "difficulte": 9.93,
+      "parcours": [
+        {
+          "km": 150,
+          "dplus": 1500
+        },
+        {
+          "km": 100,
+          "dplus": 900
+        },
+        {
+          "km": 40,
+          "dplus": null
+        }
+      ],
+      "distance_max": 150,
+      "dplus_max": 1500,
+      "description": "La Route Thermale - 16° édition Parcours de 150 km (1500 m D+) ou 100 km (900 m D+) Egalement rando de 40 km",
+      "site": "https://www.facebook.com/profile.php?id=61552642952548",
+      "url_source": "https://www.velo-cyclosport.com/agenda/index.php?var=92542&nav3=2"
+    },
+    {
+      "id": 92411,
+      "nom": "Euskal Cyclo",
+      "date": "2027-05-09",
+      "lieu": "Cambo-les-Bains",
+      "dept_code": "64",
+      "dept_nom": "Pyrénées-Atlantiques",
+      "region": "Nouvelle-Aquitaine",
+      "lat": 43.360557,
+      "lon": -1.399905,
+      "difficulte": 13.76,
+      "parcours": [
+        {
+          "km": 150,
+          "dplus": 2900
+        },
+        {
+          "km": 100,
+          "dplus": 1900
+        },
+        {
+          "km": 60,
+          "dplus": 850
+        }
+      ],
+      "distance_max": 150,
+      "dplus_max": 2900,
+      "description": "L’Euskal Cyclo - 3° édition Parcours de 150 km (2900 m D+), 100 km (1900 m D+), 60 km (850 m D+)",
+      "site": null,
+      "url_source": "https://www.velo-cyclosport.com/agenda/index.php?var=92411&nav3=2"
+    },
+    {
+      "id": 92398,
+      "nom": "La Lozérienne Cyclo",
+      "date": "2027-05-10",
+      "lieu": "La Canourgue",
+      "dept_code": "48",
+      "dept_nom": "Lozère",
+      "region": "Occitanie",
+      "lat": 44.431036,
+      "lon": 3.214921,
+      "difficulte": 13.12,
+      "parcours": [
+        {
+          "km": 135,
+          "dplus": 2800
+        },
+        {
+          "km": 108,
+          "dplus": 2000
+        },
+        {
+          "km": 75,
+          "dplus": 1900
+        },
+        {
+          "km": 56,
+          "dplus": 1400
+        },
+        {
+          "km": 51,
+          "dplus": 1100
+        }
+      ],
+      "distance_max": 135,
+      "dplus_max": 2800,
+      "description": "La Lozérienne Cyclo - Cycling Challenge (Cyclo’Tour Matériel Vélo) Parcours de 135 km (2800 m D+), 108 km (2000 m D+) Egalement parcours rando de 51 km (1100 m D+) Le samedi, parcours gravel de 56 km (1400 m D+) ou 75 km (1900 m D+)",
+      "site": "https://cycling-challenge.fr/lozerienne-cyclo",
+      "url_source": "https://www.velo-cyclosport.com/agenda/index.php?var=92398&nav3=2"
+    },
+    {
+      "id": 92534,
+      "nom": "Le Bol d'Or vélo Paris",
+      "date": "2027-05-15",
+      "lieu": "Tremblay-en-France",
+      "dept_code": "93",
+      "dept_nom": "Seine-Saint-Denis",
+      "region": "Île-de-France",
+      "lat": 48.979952,
+      "lon": 2.557211,
+      "difficulte": null,
+      "parcours": [],
+      "distance_max": null,
+      "dplus_max": null,
+      "description": "Le Bol d’Or vélo Paris - 2° édition Course en relais (équipes de 2 à 4 cyclistes) ou solo sur 6 h ou 12 h, sur le circuit Carole long de 2 km",
+      "site": "https://boldorvelo.com",
+      "url_source": "https://www.velo-cyclosport.com/agenda/index.php?var=92534&nav3=2"
+    },
+    {
+      "id": 92356,
+      "nom": "Cyclosportive Babybel",
+      "date": "2027-05-16",
+      "lieu": "Evron",
+      "dept_code": "53",
+      "dept_nom": "Mayenne",
+      "region": "Pays de la Loire",
+      "lat": 48.156427,
+      "lon": -0.402864,
+      "difficulte": 10.14,
+      "parcours": [
+        {
+          "km": 139,
+          "dplus": 1664
+        },
+        {
+          "km": 75,
+          "dplus": 965
+        },
+        {
+          "km": 42,
+          "dplus": 560
+        }
+      ],
+      "distance_max": 139,
+      "dplus_max": 1664,
+      "description": "Cyclosportive Babybel - 4° édition Trophée de France Granfondo Parcours de 139 km (1664 m D+), 1&2 km (1435 m D+), 75 km (965 m D+) Egalement parcours rando de 42 km (560 m D+) La veille, le samedi, parcours Gravel",
+      "site": "https://cyclosportive-babybel.fr",
+      "url_source": "https://www.velo-cyclosport.com/agenda/index.php?var=92356&nav3=2"
+    },
+    {
+      "id": 92516,
+      "nom": "La Bizikleta",
+      "date": "2027-05-16",
+      "lieu": "Saint-Jean-de-Luz",
+      "dept_code": "64",
+      "dept_nom": "Pyrénées-Atlantiques",
+      "region": "Nouvelle-Aquitaine",
+      "lat": 43.388051,
+      "lon": -1.663055,
+      "difficulte": 11.96,
+      "parcours": [
+        {
+          "km": 135,
+          "dplus": 2350
+        }
+      ],
+      "distance_max": 135,
+      "dplus_max": 2350,
+      "description": "La Bizikleta - 6° édition Parcours de 135 km (2350 m D+) Préinscription du 1 au 6 décembre 2026 avec tirage au sort",
+      "site": "https://www.labizikleta.fr",
+      "url_source": "https://www.velo-cyclosport.com/agenda/index.php?var=92516&nav3=2"
+    },
+    {
+      "id": 92390,
+      "nom": "La Thierry Claveyrolat",
+      "date": "2027-05-16",
+      "lieu": "Vizille",
+      "dept_code": "38",
+      "dept_nom": "Isère",
+      "region": "Auvergne-Rhône-Alpes",
+      "lat": 45.077318,
+      "lon": 5.772412,
+      "difficulte": 13.66,
+      "parcours": [
+        {
+          "km": 128,
+          "dplus": 3085
+        },
+        {
+          "km": 109,
+          "dplus": null
+        },
+        {
+          "km": 106,
+          "dplus": 2250
+        },
+        {
+          "km": 80,
+          "dplus": null
+        }
+      ],
+      "distance_max": 128,
+      "dplus_max": 3085,
+      "description": "La Thierry Claveyrolat - Challenge Cyclo d’Isère Parcours cyclosport de 128 km (3085 m D+) ou 106 km (2250 m D+) Egalement 2 parcours randonnée (109 km ou 80 km)",
+      "site": "https://thierryclaveyrolat-cyclo.com/",
+      "url_source": "https://www.velo-cyclosport.com/agenda/index.php?var=92390&nav3=2"
+    },
+    {
+      "id": 92541,
+      "nom": "Les 6 Heures de Chenevières",
+      "date": "2027-05-16",
+      "lieu": "Chenevières",
+      "dept_code": "54",
+      "dept_nom": "Meurthe-et-Moselle",
+      "region": "Grand Est",
+      "lat": 48.517242,
+      "lon": 6.632555,
+      "difficulte": 1.01,
+      "parcours": [],
+      "distance_max": null,
+      "dplus_max": null,
+      "description": "Les 6 Heures de Chenevières - sur le circuit automobile de Chenevières Sur un circuit sécurisé, fluide et rapide, tu enchaînes les relais à volonté pendant 6 heures. En solo, duo, équipe ou entreprise. Tombola géante Buvette & bières artisanales pour recharger les batteries Village animation & stands partenaires pour profiter de l’ambiance hors-piste Cadeaux pour tous les participants Chronométrage officiel <>",
+      "site": "https://www.facebook.com/events/circuit-de-chenevi%C3%A8res/6-heures-de-chenevi%",
+      "url_source": "https://www.velo-cyclosport.com/agenda/index.php?var=92541&nav3=2"
+    },
+    {
+      "id": 92413,
+      "nom": "Les Boucles du Verdon",
+      "date": "2027-05-16",
+      "lieu": "Gréoux-les-Bains",
+      "dept_code": "04",
+      "dept_nom": "Alpes-de-Haute-Provence",
+      "region": "Provence-Alpes-Côte d'Azur",
+      "lat": 43.757936,
+      "lon": 5.885762,
+      "difficulte": 11.87,
+      "parcours": [
+        {
+          "km": 152,
+          "dplus": 2150
+        },
+        {
+          "km": 105,
+          "dplus": 1350
+        },
+        {
+          "km": 80,
+          "dplus": 950
+        }
+      ],
+      "distance_max": 152,
+      "dplus_max": 2150,
+      "description": "Les Boucles du Verdon - Trophée FFC Label d’Or Départ et arrivée à Gréoux-les-Bains Parcours de 152 km (2150 m) et 105 km (1350 m) Parcours non chronométré de 80 km (950 m D+) La veille, le samedi, parcours gravel randonnée",
+      "site": null,
+      "url_source": "https://www.velo-cyclosport.com/agenda/index.php?var=92413&nav3=2"
+    },
+    {
+      "id": 92491,
+      "nom": "UCI Granfondo Vosges",
+      "date": "2027-05-16",
+      "lieu": "La Bresse",
+      "dept_code": "88",
+      "dept_nom": "Vosges",
+      "region": "Grand Est",
+      "lat": 48.003953,
+      "lon": 6.873675,
+      "difficulte": 14.97,
+      "parcours": [
+        {
+          "km": 177,
+          "dplus": 3086
+        },
+        {
+          "km": 124,
+          "dplus": 2400
+        },
+        {
+          "km": 67,
+          "dplus": 1570
+        }
+      ],
+      "distance_max": 177,
+      "dplus_max": 3086,
+      "description": "UCI Granfondo Vosges - 10° édition Epreuve qualificative pour les Championnats du Monde UCI Granfondo Parcours de 177 km (3086 m D+), 124 km (2400 m D+) Rando de 67 km (1570 m D+)",
+      "site": "https://granfondovosges.com",
+      "url_source": "https://www.velo-cyclosport.com/agenda/index.php?var=92491&nav3=2"
+    },
+    {
+      "id": 92429,
+      "nom": "GFNY Villard-de-Lans",
+      "date": "2027-05-23",
+      "lieu": "Villard-de-Lans",
+      "dept_code": "38",
+      "dept_nom": "Isère",
+      "region": "Auvergne-Rhône-Alpes",
+      "lat": 45.070641,
+      "lon": 5.55227,
+      "difficulte": 15.31,
+      "parcours": [
+        {
+          "km": 163,
+          "dplus": 3400
+        },
+        {
+          "km": 69,
+          "dplus": 1780
+        }
+      ],
+      "distance_max": 163,
+      "dplus_max": 3400,
+      "description": "GFNY Villard-de-Lans - 6° édition Parcours de 163 km (3400 m D+), 69 km (1780 m D+)",
+      "site": "https://villarddelans.gfny.com",
+      "url_source": "https://www.velo-cyclosport.com/agenda/index.php?var=92429&nav3=2"
+    },
+    {
+      "id": 92565,
+      "nom": "L'Ornaise",
+      "date": "2027-05-23",
+      "lieu": "Argentan",
+      "dept_code": "61",
+      "dept_nom": "Orne",
+      "region": "Normandie",
+      "lat": 48.75,
+      "lon": -0.0167,
+      "difficulte": 10.3,
+      "parcours": [
+        {
+          "km": 150,
+          "dplus": null
+        },
+        {
+          "km": 110,
+          "dplus": null
+        },
+        {
+          "km": 75,
+          "dplus": null
+        },
+        {
+          "km": 50,
+          "dplus": null
+        }
+      ],
+      "distance_max": 150,
+      "dplus_max": null,
+      "description": "L’Ornaise, la cyclosportive normande - 7° édition Parcours de 150 km, 110 km, 75 km, 50 km",
+      "site": "https://www.lornaise.fr",
+      "url_source": "https://www.velo-cyclosport.com/agenda/index.php?var=92565&nav3=2"
+    },
+    {
+      "id": 92485,
+      "nom": "La Drapoise, souvenir René Vietto",
+      "date": "2027-05-23",
+      "lieu": "Drap",
+      "dept_code": "06",
+      "dept_nom": "Alpes-Maritimes",
+      "region": "Provence-Alpes-Côte d'Azur",
+      "lat": 43.754365,
+      "lon": 7.320831,
+      "difficulte": 12.57,
+      "parcours": [
+        {
+          "km": 116,
+          "dplus": 2750
+        },
+        {
+          "km": 85,
+          "dplus": 2025
+        }
+      ],
+      "distance_max": 116,
+      "dplus_max": 2750,
+      "description": "La Drapoise, souvenir René Vietto Challenge granfondo Alpes-Maritimes Parcours de 116 km (2750 m D+), 85 km (2025 m D+)<>",
+      "site": "https://cyclosportivevietto.com",
+      "url_source": "https://www.velo-cyclosport.com/agenda/index.php?var=92485&nav3=2"
+    },
+    {
+      "id": 92333,
+      "nom": "La Bernard Thévenet",
+      "date": "2027-05-29",
+      "lieu": "Vitry-en-Charollais",
+      "dept_code": "71",
+      "dept_nom": "Saône-et-Loire",
+      "region": "Bourgogne-Franche-Comté",
+      "lat": 46.453777,
+      "lon": 4.059428,
+      "difficulte": 11.41,
+      "parcours": [
+        {
+          "km": 140,
+          "dplus": 2100
+        },
+        {
+          "km": 100,
+          "dplus": 1250
+        },
+        {
+          "km": 67,
+          "dplus": null
+        }
+      ],
+      "distance_max": 140,
+      "dplus_max": 2100,
+      "description": "La Bernard Thévenet Parcours de 140 km (2100 m D+), 100 km (1250 m D+) et 67 km Rando de 67 km",
+      "site": "https://www.labernardthevenet.fr",
+      "url_source": "https://www.velo-cyclosport.com/agenda/index.php?var=92333&nav3=2"
+    },
+    {
+      "id": 92518,
+      "nom": "L'Octogonale Aveyron",
+      "date": "2027-05-30",
+      "lieu": "Luc La Primaube",
+      "dept_code": "12",
+      "dept_nom": "Aveyron",
+      "region": "Occitanie",
+      "lat": 44.3,
+      "lon": 2.5,
+      "difficulte": 11.59,
+      "parcours": [
+        {
+          "km": 135,
+          "dplus": 2240
+        },
+        {
+          "km": 98,
+          "dplus": 1500
+        },
+        {
+          "km": 69,
+          "dplus": null
+        }
+      ],
+      "distance_max": 135,
+      "dplus_max": 2240,
+      "description": "Octogonale Aveyron Luc La Primaube - 22° édition Parcours de 135 km (2240 m D+), 98 km (1500 m D+) Egalement parcours randonnée de 69 km",
+      "site": "http://www.octogonale.fr/",
+      "url_source": "https://www.velo-cyclosport.com/agenda/index.php?var=92518&nav3=2"
+    },
+    {
+      "id": 92358,
+      "nom": "La Vache qui rit",
+      "date": "2027-05-30",
+      "lieu": "Lons-le-Saunier",
+      "dept_code": "39",
+      "dept_nom": "Jura",
+      "region": "Bourgogne-Franche-Comté",
+      "lat": 46.671361,
+      "lon": 5.550796,
+      "difficulte": 12.25,
+      "parcours": [
+        {
+          "km": 116,
+          "dplus": 1400
+        },
+        {
+          "km": 79,
+          "dplus": 855
+        },
+        {
+          "km": 69,
+          "dplus": 887
+        },
+        {
+          "km": 36,
+          "dplus": 470
+        },
+        {
+          "km": 31,
+          "dplus": 355
+        }
+      ],
+      "distance_max": 116,
+      "dplus_max": 1400,
+      "description": "La Vache qui rit - Trophée Label d’or - Cyclo’Tour Rotor Parcours de 158 km (2230 m D+), 116 km (1400 m D+) et 79 km (855 m D+) Randonnée de 36 km (470 m D+) Le samedi, parcours gravel de 116 km (1190 m D+), 69 km (887 m D+) et 31 km (355 m D+)",
+      "site": "https://cyclosportive-lavachequirit.fr",
+      "url_source": "https://www.velo-cyclosport.com/agenda/index.php?var=92358&nav3=2"
+    },
+    {
+      "id": 92442,
+      "nom": "La LIMOUSINE André Dufraisse",
+      "date": "2027-06-05",
+      "lieu": "Panazol",
+      "dept_code": "87",
+      "dept_nom": "Haute-Vienne",
+      "region": "Nouvelle-Aquitaine",
+      "lat": 45.835537,
+      "lon": 1.306352,
+      "difficulte": 12.21,
+      "parcours": [
+        {
+          "km": 200,
+          "dplus": 2560
+        },
+        {
+          "km": 153,
+          "dplus": 2266
+        },
+        {
+          "km": 122,
+          "dplus": 1810
+        },
+        {
+          "km": 66,
+          "dplus": 950
+        }
+      ],
+      "distance_max": 200,
+      "dplus_max": 2560,
+      "description": "La Limousine - 36° édition Parcours de 153 km (2266 m D+), 122 km (1810 m D+), 66 km (950 m D+) Parcours randonnée de 200 km (2560 m D+)",
+      "site": "https://www.lalimousinecyclo.com",
+      "url_source": "https://www.velo-cyclosport.com/agenda/index.php?var=92442&nav3=2"
+    },
+    {
+      "id": 92526,
+      "nom": "La route de Bourgogne",
+      "date": "2027-06-05",
+      "lieu": "Arnay-le-Duc",
+      "dept_code": "21",
+      "dept_nom": "Côte-d'Or",
+      "region": "Bourgogne-Franche-Comté",
+      "lat": 47.135006,
+      "lon": 4.485836,
+      "difficulte": 9.51,
+      "parcours": [
+        {
+          "km": 125,
+          "dplus": 1570
+        },
+        {
+          "km": 100,
+          "dplus": 1160
+        },
+        {
+          "km": 80,
+          "dplus": null
+        },
+        {
+          "km": 60,
+          "dplus": null
+        }
+      ],
+      "distance_max": 125,
+      "dplus_max": 1570,
+      "description": "La route de Bourgogne avec Claudio Chiappucci - 24° édition Parcours de 125 km (1570 m D+), 100 km (1160 m D+), 80 km Randonnée gastronomique de 60 km",
+      "site": "https://www.routedebourgogne.fr",
+      "url_source": "https://www.velo-cyclosport.com/agenda/index.php?var=92526&nav3=2"
+    },
+    {
+      "id": 92467,
+      "nom": "Les Trois Ballons",
+      "date": "2027-06-05",
+      "lieu": "Ronchamp",
+      "dept_code": "70",
+      "dept_nom": "Haute-Saône",
+      "region": "Bourgogne-Franche-Comté",
+      "lat": 47.700168,
+      "lon": 6.639063,
+      "difficulte": 17.24,
+      "parcours": [
+        {
+          "km": 240,
+          "dplus": 5700
+        },
+        {
+          "km": 181,
+          "dplus": 4020
+        },
+        {
+          "km": 93,
+          "dplus": 2200
+        }
+      ],
+      "distance_max": 240,
+      "dplus_max": 5700,
+      "description": "Cyclosportive Les Trois Ballons Chef de File Parcours de 181 km (4020 m D+) et 93 km (2200 m D+) Nouveau : parcours ultra de 240 km et 5700 m D+ (ultra 4 Ballons) - format randonnée sans classement",
+      "site": "https://les3ballons.com",
+      "url_source": "https://www.velo-cyclosport.com/agenda/index.php?var=92467&nav3=2"
+    },
+    {
+      "id": 92536,
+      "nom": "2SEO_La Murataise",
+      "date": "2027-06-06",
+      "lieu": "Murat-sur-Vèbre",
+      "dept_code": "81",
+      "dept_nom": "Tarn",
+      "region": "Occitanie",
+      "lat": 43.685684,
+      "lon": 2.853874,
+      "difficulte": 11.2,
+      "parcours": [
+        {
+          "km": 135,
+          "dplus": 2069
+        },
+        {
+          "km": 96,
+          "dplus": 1459
+        },
+        {
+          "km": 16,
+          "dplus": 364
+        },
+        {
+          "km": 8,
+          "dplus": 166
+        }
+      ],
+      "distance_max": 135,
+      "dplus_max": 2069,
+      "description": "2SEO_La Murataise - 5° édition Parcours cyclosportifs : La Murataise (135km / 2069 m D+), La Lamontalarié (96km / 1459 m D+), La Condomines (59 / 764 m D+) Egalement : VTT / GRAVEL : La Camparnau (16km / 364m D+), La Fajole (8km / 166m D+) TRAIL : Le Cloutet (16km / 364 m D+), Le Causse (8km / 166 m D+)",
+      "site": "https://www.sun-stages-endurance.com/2seorganisations/",
+      "url_source": "https://www.velo-cyclosport.com/agenda/index.php?var=92536&nav3=2"
+    },
+    {
+      "id": 92422,
+      "nom": "GF Mont Ventoux",
+      "date": "2027-06-06",
+      "lieu": "Vaison la Romaine",
+      "dept_code": "84",
+      "dept_nom": "Vaucluse",
+      "region": "Provence-Alpes-Côte d'Azur",
+      "lat": 44.240968,
+      "lon": 5.075198,
+      "difficulte": 13.94,
+      "parcours": [
+        {
+          "km": 120,
+          "dplus": 3265
+        },
+        {
+          "km": 104,
+          "dplus": null
+        },
+        {
+          "km": 101,
+          "dplus": 2700
+        },
+        {
+          "km": 78,
+          "dplus": null
+        },
+        {
+          "km": 43,
+          "dplus": null
+        }
+      ],
+      "distance_max": 120,
+      "dplus_max": 3265,
+      "description": "GF Lapierre Mont Ventoux - 13° édition Départ de Vaison la Romaine, et arrivée au sommet du Mont Ventoux Parcours de 120 km (3265 m D+), 101 km (2700 m D+) Egalement parcours gravel (104 km, 78 km, 43 km) le samedi",
+      "site": "https://www.gfmontventoux.com/",
+      "url_source": "https://www.velo-cyclosport.com/agenda/index.php?var=92422&nav3=2"
+    },
+    {
+      "id": 92444,
+      "nom": "Galibier Challenge",
+      "date": "2027-06-06",
+      "lieu": "Saint-Michel-de-Maurienne",
+      "dept_code": "73",
+      "dept_nom": "Savoie",
+      "region": "Auvergne-Rhône-Alpes",
+      "lat": 45.217675,
+      "lon": 6.47587,
+      "difficulte": 13.97,
+      "parcours": [
+        {
+          "km": 110,
+          "dplus": 3350
+        },
+        {
+          "km": 90,
+          "dplus": 2600
+        },
+        {
+          "km": 75,
+          "dplus": 1500
+        },
+        {
+          "km": 35,
+          "dplus": 1900
+        }
+      ],
+      "distance_max": 110,
+      "dplus_max": 3350,
+      "description": "Galibier Challenge Parcours de 110 km (3350 m D+) : cols de Beauplan, du Télégraphe et du Galibier Egalement, grimpée chronométrée de l’enchainement Télégraphe et Galibier (35 km et 1900 m D+) Le samedi, randonnée de 90 km (2600 m D+) et 75 km (1500m D+)",
+      "site": "https://www.galibier-challenge.com",
+      "url_source": "https://www.velo-cyclosport.com/agenda/index.php?var=92444&nav3=2"
+    },
+    {
+      "id": 92457,
+      "nom": "La Faucigny Glières",
+      "date": "2027-06-06",
+      "lieu": "Bonneville",
+      "dept_code": "74",
+      "dept_nom": "Haute-Savoie",
+      "region": "Auvergne-Rhône-Alpes",
+      "lat": 46.077572,
+      "lon": 6.408066,
+      "difficulte": 10.04,
+      "parcours": [
+        {
+          "km": 88,
+          "dplus": 2000
+        }
+      ],
+      "distance_max": 88,
+      "dplus_max": 2000,
+      "description": "Cyclosportive La Faucigny Glières - 16° édition Parcours de 88 km (2000 m D+) 3 grimpées chronométrées et liaisons non chronométrées",
+      "site": "https://www.lafaucignyglieres.org/",
+      "url_source": "https://www.velo-cyclosport.com/agenda/index.php?var=92457&nav3=2"
+    },
+    {
+      "id": 92445,
+      "nom": "L'Ardéchoise",
+      "date": "2027-06-12",
+      "lieu": "Saint-Félicien",
+      "dept_code": "07",
+      "dept_nom": "Ardèche",
+      "region": "Auvergne-Rhône-Alpes",
+      "lat": 45.085937,
+      "lon": 4.62769,
+      "difficulte": 24.3,
+      "parcours": [
+        {
+          "km": 285,
+          "dplus": 5750
+        },
+        {
+          "km": 241,
+          "dplus": 4660
+        },
+        {
+          "km": 230,
+          "dplus": 4585
+        },
+        {
+          "km": 186,
+          "dplus": 3495
+        },
+        {
+          "km": 157,
+          "dplus": 2970
+        },
+        {
+          "km": 134,
+          "dplus": 2470
+        },
+        {
+          "km": 85,
+          "dplus": 1500
+        }
+      ],
+      "distance_max": 285,
+      "dplus_max": 5750,
+      "description": "L’Ardéchoise, 34° édition Parcours cyclosportifs : L’Ardéchoise Vélo Marathon : 285 km (5750 m D+) Les Sucs : 241 km (4660 m) L’Ardéchoise : 230 km (4585 m) La Volcanique : 186 km (3495 m) Monts d’Ardèche : 157 km (2970 m) Les Boutières : 134 km (2470 m) Doux : 85 km (1500 m) Egalement parcours cyclo sur plusieurs jours (1 à 4 jours)",
+      "site": "https://www.ardechoise.com",
+      "url_source": "https://www.velo-cyclosport.com/agenda/index.php?var=92445&nav3=2"
+    },
+    {
+      "id": 92329,
+      "nom": "GFNY Lourdes Tourmalet",
+      "date": "2027-06-13",
+      "lieu": "Lourdes",
+      "dept_code": "65",
+      "dept_nom": "Hautes-Pyrénées",
+      "region": "Occitanie",
+      "lat": 43.091463,
+      "lon": -0.045726,
+      "difficulte": 16.66,
+      "parcours": [
+        {
+          "km": 157,
+          "dplus": 4064
+        },
+        {
+          "km": 99,
+          "dplus": 2330
+        }
+      ],
+      "distance_max": 157,
+      "dplus_max": 4064,
+      "description": "GFNY Lourdes Tourmalet - 6° édition Parcours de 157 km (4064 m D+), 99 km (2330 m D+)",
+      "site": "https://lourdes.gfny.com",
+      "url_source": "https://www.velo-cyclosport.com/agenda/index.php?var=92329&nav3=2"
+    },
+    {
+      "id": 92323,
+      "nom": "La Mercan'Tour Bonette",
+      "date": "2027-06-13",
+      "lieu": "Guillaumes",
+      "dept_code": "06",
+      "dept_nom": "Alpes-Maritimes",
+      "region": "Provence-Alpes-Côte d'Azur",
+      "lat": 44.089224,
+      "lon": 6.853764,
+      "difficulte": 18.8,
+      "parcours": [
+        {
+          "km": 177,
+          "dplus": 4800
+        },
+        {
+          "km": 119,
+          "dplus": 2900
+        }
+      ],
+      "distance_max": 177,
+      "dplus_max": 4800,
+      "description": "La Mercan’Tour Bonette (9° édition) Parcours modifié par rapport aux précédentes années avec un départ de Guillaumes et une inversion du sens de parcours : un retour aux sources et première édition. Arrivée à Valberg Parcours de 177 km (4800 m D+) : col de la Cayolle (2326 m), Cime de la Bonette (2802 m), col de la Couillole (1678 m). Parcours de 119 km (2900 m D+) : les 2 versants du col de la Cayolle",
+      "site": "https://granfondomercantour.com/mercantour-bonette",
+      "url_source": "https://www.velo-cyclosport.com/agenda/index.php?var=92323&nav3=2"
+    },
+    {
+      "id": 92469,
+      "nom": "La Ronde Normande",
+      "date": "2027-06-13",
+      "lieu": "Gouville-sur-Mer",
+      "dept_code": "50",
+      "dept_nom": "Manche",
+      "region": "Normandie",
+      "lat": 49.099664,
+      "lon": -1.577959,
+      "difficulte": 10.33,
+      "parcours": [
+        {
+          "km": 165,
+          "dplus": 1500
+        },
+        {
+          "km": 125,
+          "dplus": null
+        },
+        {
+          "km": 85,
+          "dplus": null
+        },
+        {
+          "km": 48,
+          "dplus": null
+        }
+      ],
+      "distance_max": 165,
+      "dplus_max": 1500,
+      "description": "La ronde Normande - 3° édition Parcours de 165 km (1500 m D+), 125 km, 85 km Parcours family de 48 km",
+      "site": "https://www.cyclo-larondenormande.fr",
+      "url_source": "https://www.velo-cyclosport.com/agenda/index.php?var=92469&nav3=2"
+    },
+    {
+      "id": 92597,
+      "nom": "1440 Race",
+      "date": "2027-06-19",
+      "lieu": "Fontenay-le-Comte",
+      "dept_code": "85",
+      "dept_nom": "Vendée",
+      "region": "Pays de la Loire",
+      "lat": 46.438058,
+      "lon": -0.789114,
+      "difficulte": null,
+      "parcours": [],
+      "distance_max": null,
+      "dplus_max": null,
+      "description": "La 1440 Race, nouvelle épreuve cycliste d’endurance de 24 heures sur le Circuit de Vendée de 2,4 km, entièrement sécurisé et fermé à la circulation. L’objectif : parcourir un maximum de kilomètres en 24 heures. • 4 formats : Solo, Duo, équipe de 4 ou de 6. • Départ le samedi à 15h, arrivée le dimanche à 15h. • Maillot officiel d’une valeur de 90 € inclus pour chaque participant. • Village partenaires, animations, restauration et espace supporters.",
+      "site": "https://1440race.fr/",
+      "url_source": "https://www.velo-cyclosport.com/agenda/index.php?var=92597&nav3=2"
+    },
+    {
+      "id": 92453,
+      "nom": "La Provençale Cyclo",
+      "date": "2027-06-19",
+      "lieu": "Manosque",
+      "dept_code": "04",
+      "dept_nom": "Alpes-de-Haute-Provence",
+      "region": "Provence-Alpes-Côte d'Azur",
+      "lat": 43.835744,
+      "lon": 5.790916,
+      "difficulte": 14.69,
+      "parcours": [
+        {
+          "km": 166,
+          "dplus": 3100
+        },
+        {
+          "km": 106,
+          "dplus": 1800
+        },
+        {
+          "km": 74,
+          "dplus": 1200
+        }
+      ],
+      "distance_max": 166,
+      "dplus_max": 3100,
+      "description": "La Provençale Cyclo - 3° édition Parcours de 166 km (3100 m D+) ou 106 km (1800 m D+), avec la montagne de Lure Parcours rando de 74 km (1200 m D+)",
+      "site": "https://laprovencale-cyclo.fr/",
+      "url_source": "https://www.velo-cyclosport.com/agenda/index.php?var=92453&nav3=2"
+    },
+    {
+      "id": 92486,
+      "nom": "Alpes Verdon Tour",
+      "date": "2027-06-20",
+      "lieu": "Castellane",
+      "dept_code": "04",
+      "dept_nom": "Alpes-de-Haute-Provence",
+      "region": "Provence-Alpes-Côte d'Azur",
+      "lat": 43.846242,
+      "lon": 6.5137,
+      "difficulte": 10.85,
+      "parcours": [
+        {
+          "km": 123,
+          "dplus": 2050
+        },
+        {
+          "km": 97,
+          "dplus": 1500
+        }
+      ],
+      "distance_max": 123,
+      "dplus_max": 2050,
+      "description": "Alpes Verdon Tour - 6° édition - challenge Granfondo Alpes-Maritimes Parcours de 123 km (2050 m) ou 97 km (1500 m)",
+      "site": "https://alpesverdontour.com",
+      "url_source": "https://www.velo-cyclosport.com/agenda/index.php?var=92486&nav3=2"
+    },
+    {
+      "id": 92461,
+      "nom": "La Périgordine",
+      "date": "2027-06-20",
+      "lieu": "Le Lardin-Saint-Lazare",
+      "dept_code": "24",
+      "dept_nom": "Dordogne",
+      "region": "Nouvelle-Aquitaine",
+      "lat": 45.129644,
+      "lon": 1.225793,
+      "difficulte": 11.53,
+      "parcours": [
+        {
+          "km": 155,
+          "dplus": 2000
+        },
+        {
+          "km": 120,
+          "dplus": 1530
+        },
+        {
+          "km": 85,
+          "dplus": 890
+        }
+      ],
+      "distance_max": 155,
+      "dplus_max": 2000,
+      "description": "Cyclosportive La Périgordine Parcours de 155 km (2000 m D+), 120 km (1530 m D+), 85 km (890 m D+)",
+      "site": "https://www.laperigordine.fr",
+      "url_source": "https://www.velo-cyclosport.com/agenda/index.php?var=92461&nav3=2"
+    },
+    {
+      "id": 92470,
+      "nom": "La Ronde Champenoise",
+      "date": "2027-06-20",
+      "lieu": "Bar-sur-Aube",
+      "dept_code": "10",
+      "dept_nom": "Aube",
+      "region": "Grand Est",
+      "lat": 48.231209,
+      "lon": 4.707771,
+      "difficulte": 9.91,
+      "parcours": [
+        {
+          "km": 140,
+          "dplus": 1577
+        },
+        {
+          "km": 104,
+          "dplus": 1240
+        },
+        {
+          "km": 69,
+          "dplus": 960
+        },
+        {
+          "km": 37,
+          "dplus": null
+        }
+      ],
+      "distance_max": 140,
+      "dplus_max": 1577,
+      "description": "Bar sur Aube Chemins Blancs Cycling Race devient La Ronde Champenoise, avec des parcours 100% route Trophée Label d’Or FFC Parcours de 140 km (1577 m D+), 104 km (1240 m D+), 69 km (960 m D+)<> Egalement rando de 37 km Le samedi, parcours gravel",
+      "site": "https://rondechampenoise.com",
+      "url_source": "https://www.velo-cyclosport.com/agenda/index.php?var=92470&nav3=2"
+    },
+    {
+      "id": 92525,
+      "nom": "La Routens Chamrousse Challenge",
+      "date": "2027-06-20",
+      "lieu": "Gières",
+      "dept_code": "38",
+      "dept_nom": "Isère",
+      "region": "Auvergne-Rhône-Alpes",
+      "lat": 45.180049,
+      "lon": 5.791127,
+      "difficulte": 16.21,
+      "parcours": [
+        {
+          "km": 130,
+          "dplus": 4151
+        },
+        {
+          "km": 61,
+          "dplus": 2513
+        },
+        {
+          "km": 50,
+          "dplus": 2244
+        },
+        {
+          "km": 45,
+          "dplus": 1825
+        }
+      ],
+      "distance_max": 130,
+      "dplus_max": 4151,
+      "description": "La Routens Chamrousse Challenge - Challeng Cyclo d’Isère 2 parcours cyclosportifs : 130 km et 4151 m D+ ou 61 km et 2513 m D+ 2 parcours randonnées : 50 km et 2244 m D+ ou 45 km et 1825 m D+",
+      "site": "https://tomavelo.com/les-cyclosportives-2027",
+      "url_source": "https://www.velo-cyclosport.com/agenda/index.php?var=92525&nav3=2"
+    },
+    {
+      "id": 92535,
+      "nom": "Bol d'Or circuit Paul Ricard",
+      "date": "2027-06-26",
+      "lieu": "Le Castellet",
+      "dept_code": "83",
+      "dept_nom": "Var",
+      "region": "Provence-Alpes-Côte d'Azur",
+      "lat": 43.251284,
+      "lon": 5.792999,
+      "difficulte": null,
+      "parcours": [],
+      "distance_max": null,
+      "dplus_max": null,
+      "description": "Bol d’Or Vélo sur le circuit Paul Ricard Endurance 24 h seul ou en équipe de 2, 3, 4, 6 ou 8 coureurs Egalement format 6 h",
+      "site": "https://boldorvelo.com/",
+      "url_source": "https://www.velo-cyclosport.com/agenda/index.php?var=92535&nav3=2"
+    },
+    {
+      "id": 92396,
+      "nom": "Forest'Cime Granfondo",
+      "date": "2027-06-26",
+      "lieu": "Hauteville-Lompnes",
+      "dept_code": "01",
+      "dept_nom": "Ain",
+      "region": "Auvergne-Rhône-Alpes",
+      "lat": 45.976986,
+      "lon": 5.601785,
+      "difficulte": 13.25,
+      "parcours": [
+        {
+          "km": 140,
+          "dplus": 2800
+        },
+        {
+          "km": 105,
+          "dplus": 2400
+        }
+      ],
+      "distance_max": 140,
+      "dplus_max": 2800,
+      "description": "Forest’Cime Granfondo La deuxième des 3 étapes du Forest’Cime Challenge s’ouvre aux cyclosportifs Parcours de 140 km (2800 m D+), 105 km (2400 m D+), avec le Grand Colombier",
+      "site": "https://www.la-forestiere.com/forestcime-challenge-granfondo/forestcime-day/",
+      "url_source": "https://www.velo-cyclosport.com/agenda/index.php?var=92396&nav3=2"
+    },
+    {
+      "id": 92522,
+      "nom": "L'Ariégeoise",
+      "date": "2027-06-26",
+      "lieu": "Tarascon-sur-Ariège",
+      "dept_code": "09",
+      "dept_nom": "Ariège",
+      "region": "Occitanie",
+      "lat": 42.848524,
+      "lon": 1.604815,
+      "difficulte": 14.8,
+      "parcours": [
+        {
+          "km": 153,
+          "dplus": 3300
+        },
+        {
+          "km": 107,
+          "dplus": 2300
+        },
+        {
+          "km": 90,
+          "dplus": 1600
+        },
+        {
+          "km": 57,
+          "dplus": 700
+        }
+      ],
+      "distance_max": 153,
+      "dplus_max": 3300,
+      "description": "Cyclosportive L’Ariégeoise - 31° édition Parcours chronométrés : l’Ariégeoise de 153 km (3300 m D+), la Mountagnole de 107 km (2300 m D+), La Rapaillou (90 km, 1600 m D+) Parcours non chronométré : La Passéjade (57 km et 700 m D+) Le dimanche, parcours VTT",
+      "site": "https://www.cyclosport-ariegeoise.com",
+      "url_source": "https://www.velo-cyclosport.com/agenda/index.php?var=92522&nav3=2"
+    },
+    {
+      "id": 92438,
+      "nom": "La Tricolore - la sundgauvienne",
+      "date": "2027-06-26",
+      "lieu": "Hégenheim",
+      "dept_code": "68",
+      "dept_nom": "Haut-Rhin",
+      "region": "Grand Est",
+      "lat": 47.561517,
+      "lon": 7.526553,
+      "difficulte": 10.57,
+      "parcours": [
+        {
+          "km": 126,
+          "dplus": 1924
+        },
+        {
+          "km": 50,
+          "dplus": 566
+        }
+      ],
+      "distance_max": 126,
+      "dplus_max": 1924,
+      "description": "La sundgauvienne - 3° édition La sundgauvienne devient la Tricolore en 2027 et intègre les Championnats de France de Cyclisme en Sud Alsace Parcours de 126 km (1924 m D+), 50 km (566 m D+)",
+      "site": "https://lasundgauvienne.fr",
+      "url_source": "https://www.velo-cyclosport.com/agenda/index.php?var=92438&nav3=2"
+    },
+    {
+      "id": 92528,
+      "nom": "Cyclosportive Chevreuse",
+      "date": "2027-06-27",
+      "lieu": "Saint-Rémy-lès-Chevreuse",
+      "dept_code": "78",
+      "dept_nom": "Yvelines",
+      "region": "Île-de-France",
+      "lat": 48.702575,
+      "lon": 2.069613,
+      "difficulte": 9.09,
+      "parcours": [
+        {
+          "km": 149,
+          "dplus": 1244
+        },
+        {
+          "km": 114,
+          "dplus": 933
+        },
+        {
+          "km": 83,
+          "dplus": 766
+        },
+        {
+          "km": 44,
+          "dplus": 440
+        }
+      ],
+      "distance_max": 149,
+      "dplus_max": 1244,
+      "description": "Cyclosportive Chevreuse - 1° édition - trophée de France Granfondo Parcours de 149 km (1244 m D+), 114 km (933 m D+), 83 km (766 m D+) Egalement parcours rando de 44 km (440 m D+) La veille, le samedi, parcours gravel",
+      "site": "https://cyclosportive-chevreuse.com/",
+      "url_source": "https://www.velo-cyclosport.com/agenda/index.php?var=92528&nav3=2"
+    },
+    {
+      "id": 92339,
+      "nom": "L'Alsacienne",
+      "date": "2027-06-27",
+      "lieu": "lac de Kruth - Wildenstein",
+      "dept_code": "68",
+      "dept_nom": "Haut-Rhin",
+      "region": "Grand Est",
+      "lat": 47.946263,
+      "lon": 6.95332,
+      "difficulte": 19.55,
+      "parcours": [
+        {
+          "km": 195,
+          "dplus": 4900
+        },
+        {
+          "km": 150,
+          "dplus": 3800
+        },
+        {
+          "km": 120,
+          "dplus": 2800
+        },
+        {
+          "km": 75,
+          "dplus": 1700
+        },
+        {
+          "km": 56,
+          "dplus": 1100
+        }
+      ],
+      "distance_max": 195,
+      "dplus_max": 4900,
+      "description": "Départ et arrivée sur le barrage du lac de Kruth - Wildenstein Nouveaux parcours Parcours de 195 km (4900 m D+), 150 km (3800 m D+), 120 km (2800 m D+) Egalement parcours randonnées de 75 km (1700 m D+) ou 56 km (1100 m D+)",
+      "site": "https://www.alsacienne-cyclo.org",
+      "url_source": "https://www.velo-cyclosport.com/agenda/index.php?var=92339&nav3=2"
+    },
+    {
+      "id": 92426,
+      "nom": "Marmotte Granfondo Alpes",
+      "date": "2027-06-27",
+      "lieu": "Le Bourg d'Oisans",
+      "dept_code": "38",
+      "dept_nom": "Isère",
+      "region": "Auvergne-Rhône-Alpes",
+      "lat": 45.055004,
+      "lon": 6.029767,
+      "difficulte": 19.01,
+      "parcours": [
+        {
+          "km": 177,
+          "dplus": 4900
+        }
+      ],
+      "distance_max": 177,
+      "dplus_max": 4900,
+      "description": "Marmotte Granfondo Alpes - 46° édition Parcours de 177 km (4900 m D+) Départ de Bourg-d’Oisans. Ascension du col du Glandon, col du Télégraphe (11,5 km à 7,3%), col du Galibier (17,6 km à 7%) et montée de l’Alpe-d’Huez (13 km à 8%)",
+      "site": "https://lepapemarmottegranfondoalpes.com",
+      "url_source": "https://www.velo-cyclosport.com/agenda/index.php?var=92426&nav3=2"
+    },
+    {
+      "id": 92427,
+      "nom": "Le Tour du Mont Blanc",
+      "date": "2027-07-03",
+      "lieu": "Les Saisies",
+      "dept_code": "73",
+      "dept_nom": "Savoie",
+      "region": "Auvergne-Rhône-Alpes",
+      "lat": 45.746944,
+      "lon": 6.506111,
+      "difficulte": 30.78,
+      "parcours": [
+        {
+          "km": 330,
+          "dplus": 8300
+        }
+      ],
+      "distance_max": 330,
+      "dplus_max": 8300,
+      "description": "Le Tour du Mont-Blanc - 15° édition - 330 km et 8300 m de dénivelé en 1 jour, en solo ou en relais à 2",
+      "site": "https://www.letourdumontblanc.fr",
+      "url_source": "https://www.velo-cyclosport.com/agenda/index.php?var=92427&nav3=2"
+    },
+    {
+      "id": 92455,
+      "nom": "Les Copains",
+      "date": "2027-07-03",
+      "lieu": "Ambert",
+      "dept_code": "63",
+      "dept_nom": "Puy-de-Dôme",
+      "region": "Auvergne-Rhône-Alpes",
+      "lat": 45.550615,
+      "lon": 3.739414,
+      "difficulte": 14.06,
+      "parcours": [
+        {
+          "km": 125,
+          "dplus": 3272
+        },
+        {
+          "km": 107,
+          "dplus": 2150
+        },
+        {
+          "km": 81,
+          "dplus": 1692
+        },
+        {
+          "km": 63,
+          "dplus": null
+        }
+      ],
+      "distance_max": 125,
+      "dplus_max": 3272,
+      "description": "Cyclosportive Les Copains - 39° édition Parcours le samedi de 125 km (3272 m D+), 107 km (2150 m D+), 81 km (1692 m D+) ou 63 km Egalement parcours sur 2 jours (212 km et 3970 m D+), sur 3 jours (345 km et 6830 m D+)",
+      "site": "https://www.cyclolescopains.fr",
+      "url_source": "https://www.velo-cyclosport.com/agenda/index.php?var=92455&nav3=2"
+    },
+    {
+      "id": 92524,
+      "nom": "La Grenobloise",
+      "date": "2027-07-04",
+      "lieu": "Sarcenas",
+      "dept_code": "38",
+      "dept_nom": "Isère",
+      "region": "Auvergne-Rhône-Alpes",
+      "lat": 45.273864,
+      "lon": 5.758558,
+      "difficulte": 15.8,
+      "parcours": [
+        {
+          "km": 114,
+          "dplus": 4087
+        },
+        {
+          "km": 75,
+          "dplus": 2844
+        },
+        {
+          "km": 22,
+          "dplus": 1297
+        }
+      ],
+      "distance_max": 114,
+      "dplus_max": 4087,
+      "description": "La Grenobloise - 2° édition - Challenge Cyclo d’Isère Cyclosportive au coeur du massif de la Chartreuse Parcours cyclosportifs de 114 km (4087 m D+) et 75 km (2844 m D+) Parcours randonnée de 22km et 1297 m D+",
+      "site": "https://www.facebook.com/profile.php?id=61568470994316",
+      "url_source": "https://www.velo-cyclosport.com/agenda/index.php?var=92524&nav3=2"
+    },
+    {
+      "id": 92458,
+      "nom": "La JPP - Neuf de Coeur",
+      "date": "2027-07-04",
+      "lieu": "Cluses",
+      "dept_code": "74",
+      "dept_nom": "Haute-Savoie",
+      "region": "Auvergne-Rhône-Alpes",
+      "lat": 46.06039,
+      "lon": 6.580582,
+      "difficulte": 13.9,
+      "parcours": [
+        {
+          "km": 130,
+          "dplus": 3164
+        },
+        {
+          "km": 100,
+          "dplus": 2400
+        },
+        {
+          "km": 70,
+          "dplus": 1474
+        }
+      ],
+      "distance_max": 130,
+      "dplus_max": 3164,
+      "description": "Cyclosportive La JPP - Neuf de Coeur - 15° édition Parcours de 130 km (3164 m D+), 100 km (2400 m D+) et 70 km (1474 m D+) Départ de Cluses et arrivée aux Carroz Epreuve au profit de l’association Neuf de Coeur",
+      "site": "https://www.cyclo-jpp.com",
+      "url_source": "https://www.velo-cyclosport.com/agenda/index.php?var=92458&nav3=2"
+    },
+    {
+      "id": 92563,
+      "nom": "La Pyrénéenne",
+      "date": "2027-07-04",
+      "lieu": "Saint-Lary-Soulan",
+      "dept_code": "65",
+      "dept_nom": "Hautes-Pyrénées",
+      "region": "Occitanie",
+      "lat": 42.815829,
+      "lon": 0.320509,
+      "difficulte": 19.91,
+      "parcours": [
+        {
+          "km": 190,
+          "dplus": 5150
+        },
+        {
+          "km": 170,
+          "dplus": 3750
+        },
+        {
+          "km": 125,
+          "dplus": 3265
+        },
+        {
+          "km": 105,
+          "dplus": 1850
+        }
+      ],
+      "distance_max": 190,
+      "dplus_max": 5150,
+      "description": "Cyclosportive La Pyrénéenne - 21° édition Parcours de 190 km (5150 m D+), 170 km (3750 m D+), 125 km (3265 m D+), 105 km (1850 m D+)",
+      "site": "https://www.lapyreneennecyclo.com",
+      "url_source": "https://www.velo-cyclosport.com/agenda/index.php?var=92563&nav3=2"
+    },
+    {
+      "id": 92430,
+      "nom": "Etape du Tour : Cluses - les Saisies",
+      "date": "2027-07-11",
+      "lieu": "Cluses",
+      "dept_code": "74",
+      "dept_nom": "Haute-Savoie",
+      "region": "Auvergne-Rhône-Alpes",
+      "lat": 46.06039,
+      "lon": 6.580582,
+      "difficulte": 18.28,
+      "parcours": [
+        {
+          "km": 154,
+          "dplus": 4850
+        }
+      ],
+      "distance_max": 154,
+      "dplus_max": 4850,
+      "description": "Etape du Tour 35° édition : Cluses - les Saisies Parcours de 154 km et 4850 m D+",
+      "site": "https://www.letapedutourdefrance.com",
+      "url_source": "https://www.velo-cyclosport.com/agenda/index.php?var=92430&nav3=2"
+    },
+    {
+      "id": 92607,
+      "nom": "Granfondo Col de la Loze",
+      "date": "2027-07-11",
+      "lieu": "Brides-les-Bains",
+      "dept_code": "73",
+      "dept_nom": "Savoie",
+      "region": "Auvergne-Rhône-Alpes",
+      "lat": 45.45441,
+      "lon": 6.571562,
+      "difficulte": 16.51,
+      "parcours": [
+        {
+          "km": 117,
+          "dplus": 4377
+        },
+        {
+          "km": 53,
+          "dplus": 2424
+        },
+        {
+          "km": 46,
+          "dplus": 2141
+        },
+        {
+          "km": 30,
+          "dplus": 740
+        }
+      ],
+      "distance_max": 117,
+      "dplus_max": 4377,
+      "description": "Granfondo Col de la Loze - 8° édition Parcours de 117 km (4377 m D+), 53 km (2424 m D+), 46 km (2141 m D+), 30 km (740 m D+)",
+      "site": "https://coldelalozebyblb.com",
+      "url_source": "https://www.velo-cyclosport.com/agenda/index.php?var=92607&nav3=2"
+    },
+    {
+      "id": 92545,
+      "nom": "GFNY Grand Ballon",
+      "date": "2027-07-18",
+      "lieu": "Thann",
+      "dept_code": "68",
+      "dept_nom": "Haut-Rhin",
+      "region": "Grand Est",
+      "lat": 47.810702,
+      "lon": 7.102382,
+      "difficulte": 16.33,
+      "parcours": [
+        {
+          "km": 146,
+          "dplus": 4043
+        },
+        {
+          "km": 70,
+          "dplus": 1826
+        }
+      ],
+      "distance_max": 146,
+      "dplus_max": 4043,
+      "description": "GFNY Grand Ballon Parcours de 146 km (4043 m D+), 70 km (1826 m D+)",
+      "site": "https://grandballon.gfny.com",
+      "url_source": "https://www.velo-cyclosport.com/agenda/index.php?var=92545&nav3=2"
+    },
+    {
+      "id": 92608,
+      "nom": "La Matthieu Ladagnous",
+      "date": "2027-07-18",
+      "lieu": "Asson",
+      "dept_code": "64",
+      "dept_nom": "Pyrénées-Atlantiques",
+      "region": "Nouvelle-Aquitaine",
+      "lat": 43.139197,
+      "lon": -0.255128,
+      "difficulte": 14.59,
+      "parcours": [
+        {
+          "km": 142,
+          "dplus": 3330
+        },
+        {
+          "km": 124,
+          "dplus": 2930
+        },
+        {
+          "km": 93,
+          "dplus": 2030
+        },
+        {
+          "km": 71,
+          "dplus": 950
+        }
+      ],
+      "distance_max": 142,
+      "dplus_max": 3330,
+      "description": "La Matthieu Ladagnous - 6° édition Parcours de 142 km (3330 m D+), 124 km (2930 m D+), 93 km (2030 m D+), 71 km (950 m D+)",
+      "site": "https://lamatthieuladagnous.fr",
+      "url_source": "https://www.velo-cyclosport.com/agenda/index.php?var=92608&nav3=2"
+    },
+    {
+      "id": 92556,
+      "nom": "Courir pour la Paix",
+      "date": "2027-07-24",
+      "lieu": "Chailly-sur-Armançon",
+      "dept_code": "21",
+      "dept_nom": "Côte-d'Or",
+      "region": "Bourgogne-Franche-Comté",
+      "lat": 47.274374,
+      "lon": 4.48867,
+      "difficulte": 9.77,
+      "parcours": [
+        {
+          "km": 138,
+          "dplus": 1550
+        },
+        {
+          "km": 110,
+          "dplus": 1200
+        },
+        {
+          "km": 74,
+          "dplus": 950
+        }
+      ],
+      "distance_max": 138,
+      "dplus_max": 1550,
+      "description": "Courir pour la Paix - Trophée Passion Parcours de 138 km (1550 m D+), 110 km (1200 m D+) et 74 km (950 m D+)",
+      "site": "https://www.courirpourlapaix.com",
+      "url_source": "https://www.velo-cyclosport.com/agenda/index.php?var=92556&nav3=2"
+    },
+    {
+      "id": 92459,
+      "nom": "Lélex Pays de Gex",
+      "date": "2027-07-24",
+      "lieu": "Pays de Gex",
+      "dept_code": "01",
+      "dept_nom": "Ain",
+      "region": "Auvergne-Rhône-Alpes",
+      "lat": 46.303177,
+      "lon": 5.940515,
+      "difficulte": 12.08,
+      "parcours": [
+        {
+          "km": 120,
+          "dplus": 2530
+        },
+        {
+          "km": 81,
+          "dplus": 1530
+        }
+      ],
+      "distance_max": 120,
+      "dplus_max": 2530,
+      "description": "Lélex Pays de Gex, cyclosportive sur les traces des routes du Tour de l’Ain - 6° édition Parcours de 120 km (2530 m D+), 81 km (1530 m D+)",
+      "site": "https://www.lelexpaysdegexcyclo.com",
+      "url_source": "https://www.velo-cyclosport.com/agenda/index.php?var=92459&nav3=2"
+    },
+    {
+      "id": 92325,
+      "nom": "GF PraLoup",
+      "date": "2027-07-25",
+      "lieu": "Pra Loup",
+      "dept_code": "04",
+      "dept_nom": "Alpes-de-Haute-Provence",
+      "region": "Provence-Alpes-Côte d'Azur",
+      "lat": 44.367755,
+      "lon": 6.604736,
+      "difficulte": 17.0,
+      "parcours": [
+        {
+          "km": 150,
+          "dplus": 4300
+        },
+        {
+          "km": 84,
+          "dplus": 2400
+        },
+        {
+          "km": 38,
+          "dplus": 950
+        }
+      ],
+      "distance_max": 150,
+      "dplus_max": 4300,
+      "description": "GF PraLoup - 2° édition Challenge Cyclo’Tour Materiel-Velo.com Parcours de 150 km (4300 m D+), 84 km (2400 m D+), 38 km (950 m D+)",
+      "site": "https://www.gfpraloup.com/",
+      "url_source": "https://www.velo-cyclosport.com/agenda/index.php?var=92325&nav3=2"
+    },
+    {
+      "id": 92241,
+      "nom": "La Vélotoise",
+      "date": "2027-08-01",
+      "lieu": "Figeac",
+      "dept_code": "46",
+      "dept_nom": "Lot",
+      "region": "Occitanie",
+      "lat": 44.612443,
+      "lon": 2.035576,
+      "difficulte": 10.52,
+      "parcours": [
+        {
+          "km": 122,
+          "dplus": 1940
+        },
+        {
+          "km": 100,
+          "dplus": 1799
+        },
+        {
+          "km": 73,
+          "dplus": 994
+        }
+      ],
+      "distance_max": 122,
+      "dplus_max": 1940,
+      "description": "Cyclosportive « La Vélotoise » - 25° édition Toujours Parrainée par David MONCOUTIE Trophée Cyclosportives FFC Occitanie Parcours cyclosportifs (ou randonnée) : - Vélotoise : 122 km et 1 940 m D+ (Openrunner N° 23086208) - Figeacoise : 100 km et 1 799 m D+ (Openrunner N° 23086290) Parcours randonnée : 73 km et 994 m D+ (Openrunner N° 23086306) Départ groupé à partir de 8 h 30 avec décalage de 15 mn en fonction des circuits Encore le Maillot « Collector » Offert aux 600 premiers inscrits (Taille garantie jusqu’au 1er juin) Super Tombola : un vélo Votre Photo Gratuite sur le site internet",
+      "site": "http://www.lavelotoise.fr",
+      "url_source": "https://www.velo-cyclosport.com/agenda/index.php?var=92241&nav3=2"
+    },
+    {
+      "id": 92487,
+      "nom": "Les Cimes du Mercantour",
+      "date": "2027-08-01",
+      "lieu": "Breil-sur-Roya",
+      "dept_code": "06",
+      "dept_nom": "Alpes-Maritimes",
+      "region": "Provence-Alpes-Côte d'Azur",
+      "lat": 43.937465,
+      "lon": 7.513929,
+      "difficulte": 12.62,
+      "parcours": [
+        {
+          "km": 112,
+          "dplus": 2800
+        },
+        {
+          "km": 29,
+          "dplus": 1300
+        }
+      ],
+      "distance_max": 112,
+      "dplus_max": 2800,
+      "description": "Les Cimes du Mercantour Challenge Granfondo Alpes-Maritimes Parcours de 112 km (2800 m D+), 29 km (1300 m D+)",
+      "site": "https://cimesdumercantour.com",
+      "url_source": "https://www.velo-cyclosport.com/agenda/index.php?var=92487&nav3=2"
+    },
+    {
+      "id": 92324,
+      "nom": "GF Orcières",
+      "date": "2027-08-08",
+      "lieu": "Orcières",
+      "dept_code": "05",
+      "dept_nom": "Hautes-Alpes",
+      "region": "Provence-Alpes-Côte d'Azur",
+      "lat": 44.695221,
+      "lon": 6.320161,
+      "difficulte": 14.32,
+      "parcours": [
+        {
+          "km": 134,
+          "dplus": 3300
+        },
+        {
+          "km": 78,
+          "dplus": 2000
+        },
+        {
+          "km": 48,
+          "dplus": 931
+        }
+      ],
+      "distance_max": 134,
+      "dplus_max": 3300,
+      "description": "GF Orcières - 4° édition Parcours de 134 km (3300 m D+) ou 78 km (2000 m D+) Egalement rando de 48 km (931 m D+)",
+      "site": "https://www.gforcieres.com",
+      "url_source": "https://www.velo-cyclosport.com/agenda/index.php?var=92324&nav3=2"
+    },
+    {
+      "id": 92472,
+      "nom": "L'Etape du Tour femmes",
+      "date": "2027-08-08",
+      "lieu": "Saint-Genès-Champanelle",
+      "dept_code": "63",
+      "dept_nom": "Puy-de-Dôme",
+      "region": "Auvergne-Rhône-Alpes",
+      "lat": 45.740506,
+      "lon": 3.027724,
+      "difficulte": 12.32,
+      "parcours": [
+        {
+          "km": 138,
+          "dplus": 2460
+        }
+      ],
+      "distance_max": 138,
+      "dplus_max": 2460,
+      "description": "L’Etape du Tour femmes - 3° édition Départ depuis le circuit de Charade et arrivée au Panoramique des Dômes Parcours de 138 km et 2460 m D+",
+      "site": "https://www.letourfemmes.fr/fr/etape-du-tour-de-france-femmes-avec-zwift",
+      "url_source": "https://www.velo-cyclosport.com/agenda/index.php?var=92472&nav3=2"
+    },
+    {
+      "id": 92549,
+      "nom": "L'Etape Sanfloraine",
+      "date": "2027-08-15",
+      "lieu": "Saint-Flour",
+      "dept_code": "15",
+      "dept_nom": "Cantal",
+      "region": "Auvergne-Rhône-Alpes",
+      "lat": 45.03255,
+      "lon": 3.100088,
+      "difficulte": 14.73,
+      "parcours": [
+        {
+          "km": 159,
+          "dplus": 3200
+        },
+        {
+          "km": 122,
+          "dplus": 2329
+        },
+        {
+          "km": 86,
+          "dplus": null
+        },
+        {
+          "km": 53,
+          "dplus": null
+        }
+      ],
+      "distance_max": 159,
+      "dplus_max": 3200,
+      "description": "Cyclosportive L’Etape Sanfloraine - 25° édition - Cyclo’Tour Matériel Vélo Parcours de 159 km (3200 m D+), 122 km (2329 m D+) Egalement parcours de 86 km et 53 km",
+      "site": "https://www.etape-sanfloraine.fr",
+      "url_source": "https://www.velo-cyclosport.com/agenda/index.php?var=92549&nav3=2"
+    },
+    {
+      "id": 92568,
+      "nom": "Mercan'Tour Turini Vésubie",
+      "date": "2027-08-22",
+      "lieu": "Roquebillière",
+      "dept_code": "06",
+      "dept_nom": "Alpes-Maritimes",
+      "region": "Provence-Alpes-Côte d'Azur",
+      "lat": 44.012563,
+      "lon": 7.307682,
+      "difficulte": 14.23,
+      "parcours": [
+        {
+          "km": 118,
+          "dplus": 3400
+        },
+        {
+          "km": 97,
+          "dplus": 2700
+        }
+      ],
+      "distance_max": 118,
+      "dplus_max": 3400,
+      "description": "Mercan’Tour Turini Vésubie - 1° édition Parcours de 118 km (3400 m D+) ou 97 km (2700 m D+)",
+      "site": "https://granfondomercantour.com/",
+      "url_source": "https://www.velo-cyclosport.com/agenda/index.php?var=92568&nav3=2"
+    },
+    {
+      "id": 92521,
+      "nom": "Grand Huit Luxeuil Vosges du Sud",
+      "date": "2027-08-28",
+      "lieu": "Luxeuil-les-Bains",
+      "dept_code": "70",
+      "dept_nom": "Haute-Saône",
+      "region": "Bourgogne-Franche-Comté",
+      "lat": 47.816841,
+      "lon": 6.381111,
+      "difficulte": 16.78,
+      "parcours": [
+        {
+          "km": 182,
+          "dplus": 3800
+        },
+        {
+          "km": 115,
+          "dplus": 2140
+        },
+        {
+          "km": 62,
+          "dplus": 900
+        }
+      ],
+      "distance_max": 182,
+      "dplus_max": 3800,
+      "description": "Grand Huit Luxeuil Vosges du Sud - 3° édition Parcours de 182 km (3800 m D+), 115 km (2140 m D+) Egalement parcours de 62 km (900 m D+)",
+      "site": "http://grandhuit-luxeuil-vosges-sud.fr/",
+      "url_source": "https://www.velo-cyclosport.com/agenda/index.php?var=92521&nav3=2"
+    },
+    {
+      "id": 92557,
+      "nom": "La Louis Pasteur",
+      "date": "2027-08-28",
+      "lieu": "Dole",
+      "dept_code": "39",
+      "dept_nom": "Jura",
+      "region": "Bourgogne-Franche-Comté",
+      "lat": 47.089252,
+      "lon": 5.487841,
+      "difficulte": 9.11,
+      "parcours": [
+        {
+          "km": 130,
+          "dplus": 1400
+        },
+        {
+          "km": 80,
+          "dplus": 670
+        },
+        {
+          "km": 40,
+          "dplus": null
+        }
+      ],
+      "distance_max": 130,
+      "dplus_max": 1400,
+      "description": "Cyclosportive La Louis Pasteur - 33° édition - Trophée Passion Parcours de 130 km (1400 m D+), 80 km (670 m D+) Egalement parcours en format randonnée et parcours de 40 km",
+      "site": "https://cyclosportive-lalouispasteur.fr",
+      "url_source": "https://www.velo-cyclosport.com/agenda/index.php?var=92557&nav3=2"
+    },
+    {
+      "id": 92479,
+      "nom": "La Cycl' Roquefort",
+      "date": "2027-09-05",
+      "lieu": "Roquefort-sur-Soulzon",
+      "dept_code": "12",
+      "dept_nom": "Aveyron",
+      "region": "Occitanie",
+      "lat": 43.974566,
+      "lon": 2.992022,
+      "difficulte": 11.47,
+      "parcours": [
+        {
+          "km": 137,
+          "dplus": 2150
+        },
+        {
+          "km": 103,
+          "dplus": 1550
+        },
+        {
+          "km": 60,
+          "dplus": 860
+        }
+      ],
+      "distance_max": 137,
+      "dplus_max": 2150,
+      "description": "La Cycl’Roquefort - 9° édition Deux parcours au choix 137 km (2150 m D+) ou 103 km (1550 m D+) Parcours randonnée de 60 km (860 m D+) Le samedi, rando gravel",
+      "site": "https://cycl-roquefort.com",
+      "url_source": "https://www.velo-cyclosport.com/agenda/index.php?var=92479&nav3=2"
+    },
+    {
+      "id": 92481,
+      "nom": "La Jean-François Bernard",
+      "date": "2027-09-05",
+      "lieu": "Corbigny",
+      "dept_code": "58",
+      "dept_nom": "Nièvre",
+      "region": "Bourgogne-Franche-Comté",
+      "lat": 47.257357,
+      "lon": 3.684372,
+      "difficulte": 11.54,
+      "parcours": [
+        {
+          "km": 141,
+          "dplus": 2137
+        },
+        {
+          "km": 95,
+          "dplus": 1404
+        },
+        {
+          "km": 62,
+          "dplus": 941
+        }
+      ],
+      "distance_max": 141,
+      "dplus_max": 2137,
+      "description": "La Jean-François Bernard - 22° édition - Trophée Passion La cyclosportive des Grands Lacs du Morvan Parcours de 141 km (2137 m D+), 95 km (1404 m), 62 km (941 m)",
+      "site": "https://lajeanfrancoisbernard.fr",
+      "url_source": "https://www.velo-cyclosport.com/agenda/index.php?var=92481&nav3=2"
+    },
+    {
+      "id": 92478,
+      "nom": "La Transju' Cyclo",
+      "date": "2027-09-05",
+      "lieu": "Champagnole",
+      "dept_code": "39",
+      "dept_nom": "Jura",
+      "region": "Bourgogne-Franche-Comté",
+      "lat": 46.746091,
+      "lon": 5.905725,
+      "difficulte": 11.67,
+      "parcours": [
+        {
+          "km": 230,
+          "dplus": 3700
+        },
+        {
+          "km": 160,
+          "dplus": 2000
+        },
+        {
+          "km": 110,
+          "dplus": 1500
+        },
+        {
+          "km": 70,
+          "dplus": 1000
+        }
+      ],
+      "distance_max": 230,
+      "dplus_max": 3700,
+      "description": "La Transju’ Cyclo - trophée Label d’Or FFC Parcours de 160 km (2000 m D+), 110 km (1500 m D+), 70 km (1000 m D+) Parcours de 70 km également sous forme de randonnée. Le samedi : rando itinérante sur 2 jours : 230km (3700 m D+) et la kids (3 à 6 ans)",
+      "site": "https://www.latransju.com/evenements/la-transju-cyclo/",
+      "url_source": "https://www.velo-cyclosport.com/agenda/index.php?var=92478&nav3=2"
+    },
+    {
+      "id": 92558,
+      "nom": "La Sancy Arc en Ciel By Laurent Brochard",
+      "date": "2027-09-11",
+      "lieu": "Chambon-sur-Lac",
+      "dept_code": "63",
+      "dept_nom": "Puy-de-Dôme",
+      "region": "Auvergne-Rhône-Alpes",
+      "lat": 45.570644,
+      "lon": 2.895611,
+      "difficulte": 13.74,
+      "parcours": [
+        {
+          "km": 154,
+          "dplus": 2850
+        },
+        {
+          "km": 100,
+          "dplus": 1850
+        },
+        {
+          "km": 90,
+          "dplus": null
+        },
+        {
+          "km": 77,
+          "dplus": 1650
+        },
+        {
+          "km": 30,
+          "dplus": null
+        },
+        {
+          "km": 20,
+          "dplus": null
+        }
+      ],
+      "distance_max": 154,
+      "dplus_max": 2850,
+      "description": "La Sancy Arc en Ciel By Laurent Brochard 3 parcours cyclosportifs : 154 km (2850 m D+), 100 km (1850 m D+), 77km (1650 m D+) 2 parcours Gravel : 80/90 km avec 3 sections spéciales - 30 km Rando 1 CycloRando Gourmande de 20 km -",
+      "site": "https://laurentbrochard.com",
+      "url_source": "https://www.velo-cyclosport.com/agenda/index.php?var=92558&nav3=2"
+    },
+    {
+      "id": 92559,
+      "nom": "La Lapébie",
+      "date": "2027-09-12",
+      "lieu": "Bagnères-de-Luchon",
+      "dept_code": "31",
+      "dept_nom": "Haute-Garonne",
+      "region": "Occitanie",
+      "lat": 42.788963,
+      "lon": 0.592943,
+      "difficulte": 14.24,
+      "parcours": [
+        {
+          "km": 121,
+          "dplus": 3380
+        },
+        {
+          "km": 105,
+          "dplus": 2227
+        },
+        {
+          "km": 58,
+          "dplus": 886
+        }
+      ],
+      "distance_max": 121,
+      "dplus_max": 3380,
+      "description": "La Lapébie <> Parcours de 121 km (3380 m D+) avec arrivée à Superbagnères, 105 km ( 2227 m D+) Egalement cyclo de 58 km (886 m D+)",
+      "site": "https://lalapebie.fr/",
+      "url_source": "https://www.velo-cyclosport.com/agenda/index.php?var=92559&nav3=2"
+    },
+    {
+      "id": 92482,
+      "nom": "La Néodomienne Cyclo",
+      "date": "2027-09-12",
+      "lieu": "Neuves-Maisons",
+      "dept_code": "54",
+      "dept_nom": "Meurthe-et-Moselle",
+      "region": "Grand Est",
+      "lat": 48.614365,
+      "lon": 6.106728,
+      "difficulte": 9.42,
+      "parcours": [
+        {
+          "km": 86,
+          "dplus": 1050
+        },
+        {
+          "km": 66,
+          "dplus": 730
+        }
+      ],
+      "distance_max": 86,
+      "dplus_max": 1050,
+      "description": "La Néodomienne Cyclo - 8° édition Parcours de 12’ km (1550 m D+), 86 km (1050 m D+) Egalement parcours rando de 66 km (730 m D+)",
+      "site": "https://laneodomienne-cyclosportive.netlify.app",
+      "url_source": "https://www.velo-cyclosport.com/agenda/index.php?var=92482&nav3=2"
+    },
+    {
+      "id": 92554,
+      "nom": "La Raymond Martin",
+      "date": "2027-09-12",
+      "lieu": "Oncy-sur-Ecole",
+      "dept_code": "91",
+      "dept_nom": "Essonne",
+      "region": "Île-de-France",
+      "lat": 48.381548,
+      "lon": 2.475284,
+      "difficulte": 8.76,
+      "parcours": [
+        {
+          "km": 155,
+          "dplus": 1100
+        },
+        {
+          "km": 95,
+          "dplus": null
+        }
+      ],
+      "distance_max": 155,
+      "dplus_max": 1100,
+      "description": "Cyclosportive La Raymond Martin - 10° édition - Trophée Passion Parcours de 155 km (1100 m D+) et 95 km",
+      "site": "https://www.aaoc-wissous.fr",
+      "url_source": "https://www.velo-cyclosport.com/agenda/index.php?var=92554&nav3=2"
+    },
+    {
+      "id": 92595,
+      "nom": "La Serre-Ponçon",
+      "date": "2027-09-12",
+      "lieu": "Savines-le-Lac",
+      "dept_code": "05",
+      "dept_nom": "Hautes-Alpes",
+      "region": "Provence-Alpes-Côte d'Azur",
+      "lat": 44.526129,
+      "lon": 6.403767,
+      "difficulte": 10.22,
+      "parcours": [
+        {
+          "km": 100,
+          "dplus": 2000
+        },
+        {
+          "km": 75,
+          "dplus": 1500
+        },
+        {
+          "km": 74,
+          "dplus": null
+        }
+      ],
+      "distance_max": 100,
+      "dplus_max": 2000,
+      "description": "La Serre-Ponçon, 2ème édition Autour du Lac de Serre-Ponçon, 2 parcours chronométrés 100 km (2000 m D+) et 75 km (1500 m D+) et 1 randonnée 74 km",
+      "site": "https://www.facebook.com/p/La-Serre-Pon%C3%A7on-Cyclosportive-61578429616459/",
+      "url_source": "https://www.velo-cyclosport.com/agenda/index.php?var=92595&nav3=2"
+    },
+    {
+      "id": 92603,
+      "nom": "La Lucien Aimar",
+      "date": "2027-09-19",
+      "lieu": "Hyères",
+      "dept_code": "83",
+      "dept_nom": "Var",
+      "region": "Provence-Alpes-Côte d'Azur",
+      "lat": 43.105567,
+      "lon": 6.1759,
+      "difficulte": 9.48,
+      "parcours": [
+        {
+          "km": 120,
+          "dplus": 1600
+        },
+        {
+          "km": 95,
+          "dplus": 1080
+        },
+        {
+          "km": 66,
+          "dplus": null
+        },
+        {
+          "km": 23,
+          "dplus": null
+        }
+      ],
+      "distance_max": 120,
+      "dplus_max": 1600,
+      "description": "La Lucien Aimar Parcours de 120 km (1600 m D+), 95 km (1080 m D+), 66 km et 23 km",
+      "site": "https://www.facebook.com/p/Course-Lucien-AIMAR-61586682482791/?locale=fr_FR",
+      "url_source": "https://www.velo-cyclosport.com/agenda/index.php?var=92603&nav3=2"
+    },
+    {
+      "id": 92553,
+      "nom": "La Mazamétaine",
+      "date": "2027-09-19",
+      "lieu": "Mazamet",
+      "dept_code": "81",
+      "dept_nom": "Tarn",
+      "region": "Occitanie",
+      "lat": 43.491004,
+      "lon": 2.376469,
+      "difficulte": 13.2,
+      "parcours": [
+        {
+          "km": 124,
+          "dplus": 2934
+        },
+        {
+          "km": 91,
+          "dplus": 2086
+        },
+        {
+          "km": 63,
+          "dplus": 1700
+        }
+      ],
+      "distance_max": 124,
+      "dplus_max": 2934,
+      "description": "La Mazamétaine, la cyclosportive de la Montagne Noire - 25° édition Parcours de 124 km (2934 m D+), 91 km (2086 m D+) Parcours gravel de 63 km (1700 m D+)",
+      "site": "https://lajalabert.uvmazamet.fr/",
+      "url_source": "https://www.velo-cyclosport.com/agenda/index.php?var=92553&nav3=2"
+    },
+    {
+      "id": 92523,
+      "nom": "L'impériale",
+      "date": "2027-09-26",
+      "lieu": "Laffrey",
+      "dept_code": "38",
+      "dept_nom": "Isère",
+      "region": "Auvergne-Rhône-Alpes",
+      "lat": 45.024603,
+      "lon": 5.772652,
+      "difficulte": 16.06,
+      "parcours": [
+        {
+          "km": 151,
+          "dplus": 3865
+        },
+        {
+          "km": 93,
+          "dplus": 1858
+        },
+        {
+          "km": 50,
+          "dplus": 1241
+        }
+      ],
+      "distance_max": 151,
+      "dplus_max": 3865,
+      "description": "L’impériale, la nouvelle cyclosportive du plateau Matheysin et de l’Oisans - Challenge Cyclo d’Isère Parcours cylosportifs de 151 km (3865 m D+) et 93 km (1858 m D+) Parcours randonnée de 50 km (1241 m D+)",
+      "site": "https://www.facebook.com/profile.php?id=61569135143639",
+      "url_source": "https://www.velo-cyclosport.com/agenda/index.php?var=92523&nav3=2"
+    },
+    {
+      "id": 92604,
+      "nom": "La Mirabelle Cyclo",
+      "date": "2027-09-26",
+      "lieu": "Damelevières",
+      "dept_code": "54",
+      "dept_nom": "Meurthe-et-Moselle",
+      "region": "Grand Est",
+      "lat": 48.556756,
+      "lon": 6.386019,
+      "difficulte": 8.74,
+      "parcours": [
+        {
+          "km": 115,
+          "dplus": 1400
+        },
+        {
+          "km": 74,
+          "dplus": null
+        }
+      ],
+      "distance_max": 115,
+      "dplus_max": 1400,
+      "description": "La Mirabelle Cyclo Parcours de 115 km (1400 m D+) et 74 km",
+      "site": "https://tourdelamirabelle.com/la-mirabelle-cyclo",
+      "url_source": "https://www.velo-cyclosport.com/agenda/index.php?var=92604&nav3=2"
+    },
+    {
+      "id": 92555,
+      "nom": "Le Bocage Gâtinais",
+      "date": "2027-09-26",
+      "lieu": "Egreville",
+      "dept_code": "77",
+      "dept_nom": "Seine-et-Marne",
+      "region": "Île-de-France",
+      "lat": 48.175288,
+      "lon": 2.871868,
+      "difficulte": 8.57,
+      "parcours": [
+        {
+          "km": 145,
+          "dplus": 1120
+        },
+        {
+          "km": 95,
+          "dplus": null
+        }
+      ],
+      "distance_max": 145,
+      "dplus_max": 1120,
+      "description": "Le Bocage Gâtinais - 10° édition - Trophée Passion Parcours de 145 km (1120 m) et 95 km",
+      "site": "https://www.tropheepassion.com",
+      "url_source": "https://www.velo-cyclosport.com/agenda/index.php?var=92555&nav3=2"
+    },
+    {
+      "id": 92520,
+      "nom": "Les Bosses de Provence",
+      "date": "2027-09-26",
+      "lieu": "Marseille",
+      "dept_code": "13",
+      "dept_nom": "Bouches-du-Rhône",
+      "region": "Provence-Alpes-Côte d'Azur",
+      "lat": 43.235949,
+      "lon": 5.436859,
+      "difficulte": 12.54,
+      "parcours": [
+        {
+          "km": 150,
+          "dplus": 2421
+        },
+        {
+          "km": 93,
+          "dplus": 1600
+        },
+        {
+          "km": 50,
+          "dplus": 900
+        }
+      ],
+      "distance_max": 150,
+      "dplus_max": 2421,
+      "description": "Les Bosses de Provence - 32° édition Parcours de 150 km (2421 m D+), 93 km (1600 m D+) et 50 km (900 m D+) Départ du campus de Luminy",
+      "site": "https://www.bossesdeprovence.com",
+      "url_source": "https://www.velo-cyclosport.com/agenda/index.php?var=92520&nav3=2"
+    },
+    {
+      "id": 92423,
+      "nom": "GF Luberon Pays d'Apt",
+      "date": "2027-10-03",
+      "lieu": "Apt",
+      "dept_code": "84",
+      "dept_nom": "Vaucluse",
+      "region": "Provence-Alpes-Côte d'Azur",
+      "lat": 43.8901,
+      "lon": 5.37901,
+      "difficulte": 12.88,
+      "parcours": [
+        {
+          "km": 155,
+          "dplus": 2500
+        },
+        {
+          "km": 101,
+          "dplus": 1700
+        },
+        {
+          "km": 65,
+          "dplus": 925
+        }
+      ],
+      "distance_max": 155,
+      "dplus_max": 2500,
+      "description": "GF Luberon Pays d’Apt - 6° édition Parcours de 155 km (2500 m D+), 101 km (1700 m D+) ou 65 km (925 m D+) Départ du plan d’eau d’Apt",
+      "site": "https://www.gfluberon.com",
+      "url_source": "https://www.velo-cyclosport.com/agenda/index.php?var=92423&nav3=2"
+    },
+    {
+      "id": 92493,
+      "nom": "Roc d'Azur CIC",
+      "date": "2027-10-10",
+      "lieu": "Fréjus",
+      "dept_code": "83",
+      "dept_nom": "Var",
+      "region": "Provence-Alpes-Côte d'Azur",
+      "lat": 43.418818,
+      "lon": 6.740136,
+      "difficulte": 14.6,
+      "parcours": [
+        {
+          "km": 180,
+          "dplus": 2910
+        },
+        {
+          "km": 120,
+          "dplus": 1915
+        },
+        {
+          "km": 90,
+          "dplus": 1330
+        }
+      ],
+      "distance_max": 180,
+      "dplus_max": 2910,
+      "description": "Roc d’Azur CIC - Ekoï Cyclo Roc Parcours de 180 km (2910 m D+), 120 km (1915 m D+), 90 km (1330 m D+)",
+      "site": "https://www.rocazur.com/fr/velo/velo-route",
+      "url_source": "https://www.velo-cyclosport.com/agenda/index.php?var=92493&nav3=2"
+    },
+    {
+      "id": 92551,
+      "nom": "La Castraise",
+      "date": "2027-10-17",
+      "lieu": "Castres",
+      "dept_code": "81",
+      "dept_nom": "Tarn",
+      "region": "Occitanie",
+      "lat": 43.606214,
+      "lon": 2.241295,
+      "difficulte": 11.7,
+      "parcours": [
+        {
+          "km": 130,
+          "dplus": 2300
+        },
+        {
+          "km": 100,
+          "dplus": 1800
+        },
+        {
+          "km": 75,
+          "dplus": 1100
+        },
+        {
+          "km": 50,
+          "dplus": null
+        }
+      ],
+      "distance_max": 130,
+      "dplus_max": 2300,
+      "description": "La Castraise - 27° édition 3 circuits dans le Haut Languedoc : 130 km (2300 m D+), 100 km (1800 m D+) et 75 km (1100 m D+) Rando de 50 km",
+      "site": "https://unioncyclistecastraise.com/accueil-castraise/",
+      "url_source": "https://www.velo-cyclosport.com/agenda/index.php?var=92551&nav3=2"
+    },
+    {
+      "id": 92548,
+      "nom": "Le Raid des Alpilles",
+      "date": "2027-10-17",
+      "lieu": "Maussane-les-Alpilles",
+      "dept_code": "13",
+      "dept_nom": "Bouches-du-Rhône",
+      "region": "Provence-Alpes-Côte d'Azur",
+      "lat": 43.721723,
+      "lon": 4.804197,
+      "difficulte": 8.92,
+      "parcours": [
+        {
+          "km": 130,
+          "dplus": 1340
+        },
+        {
+          "km": 108,
+          "dplus": 1100
+        },
+        {
+          "km": 68,
+          "dplus": 1060
+        },
+        {
+          "km": 67,
+          "dplus": 700
+        },
+        {
+          "km": 34,
+          "dplus": 550
+        }
+      ],
+      "distance_max": 130,
+      "dplus_max": 1340,
+      "description": "Le Raid des Alpilles - Cyclo’Tour Matériel Vélo Parcours de 130 km (1340 m D+), 108 km (1100 m D+) et 67 km (700 m D+) La veille, parcours gravel de 68 km (1060 m D+) ou 34 km (550 m D+)",
+      "site": "https://cycling-challenge.fr/raid-des-alpilles",
+      "url_source": "https://www.velo-cyclosport.com/agenda/index.php?var=92548&nav3=2"
+    }
+  ]
+}

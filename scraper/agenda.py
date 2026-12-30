@@ -1,6 +1,8 @@
 """Récupère le calendrier des cyclosportives françaises (velo-cyclosport.com).
 
-Usage : uv run python scraper/agenda.py [--cache DIR] [--sortie PATH] [--annee 2027]
+Écrit le JSON lu par le site et un fichier parquet, à l'emplacement data_path de config.toml.
+
+Usage : uv run scraper/agenda.py [--data-path CHEMIN] [--cache DIR] [--annee 2027]
 """
 
 import argparse
@@ -15,6 +17,7 @@ from pathlib import Path
 
 import requests
 from bs4 import BeautifulSoup
+from export import ErreurExport, ecrire_parquet, lire_data_path, ouvrir_destination
 
 RACINE = Path(__file__).resolve().parent.parent
 SORTIE_PAR_DEFAUT = RACINE / "app" / "public" / "data" / "cyclosportives.json"
@@ -382,9 +385,21 @@ def main(argv: list[str] | None = None) -> int:
         type=Path,
         help="dossier de pages HTML (lu s'il existe, sinon rempli)",
     )
-    parser.add_argument("--sortie", type=Path, default=SORTIE_PAR_DEFAUT)
+    parser.add_argument(
+        "--data-path", help="fichier parquet, local ou s3:// (défaut : config.toml)"
+    )
+    parser.add_argument(
+        "--sortie", type=Path, default=SORTIE_PAR_DEFAUT, help="JSON lu par le site"
+    )
     parser.add_argument("--annee", type=int, default=2027)
     args = parser.parse_args(argv)
+
+    try:
+        data_path = args.data_path or lire_data_path()
+        destination = ouvrir_destination(data_path)
+    except ErreurExport as exc:
+        print(f"Erreur : {exc}", file=sys.stderr)
+        return 1
 
     cache = args.cache
     if cache is not None:
@@ -427,12 +442,17 @@ def main(argv: list[str] | None = None) -> int:
     args.sortie.write_text(
         json.dumps(donnees, ensure_ascii=False, indent=2) + "\n", encoding="utf-8"
     )
+    try:
+        ecrire_parquet(donnees, *destination)
+    except ErreurExport as exc:
+        print(f"Erreur : {exc}", file=sys.stderr)
+        return 1
 
     def manquants(cle: str) -> int:
         return sum(1 for e in epreuves if not e[cle])
 
     print(
-        f"{len(epreuves)} épreuves écrites dans {args.sortie} | sans coordonnées : "
+        f"{len(epreuves)} épreuves écrites dans {data_path} et {args.sortie} | sans coordonnées : "
         f"{sum(1 for e in epreuves if e['lat'] is None)}, sans difficulté : {manquants('difficulte')}, "
         f"sans parcours : {manquants('parcours')}, sans site : {manquants('site')}",
         file=sys.stderr,

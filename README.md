@@ -15,10 +15,15 @@ Le script installe Node s'il manque (dans `~/.local`, sans droits root), les dé
 ## Mettre à jour les données
 
 ```bash
-uv run python scraper/agenda.py
+uv run scraper/agenda.py
 ```
 
-Le script écrit `app/public/data/cyclosportives.json`. Il attend 1,5 s entre deux pages pour ménager le site source : comptez environ 3 minutes. En développement, `--cache <dossier>` évite de retélécharger les pages.
+Le script écrit deux fichiers :
+
+- un parquet, à l'emplacement `data_path` de [`config.toml`](config.toml), local ou S3 (`s3://bucket/dossier/fichier.parquet`). Les identifiants S3 sont lus dans les variables d'environnement `AWS_*`, déjà fournies par Onyxia. `--data-path` remplace cette valeur le temps d'une exécution ;
+- `app/public/data/cyclosportives.json`, lu par le site.
+
+Le script attend 1,5 s entre deux pages pour ménager le site source : comptez environ 3 minutes. En développement, `--cache <dossier>` évite de retélécharger les pages.
 
 Tests : `uv run pytest`
 

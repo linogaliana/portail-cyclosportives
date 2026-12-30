@@ -226,3 +226,6 @@ __marimo__/
 .claude/
 node_modules/
 !app/src/lib/
+
+# Export parquet local
+/data/

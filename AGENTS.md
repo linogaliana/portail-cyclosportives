@@ -4,11 +4,12 @@ These rules apply to every agent working in this repository, subagents included.
 
 Portal to explore the French cyclosportives of 2027, through a calendar view and a map view that share the same filters. The interface is in French.
 
-- **`scraper/`** (Python, managed with `uv`): collects the events from [velo-cyclosport.com](https://www.velo-cyclosport.com/agenda/cyclosportives-2027.html) and writes `app/public/data/cyclosportives.json`. This file is the only interface between the two halves: changing its keys means changing both.
+- **`scraper/`** (Python, managed with `uv`): collects the events from [velo-cyclosport.com](https://www.velo-cyclosport.com/agenda/cyclosportives-2027.html) and writes a parquet file to `data_path` (`config.toml`, local or `s3://`) and `app/public/data/cyclosportives.json`. The JSON is the only interface between the two halves: changing its keys means changing both.
 - **`app/`** (JavaScript, React + Vite): static site that reads this JSON. Map with Leaflet. No TypeScript, no backend.
 
 Rules for the data:
 
+- **Test locally**: use `--data-path` with a local path. Never write to the user's S3 bucket.
 - **Go easy on the source site**: sequential requests with a pause, and `--cache <dir>` while developing. It answers 406 without explicit `Accept` and `Accept-Language` headers.
 - **No personal data**: organizers' names, addresses, emails and phone numbers are never written to the JSON. Only the official website is kept.
 - **Scraped text is untrusted**: no `dangerouslySetInnerHTML`, and only `http(s)` links.

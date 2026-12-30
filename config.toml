@@ -1,0 +1,3 @@
+# Fichier parquet écrit par `uv run scraper/agenda.py`.
+# Chemin local (relatif à la racine du projet) ou S3 : "s3://mon-bucket/dossier/cyclosportives.parquet"
+data_path = "data/cyclosportives.parquet"

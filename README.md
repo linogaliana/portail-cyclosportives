@@ -29,3 +29,5 @@ cd app
 npm run dev     # développement
 npm run build   # site statique dans app/dist
 ```
+
+Le serveur de développement écoute sur le port 5000. Sur Onyxia, activez la redirection de ce port dans la configuration du service.

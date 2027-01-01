@@ -26,8 +26,7 @@
   margin-block: 0.25rem 0.5rem;
   font-size: clamp(1.75rem, 7vw, 2.2rem);
 }
-.detail-fermer,
-.detail-agenda {
+.detail-fermer {
   position: absolute;
   top: 0.75rem;
   right: 0.75rem;
@@ -40,11 +39,10 @@
   background: transparent;
 }
 .detail-agenda {
+  top: 0.75rem;
   right: calc(0.75rem + 44px);
-  color: var(--encre-2);
 }
-.detail-fermer:hover,
-.detail-agenda:hover {
+.detail-fermer:hover {
   background: var(--jaune-fonce);
 }
 .detail-corps {

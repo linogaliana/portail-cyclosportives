@@ -1,5 +1,6 @@
 import { useMemo, useRef, useState } from "react";
 import Indice from "./Indice.jsx";
+import LienAgenda from "./LienAgenda.jsx";
 import MiniCarte from "./MiniCarte.jsx";
 import { classeDe } from "../lib/difficulte.js";
 import {
@@ -179,7 +180,7 @@ function Mois({ mois, selectionId, onSelect, onJour }) {
             </h4>
             <ul className="cal-lignes">
               {evs.map((e, i) => (
-                <li key={e.id}>
+                <li key={e.id} className="cal-item">
                   <Ligne
                     e={e}
                     actif={e.id === selectionId}
@@ -188,6 +189,7 @@ function Mois({ mois, selectionId, onSelect, onJour }) {
                     onSurvol={setSurvolId}
                     onSelect={onSelect}
                   />
+                  <LienAgenda epreuve={e} className="cal-ajout" />
                 </li>
               ))}
             </ul>

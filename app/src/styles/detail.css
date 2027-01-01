@@ -8,7 +8,7 @@
   flex-direction: column;
   width: 420px;
   max-width: 100%;
-  background: var(--fond);
+  background: var(--fond-eleve);
   box-shadow: var(--ombre);
   animation: detail-entree-droite 200ms ease-out;
 }
@@ -96,7 +96,7 @@
   color: var(--encre-2);
 }
 .detail-course-hors .detail-barre {
-  background: #b9bdc4;
+  background: var(--barre-hors);
 }
 .detail-km small {
   margin-left: 0.6rem;
@@ -142,7 +142,7 @@
   padding: 0.5rem 1rem;
   border: 1px solid var(--encre);
   border-radius: var(--rayon);
-  background: var(--fond);
+  background: var(--fond-eleve);
   color: var(--encre);
   font-weight: 600;
   text-decoration: none;
@@ -155,7 +155,7 @@
   color: var(--fond);
 }
 .detail-bouton-principal:hover {
-  background: #000;
+  background: var(--encre-forte);
 }
 .detail-lien {
   justify-self: center;

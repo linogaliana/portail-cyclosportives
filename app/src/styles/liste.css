@@ -94,7 +94,7 @@
   align-items: center;
   padding: 0.75rem 1rem;
   border-radius: var(--rayon);
-  background: var(--fond);
+  background: var(--fond-eleve);
   box-shadow: var(--ombre);
   pointer-events: none;
   /* Court délai : rien ne clignote quand la souris ne fait que passer. */

@@ -221,11 +221,15 @@ let user;
 
 beforeEach(() => {
   user = userEvent.setup();
+  localStorage.clear();
+  delete document.documentElement.dataset.theme;
 });
 
 afterEach(() => {
   cleanup();
   vi.unstubAllGlobals();
+  localStorage.clear();
+  delete document.documentElement.dataset.theme;
 });
 
 describe("calendrier", () => {
@@ -539,6 +543,38 @@ describe("vues et détail", () => {
         .queryAllByRole("link")
         .filter((a) => (a.getAttribute("href") ?? "").startsWith("javascript")),
     ).toHaveLength(0);
+  });
+});
+
+describe("thème", () => {
+  const bascule = () => screen.getByRole("switch", { name: "Thème sombre" });
+
+  it("bascule le thème clair et sombre et enregistre le choix", async () => {
+    stubFetch(OK);
+    await lancer();
+    expect(document.documentElement.dataset.theme).toBe("light");
+    expect(bascule().getAttribute("aria-checked")).toBe("false");
+
+    await user.click(bascule());
+
+    expect(document.documentElement.dataset.theme).toBe("dark");
+    expect(bascule().getAttribute("aria-checked")).toBe("true");
+    expect(localStorage.getItem("theme")).toBe("dark");
+
+    await user.click(bascule());
+
+    expect(document.documentElement.dataset.theme).toBe("light");
+    expect(bascule().getAttribute("aria-checked")).toBe("false");
+    expect(localStorage.getItem("theme")).toBe("light");
+  });
+
+  it("utilise le thème sombre enregistré dès le départ", async () => {
+    localStorage.setItem("theme", "dark");
+    stubFetch(OK);
+    await lancer();
+
+    expect(document.documentElement.dataset.theme).toBe("dark");
+    expect(bascule().getAttribute("aria-checked")).toBe("true");
   });
 });
 

@@ -478,6 +478,26 @@ describe("vues et détail", () => {
     expect(detail.getAttribute("href")).toBe(ligne.getAttribute("href"));
   });
 
+  it("montre le calendrier et la carte au survol d'une ligne de la liste", async () => {
+    stubFetch(OK);
+    await lancer();
+    await user.click(screen.getByRole("tab", { name: "Liste" }));
+    const ligne = within(
+      screen.getByRole("tabpanel", { name: "Liste" }),
+    ).getByRole("row", { name: /Étape des Cévennes/ });
+    const apercu = () => document.querySelector(".liste-apercu");
+
+    fireEvent.pointerEnter(ligne, { pointerType: "touch" });
+    expect(apercu()).toBeNull();
+
+    fireEvent.pointerEnter(ligne, { pointerType: "mouse" });
+    expect(apercu().textContent).toContain("Mai 2027");
+    expect(apercu().querySelectorAll(".minicarte-point")).toHaveLength(1);
+
+    fireEvent.pointerLeave(ligne, { pointerType: "mouse" });
+    expect(apercu()).toBeNull();
+  });
+
   it("Échap ferme d'abord le panneau de filtres, puis le détail", async () => {
     stubFetch(OK);
     await lancer();

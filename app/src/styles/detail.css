@@ -1,0 +1,193 @@
+.detail-volet {
+  position: fixed;
+  z-index: 1200;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  display: flex;
+  flex-direction: column;
+  width: 420px;
+  max-width: 100%;
+  background: var(--fond);
+  box-shadow: var(--ombre);
+  animation: detail-entree-droite 200ms ease-out;
+}
+.detail-entete {
+  position: relative;
+  flex: none;
+  padding: 1.25rem 4.25rem 1.25rem 1.5rem;
+  background: var(--jaune);
+  overflow-wrap: anywhere;
+}
+.detail-jour {
+  font-weight: 500;
+}
+.detail-nom {
+  margin-block: 0.25rem 0.5rem;
+  font-size: clamp(1.75rem, 7vw, 2.2rem);
+}
+.detail-fermer {
+  position: absolute;
+  top: 0.75rem;
+  right: 0.75rem;
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  border: 0;
+  background: transparent;
+}
+.detail-fermer:hover {
+  background: var(--jaune-fonce);
+}
+.detail-corps {
+  flex: 1;
+  min-height: 0;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  padding: 0 1.5rem;
+}
+.detail-section {
+  padding-block: 1.25rem;
+  border-bottom: 1px solid var(--trait);
+}
+.detail-section:last-child {
+  border-bottom: 0;
+}
+.detail-titre {
+  margin-bottom: 0.6rem;
+  font-size: 1.35rem;
+}
+.detail-difficulte {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+.detail-vide {
+  color: var(--encre-2);
+}
+.detail-courses {
+  display: grid;
+  gap: 1rem;
+}
+.detail-course {
+  display: grid;
+  gap: 0.25rem;
+  font-variant-numeric: tabular-nums;
+}
+.detail-km {
+  font: 700 1.75rem/1.1 var(--titre);
+}
+.detail-piste {
+  height: 8px;
+  background: var(--fond-2);
+}
+.detail-barre {
+  display: block;
+  height: 100%;
+  background: var(--encre);
+}
+.detail-course-hors {
+  color: var(--encre-2);
+}
+.detail-course-hors .detail-barre {
+  background: #b9bdc4;
+}
+.detail-km small {
+  margin-left: 0.6rem;
+  font: 400 0.9375rem var(--texte);
+}
+.detail-denivele {
+  display: flex;
+  justify-content: space-between;
+  gap: 0.75rem;
+}
+.detail-denivele strong {
+  font: 600 1.15rem/1.3 var(--titre);
+}
+.detail-denivele span {
+  color: var(--encre-2);
+  font-size: 0.9375rem;
+}
+.detail-description {
+  max-width: 65ch;
+  white-space: pre-line;
+  overflow-wrap: anywhere;
+}
+/* Mini calendrier et mini carte côte à côte, au-dessus des boutons.
+   Colonnes en minmax(0, 1fr) : tient dans un volet de 343px sur téléphone. */
+.detail-reperes {
+  display: grid;
+  grid-template-columns: 10.5rem minmax(0, 1fr);
+  column-gap: 1.5rem;
+  align-items: center;
+}
+.detail-reperes .minicarte {
+  max-width: 11rem;
+  justify-self: center;
+}
+.detail-actions {
+  display: grid;
+  gap: 0.75rem;
+}
+.detail-bouton {
+  display: grid;
+  place-items: center;
+  min-height: 48px;
+  padding: 0.5rem 1rem;
+  border: 1px solid var(--encre);
+  border-radius: var(--rayon);
+  background: var(--fond);
+  color: var(--encre);
+  font-weight: 600;
+  text-decoration: none;
+}
+.detail-bouton:hover {
+  background: var(--fond-2);
+}
+.detail-bouton-principal {
+  background: var(--encre);
+  color: var(--fond);
+}
+.detail-bouton-principal:hover {
+  background: #000;
+}
+.detail-lien {
+  justify-self: center;
+  padding-block: 0.5rem;
+  color: var(--encre);
+  text-underline-offset: 3px;
+}
+@keyframes detail-entree-droite {
+  from {
+    transform: translateX(100%);
+  }
+}
+@keyframes detail-entree-bas {
+  from {
+    transform: translateY(100%);
+  }
+}
+@media (max-width: 719px) {
+  .detail-volet {
+    top: auto;
+    left: 0;
+    width: auto;
+    max-height: 70vh;
+    overflow: hidden;
+    border-radius: 16px 16px 0 0;
+    animation-name: detail-entree-bas;
+  }
+  .detail-entete {
+    padding-left: 1rem;
+  }
+  .detail-corps {
+    padding-inline: 1rem;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .detail-volet {
+    animation: none;
+  }
+}

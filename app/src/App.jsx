@@ -1,22 +1,27 @@
-import { useCallback, useEffect, useMemo, useRef, useState } from "react";
+import {
+  useCallback,
+  useEffect,
+  useId,
+  useMemo,
+  useRef,
+  useState,
+} from "react";
+import Entete from "./components/Entete.jsx";
+import Profil from "./components/Profil.jsx";
 import Filtres from "./components/Filtres.jsx";
-import Tuiles from "./components/Tuiles.jsx";
-import Onglets from "./components/Onglets.jsx";
-import Legende from "./components/Legende.jsx";
+import { OngletPanneau, OngletsListe } from "./components/Onglets.jsx";
 import Calendrier from "./components/Calendrier.jsx";
 import Carte from "./components/Carte.jsx";
 import Liste from "./components/Liste.jsx";
 import Detail from "./components/Detail.jsx";
-import { dateLongue, lienSur } from "./lib/dates.js";
-import {
-  FILTRES_INITIAUX,
-  filtrer,
-  listeRegions,
-  moisPresents,
-  plafondKm,
-} from "./lib/filtres.js";
+import { FILTRES_INITIAUX, filtrer, listeRegions } from "./lib/filtres.js";
 
 const URL_DONNEES = `${import.meta.env.BASE_URL}data/cyclosportives.json`;
+const VUES = [
+  { id: "calendrier", libelle: "Calendrier" },
+  { id: "carte", libelle: "Carte" },
+  { id: "liste", libelle: "Liste" },
+];
 
 export default function App() {
   const [donnees, setDonnees] = useState(null);
@@ -25,7 +30,9 @@ export default function App() {
   const [onglet, setOnglet] = useState("calendrier");
   const [selectionId, setSelectionId] = useState(null);
   const [demande, setDemande] = useState(null);
+  const [volet, setVolet] = useState(true);
   const vue = useRef(null);
+  const base = useId();
 
   useEffect(() => {
     let annule = false;
@@ -48,128 +55,127 @@ export default function App() {
 
   const toutes = useMemo(() => donnees?.epreuves ?? [], [donnees]);
   const regions = useMemo(() => listeRegions(toutes), [toutes]);
-  const mois = useMemo(() => moisPresents(toutes), [toutes]);
-  const plafond = useMemo(() => plafondKm(toutes), [toutes]);
   const evenements = useMemo(() => filtrer(toutes, filtres), [toutes, filtres]);
+  // Le profil ignore le filtre de mois pour montrer toute la saison.
+  const saison = useMemo(
+    () => filtrer(toutes, { ...filtres, mois: "" }),
+    [toutes, filtres],
+  );
   // Dérivée : une épreuve exclue par les filtres n'est plus sélectionnée.
   const selection = useMemo(
     () => evenements.find((e) => e.id === selectionId) ?? null,
     [evenements, selectionId],
   );
 
-  const choisir = useCallback((e) => setSelectionId(e ? e.id : null), []);
+  const choisir = useCallback((e) => {
+    setSelectionId(e ? e.id : null);
+    setVolet(true);
+  }, []);
+  const effacer = useCallback(() => setFiltres(FILTRES_INITIAUX), []);
+  const choisirMois = useCallback(
+    (mois) => setFiltres((f) => ({ ...f, mois })),
+    [],
+  );
 
   const voirCarte = useCallback((e) => {
     setSelectionId(e.id);
     setOnglet("carte");
     setDemande({ lat: e.lat, lon: e.lon, jeton: `${e.id}-${Date.now()}` });
-    // Sur petit écran, la carte peut être loin du point de lecture.
-    vue.current?.scrollIntoView({ block: "start" });
+    // Sur téléphone, le volet recouvrirait le point : il se rouvre en le touchant.
+    setVolet(window.matchMedia("(min-width: 720px)").matches);
   }, []);
 
-  if (erreur) {
+  // La carte occupe l'écran : on l'amène sous la barre de filtres.
+  useEffect(() => {
+    if (onglet === "carte") vue.current?.scrollIntoView({ block: "start" });
+  }, [onglet, demande]);
+
+  if (erreur || !donnees) {
     return (
-      <main className="app">
-        <h1>Cyclosportives 2027</h1>
-        <p role="alert">
-          Impossible de charger les données ({erreur.message}).
+      <main>
+        <Entete />
+        <p className="conteneur entete-etat" role={erreur ? "alert" : "status"}>
+          {erreur
+            ? `Impossible de charger les données (${erreur.message}).`
+            : "Chargement des données…"}
         </p>
       </main>
     );
   }
-  if (!donnees) {
-    return (
-      <main className="app">
-        <h1>Cyclosportives 2027</h1>
-        <p role="status">Chargement des données…</p>
-      </main>
-    );
-  }
 
-  const lienSource = lienSur(donnees.source);
-  const items = [
-    {
-      id: "calendrier",
-      libelle: "Calendrier",
-      contenu: (
-        <Calendrier
-          toutes={toutes}
-          evenements={evenements}
-          selectionId={selection?.id ?? null}
-          onSelect={choisir}
-        />
-      ),
-    },
-    {
-      id: "carte",
-      libelle: "Carte",
-      contenu: (
-        <Carte
-          evenements={evenements}
-          selectionId={selection?.id ?? null}
-          onSelect={choisir}
-          visible={onglet === "carte"}
-          demande={demande}
-        />
-      ),
-    },
-    {
-      id: "liste",
-      libelle: "Liste",
-      contenu: (
-        <Liste
-          evenements={evenements}
-          selectionId={selection?.id ?? null}
-          onSelect={choisir}
-        />
-      ),
-    },
-  ];
+  const vide = evenements.length === 0;
+  const props = {
+    evenements,
+    selectionId: selection?.id ?? null,
+    onSelect: choisir,
+  };
 
   return (
-    <main className="app">
-      <header>
-        <h1>Cyclosportives 2027</h1>
-        <p className="intro">
-          {toutes.length} cyclosportives 2027 recensées sur{" "}
-          {lienSource ? (
-            <a href={lienSource} target="_blank" rel="noopener">
-              velo-cyclosport.com
-            </a>
-          ) : (
-            "velo-cyclosport.com"
-          )}
-          , données du {dateLongue(donnees.genere_le)}.
-        </p>
-      </header>
+    <>
+      <Entete donnees={donnees}>
+        <Profil
+          toutes={toutes}
+          evenements={saison}
+          moisActif={filtres.mois}
+          onMois={choisirMois}
+        />
+      </Entete>
 
-      <Filtres
-        valeur={filtres}
-        onChange={setFiltres}
-        regions={regions}
-        mois={mois}
-        plafond={plafond}
-      />
-      <Tuiles evenements={evenements} />
-
-      <div className="mise">
-        <div className="vue" ref={vue}>
-          <Legende />
-          <Onglets items={items} actif={onglet} onChange={setOnglet} />
-        </div>
-        <aside
-          className={`cote${selection ? " ouverte" : ""}`}
-          aria-label="Détail de la cyclosportive"
+      <main>
+        <Filtres
+          valeur={filtres}
+          onChange={setFiltres}
+          onEffacer={effacer}
+          regions={regions}
+          total={evenements.length}
         >
-          <Detail
-            epreuve={selection}
-            onVoirCarte={voirCarte}
-            onFermer={() => choisir(null)}
+          <OngletsListe
+            base={base}
+            items={VUES}
+            actif={onglet}
+            onChange={setOnglet}
           />
-        </aside>
-      </div>
+        </Filtres>
 
-      <footer>Données : velo-cyclosport.com. Carte : © OpenStreetMap.</footer>
-    </main>
+        <div className="conteneur filtres-resultats" ref={vue}>
+          {vide && (
+            <div className="filtres-vide" role="status">
+              <p>Aucune course ne correspond à ces filtres.</p>
+              <button type="button" onClick={effacer}>
+                Tout effacer
+              </button>
+            </div>
+          )}
+          {/* Masqués et non démontés : la carte garde son état. */}
+          <div hidden={vide}>
+            <OngletPanneau base={base} id="calendrier" actif={onglet}>
+              <Calendrier {...props} />
+            </OngletPanneau>
+            <OngletPanneau base={base} id="carte" actif={onglet}>
+              <Carte
+                {...props}
+                visible={onglet === "carte" && !vide}
+                demande={demande}
+              />
+            </OngletPanneau>
+            <OngletPanneau base={base} id="liste" actif={onglet}>
+              <Liste {...props} />
+            </OngletPanneau>
+          </div>
+        </div>
+      </main>
+
+      <footer className="conteneur entete-pied">
+        Données : velo-cyclosport.com. Fond de carte : © les contributeurs
+        d’OpenStreetMap. Contours des régions : IGN, Admin Express 2018 (Licence
+        ouverte).
+      </footer>
+
+      <Detail
+        epreuve={volet ? selection : null}
+        onVoirCarte={voirCarte}
+        onFermer={() => choisir(null)}
+      />
+    </>
   );
 }

@@ -1,86 +1,177 @@
+import { useEffect, useMemo, useRef } from "react";
 import { classeDe } from "../lib/difficulte.js";
 import { dateLongue, lienSur, nombre } from "../lib/dates.js";
-import { Pastille } from "./Legende.jsx";
+import Indice from "./Indice.jsx";
+import MiniCalendrier from "./MiniCalendrier.jsx";
+import MiniCarte from "./MiniCarte.jsx";
+import "../styles/detail.css";
+
+// La mini carte du volet ne survole rien : écouteur vide, stable.
+const aucunSurvol = () => {};
+
+// retenus : parcours conformes aux curseurs ; les autres sont estompés.
+function Parcours({ parcours, retenus }) {
+  const courses = (Array.isArray(parcours) ? parcours : [])
+    .filter(Boolean)
+    .sort((a, b) => (b.km ?? 0) - (a.km ?? 0));
+  if (!courses.length) {
+    return <p className="detail-vide">Parcours non renseigné.</p>;
+  }
+  const plusLong = courses[0].km;
+  return (
+    <ul className="detail-courses">
+      {courses.map((p, i) => (
+        <li
+          key={i}
+          className={`detail-course${retenus && !retenus.includes(p) ? " detail-course-hors" : ""}`}
+        >
+          <span className="detail-km">
+            {p.km != null ? `${nombre(p.km, 1)} km` : "– km"}
+            {retenus && !retenus.includes(p) && <small>hors filtres</small>}
+          </span>
+          <span className="detail-piste" aria-hidden="true">
+            {p.km > 0 && (
+              <span
+                className="detail-barre"
+                style={{ width: `${(p.km / plusLong) * 100}%` }}
+              />
+            )}
+          </span>
+          {p.dplus != null && (
+            <span className="detail-denivele">
+              <strong>{nombre(p.dplus)} m D+</strong>
+              {p.km > 0 && <span>{nombre(p.dplus / p.km)} m/km</span>}
+            </span>
+          )}
+        </li>
+      ))}
+    </ul>
+  );
+}
 
 export default function Detail({ epreuve, onVoirCarte, onFermer }) {
-  if (!epreuve) {
-    return (
-      <div className="detail">
-        <p className="muet">
-          Sélectionnez une cyclosportive dans le calendrier, sur la carte ou
-          dans la liste pour afficher son détail.
-        </p>
-      </div>
-    );
-  }
+  const corps = useRef(null);
+  const ouvert = Boolean(epreuve);
+
+  useEffect(() => {
+    if (corps.current) corps.current.scrollTop = 0;
+  }, [epreuve?.id]);
+
+  useEffect(() => {
+    if (!ouvert) return;
+    const surTouche = (ev) => {
+      // Un champ qui a déjà traité Échap garde la priorité.
+      if (ev.key === "Escape" && !ev.defaultPrevented) onFermer();
+    };
+    document.addEventListener("keydown", surTouche);
+    return () => document.removeEventListener("keydown", surTouche);
+  }, [ouvert, onFermer]);
+
+  // Avant le retour anticipé, pour garder le même ordre des hooks.
+  const miniEvenements = useMemo(() => (epreuve ? [epreuve] : []), [epreuve]);
+
+  if (!epreuve) return null;
+
   const e = epreuve;
   const classe = classeDe(e.difficulte);
   const site = lienSur(e.site);
   const fiche = lienSur(e.url_source);
-  const lieu =
-    [e.lieu, e.dept_code ? `(${e.dept_code})` : null]
-      .filter(Boolean)
-      .join(" ") || "–";
-  const parcours = Array.isArray(e.parcours) ? e.parcours : [];
+  const lieu = [e.lieu, e.dept_nom, e.region].filter(Boolean).join(", ");
   const localisee = Number.isFinite(e.lat) && Number.isFinite(e.lon);
 
   return (
-    <article className="detail" aria-live="polite">
-      <button
-        type="button"
-        className="fermer"
-        aria-label="Fermer le détail"
-        onClick={onFermer}
-      >
-        ×
-      </button>
-      <h2>{e.nom}</h2>
-      <p className="detail-date">{dateLongue(e.date)}</p>
-      <dl className="fiche">
-        <dt>Lieu</dt>
-        <dd>{lieu}</dd>
-        <dt>Département</dt>
-        <dd>{e.dept_nom ?? "–"}</dd>
-        <dt>Région</dt>
-        <dd>{e.region ?? "–"}</dd>
-        <dt>Indice de difficulté</dt>
-        <dd>
-          <Pastille classe={classe} />
-          {nombre(e.difficulte, 1)}{" "}
-          <span className="muet">({classe.libelle})</span>
-        </dd>
-      </dl>
-      <h3>Parcours</h3>
-      {parcours.length ? (
-        <ul>
-          {parcours.map((p, i) => (
-            <li key={i}>
-              {nombre(p.km, 1)} km
-              {p.dplus != null && ` · ${nombre(p.dplus)} m D+`}
-            </li>
-          ))}
-        </ul>
-      ) : (
-        <p className="muet">Parcours non renseigné.</p>
-      )}
-      {e.description && <p className="description">{e.description}</p>}
-      <div className="liens">
-        {site && (
-          <a href={site} target="_blank" rel="noopener">
-            Site officiel
-          </a>
-        )}
-        {fiche && (
-          <a href={fiche} target="_blank" rel="noopener">
-            Fiche velo-cyclosport.com
-          </a>
-        )}
-      </div>
-      {localisee && (
-        <button type="button" className="btn" onClick={() => onVoirCarte(e)}>
-          Voir sur la carte
+    <aside className="detail-volet" aria-label="Détail de la course">
+      <header className="detail-entete">
+        <button
+          type="button"
+          className="detail-fermer"
+          aria-label="Fermer le détail"
+          onClick={onFermer}
+        >
+          <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true">
+            <path
+              d="M5 5l14 14M19 5L5 19"
+              stroke="currentColor"
+              strokeWidth="2.5"
+            />
+          </svg>
         </button>
-      )}
-    </article>
+        <p className="detail-jour">{dateLongue(e.date)}</p>
+        <h2 className="detail-nom">{e.nom}</h2>
+        {lieu && <p>{lieu}</p>}
+      </header>
+
+      <div className="detail-corps" ref={corps}>
+        <section className="detail-section">
+          <h3 className="detail-titre">Difficulté</h3>
+          <p className="detail-difficulte" aria-hidden="true">
+            <Indice valeur={e.difficulte} />
+            <span>Classe {classe.libelle}</span>
+          </p>
+          <p className="sr-only">
+            Indice de difficulté{" "}
+            {Number.isFinite(e.difficulte)
+              ? `${nombre(e.difficulte, 1)}, classe ${classe.libelle}`
+              : "non renseigné"}
+            .
+          </p>
+        </section>
+
+        <section className="detail-section">
+          <h3 className="detail-titre">Parcours</h3>
+          <Parcours parcours={e.parcours} retenus={e.retenus} />
+        </section>
+
+        {e.description && (
+          <p className="detail-section detail-description">{e.description}</p>
+        )}
+
+        <section className="detail-section detail-reperes">
+          <MiniCalendrier date={e.date} difficulte={e.difficulte} />
+          {localisee && (
+            <MiniCarte
+              evenements={miniEvenements}
+              libelle={`Carte de France : ${e.nom}${e.lieu ? `, ${e.lieu}` : ""}`}
+              selectionId={e.id}
+              survolId={null}
+              onSurvol={aucunSurvol}
+              onSelect={onVoirCarte}
+            />
+          )}
+        </section>
+
+        <div className="detail-section detail-actions">
+          {site && (
+            <a
+              className="detail-bouton detail-bouton-principal"
+              href={site}
+              target="_blank"
+              rel="noopener"
+            >
+              Site officiel
+            </a>
+          )}
+          {localisee && (
+            <button
+              type="button"
+              className="detail-bouton"
+              onClick={() => onVoirCarte(e)}
+            >
+              Voir sur la carte
+            </button>
+          )}
+          {fiche && (
+            <a
+              className="detail-lien"
+              href={fiche}
+              target="_blank"
+              rel="noopener"
+            >
+              Fiche velo-cyclosport.com
+            </a>
+          )}
+        </div>
+      </div>
+    </aside>
   );
 }

@@ -25,8 +25,6 @@ Le script écrit deux fichiers :
 
 Le script attend 1,5 s entre deux pages pour ménager le site source : comptez environ 3 minutes. En développement, `--cache <dossier>` évite de retélécharger les pages.
 
-Tests : `uv run pytest`
-
 ## Lancer le site
 
 ```bash
@@ -36,3 +34,12 @@ npm run build   # site statique dans app/dist
 ```
 
 Le serveur de développement écoute sur le port 5000. Sur Onyxia, activez la redirection de ce port dans la configuration du service.
+
+## Tests
+
+```bash
+uv run pytest            # collecte et export
+cd app && npm test       # filtres, données publiées et interface
+```
+
+GitHub les lance à chaque pull request et à chaque push sur `dev`.

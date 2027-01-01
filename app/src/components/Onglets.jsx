@@ -1,9 +1,11 @@
-import { useId, useRef } from "react";
+import { useRef } from "react";
+import "../styles/filtres.css";
 
-// Onglets accessibles. Les panneaux restent montés (attribut hidden) pour
-// conserver l'état de la carte (zoom, position) quand l'onglet est masqué.
-export default function Onglets({ items, actif, onChange }) {
-  const base = useId();
+const idOnglet = (base, id) => `${base}-tab-${id}`;
+const idPanneau = (base, id) => `${base}-panel-${id}`;
+
+// Onglets accessibles. base (useId) relie la liste à ses panneaux.
+export function OngletsListe({ base, items, actif, onChange }) {
   const boutons = useRef([]);
   const n = items.length;
 
@@ -20,41 +22,42 @@ export default function Onglets({ items, actif, onChange }) {
   }
 
   return (
-    <div className="onglets-zone">
-      <div role="tablist" aria-label="Vues" className="onglets">
-        {items.map((it, i) => (
-          <button
-            key={it.id}
-            ref={(el) => {
-              boutons.current[i] = el;
-            }}
-            type="button"
-            role="tab"
-            id={`${base}-tab-${it.id}`}
-            aria-controls={`${base}-panel-${it.id}`}
-            aria-selected={actif === it.id}
-            tabIndex={actif === it.id ? 0 : -1}
-            className={`onglet${actif === it.id ? " actif" : ""}`}
-            onClick={() => onChange(it.id)}
-            onKeyDown={(e) => clavier(e, i)}
-          >
-            {it.libelle}
-          </button>
-        ))}
-      </div>
-      {items.map((it) => (
-        <div
+    <div role="tablist" aria-label="Vues" className="filtres-onglets">
+      {items.map((it, i) => (
+        <button
           key={it.id}
-          role="tabpanel"
-          id={`${base}-panel-${it.id}`}
-          aria-labelledby={`${base}-tab-${it.id}`}
-          hidden={actif !== it.id}
-          tabIndex={0}
-          className="panneau-onglet"
+          ref={(el) => {
+            boutons.current[i] = el;
+          }}
+          type="button"
+          role="tab"
+          id={idOnglet(base, it.id)}
+          aria-controls={idPanneau(base, it.id)}
+          aria-selected={actif === it.id}
+          tabIndex={actif === it.id ? 0 : -1}
+          className="filtres-onglet"
+          onClick={() => onChange(it.id)}
+          onKeyDown={(e) => clavier(e, i)}
         >
-          {it.contenu}
-        </div>
+          {it.libelle}
+        </button>
       ))}
+    </div>
+  );
+}
+
+// Le panneau reste monté (attribut hidden) pour conserver l'état de la carte.
+export function OngletPanneau({ base, id, actif, children }) {
+  return (
+    <div
+      role="tabpanel"
+      id={idPanneau(base, id)}
+      aria-labelledby={idOnglet(base, id)}
+      hidden={actif !== id}
+      tabIndex={0}
+      className="filtres-panneau"
+    >
+      {children}
     </div>
   );
 }

@@ -1,0 +1,440 @@
+.filtres {
+  position: sticky;
+  top: 0;
+  z-index: 1050; /* au-dessus des contrôles Leaflet */
+  background: var(--fond);
+  border-bottom: 1px solid var(--trait);
+}
+/* Une seule rangée de 44px de contrôles ; --barre (tokens.css) la mesure. */
+.filtres-rangee {
+  display: flex;
+  flex-wrap: nowrap;
+  align-items: center;
+  gap: 0.75rem;
+  height: 4.5rem;
+}
+.filtres-vue {
+  flex: none;
+}
+.filtres-champs {
+  display: flex;
+  flex: 1 1 auto;
+  align-items: center;
+  gap: 0.75rem;
+  min-width: 0;
+}
+
+.filtres-onglets {
+  display: flex;
+  background: var(--fond-2);
+  border-radius: var(--rayon);
+}
+.filtres-onglet {
+  flex: 1;
+  min-height: 44px;
+  padding: 0 1rem;
+  border: 0;
+  border-radius: var(--rayon);
+  background: transparent;
+  font: 700 1.15rem var(--titre);
+}
+.filtres-onglet[aria-selected="true"] {
+  background: var(--encre);
+  color: var(--fond);
+}
+
+.filtres-recherche {
+  position: relative;
+  display: flex;
+  flex: 1 1 12rem;
+  min-width: 0;
+}
+.filtres-recherche svg {
+  position: absolute;
+  left: 0.7rem;
+  top: 12px;
+  pointer-events: none;
+}
+.filtres-recherche input {
+  width: 100%;
+  min-width: 0;
+  height: 44px;
+  padding: 0 0.75rem 0 2.4rem;
+  border: 0;
+  border-radius: var(--rayon);
+  background-color: var(--fond-2);
+  font-size: 1rem;
+}
+
+.filtres-ouvrir {
+  position: relative;
+  display: inline-flex;
+  flex: none;
+  align-items: center;
+  gap: 0.5rem;
+  height: 44px;
+  padding: 0 1rem;
+  border: 0;
+  border-radius: var(--rayon);
+  background: var(--fond-2);
+  font: 600 1rem var(--texte);
+  white-space: nowrap;
+}
+.filtres-ouvrir[aria-expanded="true"] {
+  background: var(--encre);
+  color: var(--fond);
+}
+.filtres-badge {
+  display: inline-grid;
+  place-items: center;
+  min-width: 1.4rem;
+  height: 1.4rem;
+  padding-inline: 0.3rem;
+  border-radius: 99px;
+  background: var(--jaune);
+  color: var(--encre);
+  font: 700 0.875rem/1 var(--titre);
+  font-variant-numeric: tabular-nums;
+}
+
+.filtres-compte {
+  flex: none;
+  font: 700 1.2rem/1 var(--titre);
+  white-space: nowrap;
+}
+
+/* Étiquettes des filtres actifs : une seule ligne qui défile horizontalement. */
+.filtres-actifs {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  height: 2.9rem;
+}
+.filtres-liste {
+  display: flex;
+  flex: 1 1 auto;
+  gap: 0.4rem;
+  min-width: 0;
+  margin: 0 0 0 -5px;
+  padding: 5px; /* place du contour de focus */
+  overflow-x: auto;
+}
+.filtres-liste li {
+  flex: none;
+}
+.filtres-etiquette {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  height: 36px;
+  padding: 0 0.5rem 0 0.75rem;
+  border: 0;
+  border-radius: 99px;
+  background: var(--fond-2);
+  font-size: 0.9375rem;
+  white-space: nowrap;
+}
+.filtres-etiquette:hover {
+  background: var(--trait);
+}
+.filtres-effacer {
+  flex: none;
+  min-height: 44px;
+  padding: 0;
+  border: 0;
+  background: none;
+  font: 500 0.9375rem var(--texte);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  white-space: nowrap;
+}
+
+/* Panneau de choix : s'ouvre sous la barre, sur toute sa largeur. */
+.filtres-panneau-choix {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  right: 0;
+  max-height: calc(100dvh - var(--barre));
+  overflow-y: auto;
+  background: var(--fond);
+  box-shadow: var(--ombre);
+  border-bottom: 1px solid var(--trait);
+}
+.filtres-choix-corps {
+  display: grid;
+  grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr) minmax(0, 1fr);
+  gap: 1.5rem 2.5rem;
+  align-items: start;
+  padding-block: 1.5rem;
+}
+.filtres-section {
+  min-width: 0;
+}
+.filtres-titre {
+  margin-bottom: 0.5rem;
+  font: 700 1.35rem/1.1 var(--titre);
+}
+.filtres-aide {
+  margin-bottom: 0.6rem;
+  color: var(--encre-2);
+  font-size: 0.9375rem;
+}
+.filtres-parcours {
+  display: grid;
+  gap: 1rem;
+}
+.filtres-pied {
+  display: flex;
+  grid-column: 1 / -1;
+  justify-content: flex-end;
+}
+.filtres-valider {
+  min-height: 44px;
+  padding: 0 1.5rem;
+  border: 0;
+  border-radius: var(--rayon);
+  background: var(--encre);
+  color: var(--fond);
+  font: 600 1rem var(--texte);
+}
+
+.curseur {
+  min-width: 0;
+  margin-inline: 11px; /* débord des poignées */
+}
+.curseur-texte {
+  display: flex;
+  justify-content: space-between;
+  gap: 0.5rem;
+  font-size: 0.9375rem;
+  line-height: 20px;
+  white-space: nowrap;
+}
+.curseur-texte > :first-child {
+  font-weight: 600;
+}
+.curseur-valeur {
+  font-variant-numeric: tabular-nums;
+}
+.curseur-piste {
+  position: relative;
+  height: 24px;
+}
+.curseur-piste::before,
+.curseur-plage {
+  position: absolute;
+  top: 10px;
+  height: 4px;
+  border-radius: 2px;
+}
+.curseur-piste::before {
+  content: "";
+  inset-inline: 0;
+  background: var(--trait);
+}
+.curseur-plage {
+  background: var(--encre);
+}
+/* Seules les poignées captent le pointeur : les deux champs se superposent.
+   Le débord d'un rayon (11px) aligne leur centre sur la plage. */
+.curseur input {
+  position: absolute;
+  left: -11px;
+  width: calc(100% + 22px);
+  height: 24px;
+  margin: 0;
+  appearance: none;
+  background: none;
+  pointer-events: none;
+}
+.curseur input:focus-visible {
+  outline: none;
+}
+.curseur input::-webkit-slider-runnable-track {
+  background: none;
+}
+.curseur input::-moz-range-track {
+  background: none;
+}
+.curseur input::-webkit-slider-thumb {
+  appearance: none;
+  width: 22px;
+  height: 22px;
+  border: 3px solid var(--encre);
+  border-radius: 50%;
+  background: var(--jaune);
+  cursor: grab;
+  pointer-events: auto;
+  touch-action: pan-y;
+}
+.curseur input::-moz-range-thumb {
+  box-sizing: border-box;
+  width: 22px;
+  height: 22px;
+  border: 3px solid var(--encre);
+  border-radius: 50%;
+  background: var(--jaune);
+  cursor: grab;
+  pointer-events: auto;
+  touch-action: pan-y;
+}
+.curseur input:focus-visible::-webkit-slider-thumb {
+  outline: 3px solid var(--encre);
+  outline-offset: 2px;
+}
+.curseur input:focus-visible::-moz-range-thumb {
+  outline: 3px solid var(--encre);
+  outline-offset: 2px;
+}
+
+.filtres-puces {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem;
+  min-width: 0;
+}
+.filtres-puce {
+  display: inline-flex;
+  flex: none;
+  align-items: center;
+  gap: 0.4rem;
+  min-height: 44px;
+  padding: 0 0.85rem;
+  border: 0;
+  border-radius: 99px;
+  background: var(--fond-2);
+  font-size: 0.9375rem;
+  white-space: nowrap;
+}
+.filtres-puce[aria-pressed="true"] {
+  background: var(--encre);
+  color: var(--fond);
+}
+.filtres-point {
+  flex: none;
+  width: 0.8rem;
+  height: 0.8rem;
+  border-radius: 50%;
+}
+.filtres-puce[aria-pressed="true"] .filtres-point {
+  box-shadow: 0 0 0 2px var(--fond);
+}
+
+/* Résultats : la marge évite que la barre collante masque le haut de la vue. */
+.filtres-resultats {
+  min-height: 60vh;
+  padding-top: 1rem;
+  scroll-margin-top: calc(var(--barre) - 1rem);
+}
+.filtres-panneau {
+  min-width: 0;
+}
+.filtres-vide {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+  padding: 3rem 0;
+  text-align: center;
+  font: 600 1.5rem/1.2 var(--titre);
+}
+.filtres-vide button {
+  min-height: 44px;
+  padding: 0 1.25rem;
+  border: 0;
+  border-radius: var(--rayon);
+  background: var(--encre);
+  color: var(--fond);
+  font: 600 1rem var(--texte);
+}
+
+/* Écran moyen : les sections se rangent sur deux colonnes, régions en pleine largeur. */
+@media (min-width: 721px) and (max-width: 999px) {
+  .filtres-choix-corps {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  }
+  .filtres-section-regions {
+    grid-column: 1 / -1;
+  }
+}
+
+/* Téléphone : seul le sélecteur de vue reste collé en haut. */
+@media (max-width: 720px) {
+  .filtres,
+  .filtres-rangee {
+    display: contents;
+  }
+  .filtres-vue {
+    position: sticky;
+    top: 0;
+    z-index: 1050;
+    padding: 0.5rem var(--gouttiere);
+    background: var(--fond);
+    border-bottom: 1px solid var(--trait);
+  }
+  .filtres-champs {
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    padding: 0.5rem var(--gouttiere);
+  }
+  .filtres-recherche {
+    flex: 1 1 9rem;
+  }
+  .filtres-compte {
+    flex-basis: 100%;
+    font-size: 1.1rem;
+  }
+  /* Panneau dans le flux de la page : sections empilées. */
+  .filtres-panneau-choix {
+    position: static;
+    max-height: none;
+    overflow: visible;
+    box-shadow: none;
+  }
+  .filtres-choix-corps {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 1.5rem;
+    padding-block: 1rem;
+  }
+  .filtres-pied {
+    justify-content: stretch;
+  }
+  .filtres-valider {
+    flex: 1;
+  }
+  /* Poignées plus grosses au doigt ; un sélecteur par moteur, sinon la règle
+     entière est ignorée. */
+  .curseur {
+    margin-inline: 14px;
+  }
+  .curseur-piste {
+    height: 44px;
+  }
+  .curseur-piste::before,
+  .curseur-plage {
+    top: 20px;
+  }
+  .curseur input {
+    left: -14px;
+    width: calc(100% + 28px);
+    height: 44px;
+  }
+  .curseur input::-webkit-slider-thumb {
+    width: 28px;
+    height: 28px;
+  }
+  .curseur input::-moz-range-thumb {
+    width: 28px;
+    height: 28px;
+  }
+  .filtres-resultats {
+    scroll-margin-top: 4rem;
+  }
+}
+
+/* Barre à une rangée (4.5rem, tokens.css) ; avec des filtres actifs, la ligne d'étiquettes s'ajoute. */
+:root:has(.filtres-actifs) {
+  --barre: 7.4rem;
+}

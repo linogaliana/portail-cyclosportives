@@ -11,6 +11,7 @@ import "leaflet/dist/leaflet.css";
 import { CLASSES, classeDe } from "../lib/difficulte.js";
 import { dateLongue, nombre } from "../lib/dates.js";
 import Indice from "./Indice.jsx";
+import MiniCalendrier from "./MiniCalendrier.jsx";
 import "../styles/carte.css";
 
 // France métropolitaine continentale.
@@ -54,6 +55,43 @@ const difficulteDe = (e) => (Number.isFinite(e.difficulte) ? e.difficulte : -1);
 
 const rayonPour = (zoom) => Math.round(Math.min(11, Math.max(7, zoom + 1)));
 
+// Bulle : marge minimale au bord de la carte (px).
+const MARGE_BULLE = 8;
+// Écart vertical entre la pastille et la bulle : 10px d'offset, plus les 6px
+// de marge que Leaflet met en CSS sur .leaflet-tooltip-top / -bottom.
+const ECART_BULLE = 16;
+
+// Place la bulle au-dessus ou au-dessous de la pastille (selon la moitié de
+// la carte, ou l'autre côté si celui-ci manque de place), puis la décale
+// horizontalement pour qu'elle reste dans la carte. Leaflet centre la bulle
+// sur son point d'ancrage : le décalage passe donc par offset.
+function placerBulle(carte, bulle) {
+  const el = bulle.getElement();
+  if (!el) return;
+  const taille = carte.getSize();
+  const p = carte.latLngToContainerPoint(bulle.getLatLng());
+  const largeur = el.offsetWidth;
+  const hauteur = el.offsetHeight;
+  const tient = (sens) =>
+    sens === "top"
+      ? p.y - hauteur - ECART_BULLE >= MARGE_BULLE
+      : p.y + hauteur + ECART_BULLE <= taille.y - MARGE_BULLE;
+  let direction = p.y > taille.y / 2 ? "top" : "bottom";
+  if (!tient(direction)) {
+    const autre = direction === "top" ? "bottom" : "top";
+    if (tient(autre)) direction = autre;
+  }
+  let dx = 0;
+  if (p.x - largeur / 2 < MARGE_BULLE) {
+    dx = MARGE_BULLE - (p.x - largeur / 2);
+  } else if (p.x + largeur / 2 > taille.x - MARGE_BULLE) {
+    dx = taille.x - MARGE_BULLE - (p.x + largeur / 2);
+  }
+  bulle.options.direction = direction;
+  bulle.options.offset = [dx, direction === "top" ? -10 : 10];
+  bulle.update();
+}
+
 function Bulle({ e }) {
   const chiffres = [
     e.distance_max != null && `${nombre(e.distance_max, 1)} km`,
@@ -62,12 +100,20 @@ function Bulle({ e }) {
     .filter(Boolean)
     .join(", ");
   return (
-    <Tooltip className="carte-bulle" direction="top" offset={[0, -10]}>
-      <strong className="carte-bulle-nom">{e.nom}</strong>
-      <span>{dateLongue(e.date)}</span>
-      <span>{[e.lieu, e.dept_code].filter(Boolean).join(", ")}</span>
-      {chiffres && <span>{chiffres}</span>}
-      <Indice valeur={e.difficulte} />
+    <Tooltip
+      className="carte-bulle"
+      opacity={1}
+      direction="top"
+      offset={[0, -10]}
+    >
+      <div className="carte-bulle-texte">
+        <strong className="carte-bulle-nom">{e.nom}</strong>
+        <span>{dateLongue(e.date)}</span>
+        <span>{[e.lieu, e.dept_code].filter(Boolean).join(", ")}</span>
+        {chiffres && <span>{chiffres}</span>}
+        <Indice valeur={e.difficulte} />
+      </div>
+      <MiniCalendrier date={e.date} difficulte={e.difficulte} />
     </Tooltip>
   );
 }
@@ -100,6 +146,29 @@ function Marqueurs({ localises, selectionId, onSelect }) {
       marqueurs.current.get(choisie.e.id)?.bringToFront();
     }
   }, [positions, choisie]);
+
+  // Placement de la bulle. Leaflet l'ouvre avant que React ait rendu son
+  // contenu (largeur encore nulle) : on place donc à l'ouverture, puis à chaque
+  // changement de taille de la bulle (ResizeObserver) jusqu'à sa fermeture.
+  // Les portails React ne se remontent pas à la réouverture : cette écoute
+  // couvre donc les deux cas sans dépendre de l'ordre des rendus.
+  useEffect(() => {
+    let observateur = null;
+    const arreter = () => observateur?.disconnect();
+    const surOuverture = (ev) => {
+      const el = ev.tooltip.getElement();
+      if (!el) return;
+      arreter();
+      placerBulle(carte, ev.tooltip);
+      observateur = new ResizeObserver(() => placerBulle(carte, ev.tooltip));
+      observateur.observe(el);
+    };
+    carte.on({ tooltipopen: surOuverture, tooltipclose: arreter });
+    return () => {
+      carte.off({ tooltipopen: surOuverture, tooltipclose: arreter });
+      arreter();
+    };
+  }, [carte]);
 
   return (
     <>

@@ -1,8 +1,13 @@
-import { useEffect, useRef } from "react";
+import { useEffect, useMemo, useRef } from "react";
 import { classeDe } from "../lib/difficulte.js";
 import { dateLongue, lienSur, nombre } from "../lib/dates.js";
 import Indice from "./Indice.jsx";
+import MiniCalendrier from "./MiniCalendrier.jsx";
+import MiniCarte from "./MiniCarte.jsx";
 import "../styles/detail.css";
+
+// La mini carte du volet ne survole rien : écouteur vide, stable.
+const aucunSurvol = () => {};
 
 // retenus : parcours conformes aux curseurs ; les autres sont estompés.
 function Parcours({ parcours, retenus }) {
@@ -62,6 +67,9 @@ export default function Detail({ epreuve, onVoirCarte, onFermer }) {
     return () => document.removeEventListener("keydown", surTouche);
   }, [ouvert, onFermer]);
 
+  // Avant le retour anticipé, pour garder le même ordre des hooks.
+  const miniEvenements = useMemo(() => (epreuve ? [epreuve] : []), [epreuve]);
+
   if (!epreuve) return null;
 
   const e = epreuve;
@@ -117,6 +125,20 @@ export default function Detail({ epreuve, onVoirCarte, onFermer }) {
         {e.description && (
           <p className="detail-section detail-description">{e.description}</p>
         )}
+
+        <section className="detail-section detail-reperes">
+          <MiniCalendrier date={e.date} difficulte={e.difficulte} />
+          {localisee && (
+            <MiniCarte
+              evenements={miniEvenements}
+              libelle={`Carte de France : ${e.nom}${e.lieu ? `, ${e.lieu}` : ""}`}
+              selectionId={e.id}
+              survolId={null}
+              onSurvol={aucunSurvol}
+              onSelect={onVoirCarte}
+            />
+          )}
+        </section>
 
         <div className="detail-section detail-actions">
           {site && (

@@ -59,6 +59,14 @@ export function nomMois(m) {
   return capitaliser(MOIS.format(new Date(Date.UTC(2000, m - 1, 1))));
 }
 
+// Grille d'un mois "YYYY-MM" : décalage du 1er (lundi en premier) et nombre de jours.
+export function grilleMois(cle) {
+  const [a, m] = String(cle).split("-").map(Number);
+  const decalage = (new Date(Date.UTC(a, m - 1, 1)).getUTCDay() + 6) % 7;
+  const nbJours = new Date(Date.UTC(a, m, 0)).getUTCDate();
+  return { decalage, nbJours };
+}
+
 export function nombre(v, decimales = 0) {
   return v == null || !Number.isFinite(v)
     ? "–"

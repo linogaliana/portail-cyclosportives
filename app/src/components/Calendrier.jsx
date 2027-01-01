@@ -2,7 +2,13 @@ import { useMemo, useRef, useState } from "react";
 import Indice from "./Indice.jsx";
 import MiniCarte from "./MiniCarte.jsx";
 import { classeDe } from "../lib/difficulte.js";
-import { dateLongue, dateUTC, nombre, nomMois } from "../lib/dates.js";
+import {
+  dateLongue,
+  dateUTC,
+  grilleMois,
+  nombre,
+  nomMois,
+} from "../lib/dates.js";
 import "../styles/calendrier.css";
 
 const JOURS = ["L", "M", "M", "J", "V", "S", "D"];
@@ -36,9 +42,7 @@ function plusDifficile(evs) {
 }
 
 function MiniMois({ mois, selectionId, onJour }) {
-  const [a, m] = mois.cle.split("-").map(Number);
-  const decalage = (new Date(Date.UTC(a, m - 1, 1)).getUTCDay() + 6) % 7;
-  const nbJours = new Date(Date.UTC(a, m, 0)).getUTCDate();
+  const { decalage, nbJours } = grilleMois(mois.cle);
 
   return (
     <div className="cal-grille">

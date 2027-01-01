@@ -115,6 +115,18 @@
   white-space: pre-line;
   overflow-wrap: anywhere;
 }
+/* Mini calendrier et mini carte côte à côte, au-dessus des boutons.
+   Colonnes en minmax(0, 1fr) : tient dans un volet de 343px sur téléphone. */
+.detail-reperes {
+  display: grid;
+  grid-template-columns: 10.5rem minmax(0, 1fr);
+  column-gap: 1.5rem;
+  align-items: center;
+}
+.detail-reperes .minicarte {
+  max-width: 11rem;
+  justify-self: center;
+}
 .detail-actions {
   display: grid;
   gap: 0.75rem;

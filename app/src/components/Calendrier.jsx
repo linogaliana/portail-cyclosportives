@@ -1,5 +1,6 @@
-import { useMemo, useRef } from "react";
+import { useMemo, useRef, useState } from "react";
 import Indice from "./Indice.jsx";
+import MiniCarte from "./MiniCarte.jsx";
 import { classeDe } from "../lib/difficulte.js";
 import { dateLongue, dateUTC, nombre, nomMois } from "../lib/dates.js";
 import "../styles/calendrier.css";
@@ -95,15 +96,21 @@ function Chiffre({ valeur, unite, absent }) {
   );
 }
 
-function Ligne({ e, actif, premier, onSelect }) {
+function Ligne({ e, actif, premier, survole, onSurvol, onSelect }) {
   const lieu = [e.lieu, e.dept_nom].filter(Boolean).join(", ");
   return (
     <button
       type="button"
-      className="cal-ligne"
+      className={`cal-ligne${survole ? " cal-ligne-survol" : ""}`}
       aria-current={actif ? "true" : undefined}
       data-jour={premier ? e.date : undefined}
       onClick={() => onSelect(e)}
+      onPointerEnter={(ev) => {
+        if (ev.pointerType === "mouse") onSurvol(e.id);
+      }}
+      onPointerLeave={() => onSurvol(null)}
+      onFocus={() => onSurvol(e.id)}
+      onBlur={() => onSurvol(null)}
     >
       <span className="cal-texte">
         <span className="cal-nom">{e.nom}</span>
@@ -127,6 +134,63 @@ function Ligne({ e, actif, premier, onSelect }) {
         <Indice valeur={e.difficulte} />
       </span>
     </button>
+  );
+}
+
+function Mois({ mois, selectionId, onSelect, onJour }) {
+  const [survolId, setSurvolId] = useState(null);
+  const evenements = useMemo(() => [...mois.jours.values()].flat(), [mois]);
+  const nom = nomMois(Number(mois.cle.slice(5))).toLowerCase();
+
+  return (
+    <section className="cal-mois" aria-labelledby={`cal-${mois.cle}`}>
+      <div className="cal-cote">
+        <div className="cal-agenda">
+          <h3 id={`cal-${mois.cle}`} className="cal-titre">
+            {nomMois(Number(mois.cle.slice(5)))}
+          </h3>
+          <p className="cal-total">{courses(mois.total)}</p>
+          <MiniMois mois={mois} selectionId={selectionId} onJour={onJour} />
+        </div>
+        <MiniCarte
+          evenements={evenements}
+          libelle={`Carte de France : ${courses(mois.total)} en ${nom}`}
+          selectionId={selectionId}
+          survolId={survolId}
+          onSurvol={setSurvolId}
+          onSelect={onSelect}
+        />
+      </div>
+      <div className="cal-jours">
+        {[...mois.jours].map(([iso, evs]) => (
+          <div key={iso} className="cal-jour">
+            <h4 className="cal-date">
+              <span aria-hidden="true" className="cal-semaine">
+                {JOUR_COURT.format(dateUTC(iso))}
+              </span>
+              <span aria-hidden="true" className="cal-numero">
+                {Number(iso.slice(8))}
+              </span>
+              <span className="sr-only">{dateLongue(iso)}</span>
+            </h4>
+            <ul className="cal-lignes">
+              {evs.map((e, i) => (
+                <li key={e.id}>
+                  <Ligne
+                    e={e}
+                    actif={e.id === selectionId}
+                    premier={i === 0}
+                    survole={e.id === survolId}
+                    onSurvol={setSurvolId}
+                    onSelect={onSelect}
+                  />
+                </li>
+              ))}
+            </ul>
+          </div>
+        ))}
+      </div>
+    </section>
   );
 }
 
@@ -154,46 +218,13 @@ export default function Calendrier({ evenements, selectionId, onSelect }) {
   return (
     <div className="cal-racine" ref={racine}>
       {mois.map((m) => (
-        <section
+        <Mois
           key={m.cle}
-          className="cal-mois"
-          aria-labelledby={`cal-${m.cle}`}
-        >
-          <div className="cal-cote">
-            <h3 id={`cal-${m.cle}`} className="cal-titre">
-              {nomMois(Number(m.cle.slice(5)))}
-            </h3>
-            <p className="cal-total">{courses(m.total)}</p>
-            <MiniMois mois={m} selectionId={selectionId} onJour={clicJour} />
-          </div>
-          <div className="cal-jours">
-            {[...m.jours].map(([iso, evs]) => (
-              <div key={iso} className="cal-jour">
-                <h4 className="cal-date">
-                  <span aria-hidden="true" className="cal-semaine">
-                    {JOUR_COURT.format(dateUTC(iso))}
-                  </span>
-                  <span aria-hidden="true" className="cal-numero">
-                    {Number(iso.slice(8))}
-                  </span>
-                  <span className="sr-only">{dateLongue(iso)}</span>
-                </h4>
-                <ul className="cal-lignes">
-                  {evs.map((e, i) => (
-                    <li key={e.id}>
-                      <Ligne
-                        e={e}
-                        actif={e.id === selectionId}
-                        premier={i === 0}
-                        onSelect={onSelect}
-                      />
-                    </li>
-                  ))}
-                </ul>
-              </div>
-            ))}
-          </div>
-        </section>
+          mois={m}
+          selectionId={selectionId}
+          onSelect={onSelect}
+          onJour={clicJour}
+        />
       ))}
     </div>
   );

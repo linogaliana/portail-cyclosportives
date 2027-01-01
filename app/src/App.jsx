@@ -167,7 +167,8 @@ export default function App() {
 
       <footer className="conteneur entete-pied">
         Données : velo-cyclosport.com. Fond de carte : © les contributeurs
-        d’OpenStreetMap.
+        d’OpenStreetMap. Contours des régions : IGN, Admin Express 2018 (Licence
+        ouverte).
       </footer>
 
       <Detail

@@ -9,6 +9,8 @@
   position: sticky;
   top: var(--barre);
   align-self: start;
+  display: grid;
+  row-gap: 1rem;
 }
 .cal-titre {
   font-size: 2.6rem;
@@ -116,6 +118,9 @@
 .cal-ligne:focus-visible {
   outline-offset: -3px;
 }
+.cal-ligne-survol {
+  background: var(--fond-2);
+}
 .cal-ligne[aria-current="true"] {
   background: var(--jaune);
 }
@@ -168,6 +173,26 @@
   }
 }
 
+/* Écran large : carte à côté du calendrier du mois. */
+@media (min-width: 1181px) {
+  .cal-mois {
+    grid-template-columns: 500px minmax(0, 1fr);
+  }
+  .cal-cote {
+    grid-template-columns: 250px 226px;
+    column-gap: 24px;
+    align-items: end;
+  }
+}
+
+/* Écran moyen et peu haut : la colonne empilée dépasserait l'écran, pas de collage. */
+@media (min-width: 720px) and (max-width: 1180px) and (max-height: 780px) {
+  .cal-cote {
+    position: static;
+  }
+}
+
+/* Téléphone : calendrier puis carte, empilés. */
 @media (max-width: 719px) {
   .cal-mois {
     grid-template-columns: minmax(0, 1fr);

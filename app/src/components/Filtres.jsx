@@ -1,9 +1,8 @@
 import { useId } from "react";
+import Curseur from "./Curseur.jsx";
 import { CLASSES } from "../lib/difficulte.js";
-import { filtresActifs } from "../lib/filtres.js";
+import { BORNES, filtresActifs } from "../lib/filtres.js";
 import "../styles/filtres.css";
-
-const DISTANCES = [100, 130, 150, 180];
 
 // Filtres contrôlés ; children = sélecteur de vue, placé en tête de barre.
 export default function Filtres({
@@ -70,20 +69,20 @@ export default function Filtres({
               ))}
             </select>
           </label>
-          <label className="filtres-choix">
-            <span className="sr-only">Distance de la plus longue course</span>
-            <select
-              value={valeur.minKm}
-              onChange={(e) => maj({ minKm: Number(e.target.value) })}
-            >
-              <option value={0}>Distance : toutes</option>
-              {DISTANCES.map((km) => (
-                <option key={km} value={km}>
-                  {km} km et plus
-                </option>
-              ))}
-            </select>
-          </label>
+          <Curseur
+            libelle="Distance"
+            unite="km"
+            bornes={BORNES.km}
+            valeur={valeur.km}
+            onChange={(km) => maj({ km })}
+          />
+          <Curseur
+            libelle="Dénivelé"
+            unite="m"
+            bornes={BORNES.dplus}
+            valeur={valeur.dplus}
+            onChange={(dplus) => maj({ dplus })}
+          />
           <div
             className="filtres-puces"
             role="group"

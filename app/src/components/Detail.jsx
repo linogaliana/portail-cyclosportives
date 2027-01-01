@@ -4,7 +4,8 @@ import { dateLongue, lienSur, nombre } from "../lib/dates.js";
 import Indice from "./Indice.jsx";
 import "../styles/detail.css";
 
-function Parcours({ parcours }) {
+// retenus : parcours conformes aux curseurs ; les autres sont estompés.
+function Parcours({ parcours, retenus }) {
   const courses = (Array.isArray(parcours) ? parcours : [])
     .filter(Boolean)
     .sort((a, b) => (b.km ?? 0) - (a.km ?? 0));
@@ -15,9 +16,13 @@ function Parcours({ parcours }) {
   return (
     <ul className="detail-courses">
       {courses.map((p, i) => (
-        <li key={i} className="detail-course">
+        <li
+          key={i}
+          className={`detail-course${retenus && !retenus.includes(p) ? " detail-course-hors" : ""}`}
+        >
           <span className="detail-km">
             {p.km != null ? `${nombre(p.km, 1)} km` : "– km"}
+            {retenus && !retenus.includes(p) && <small>hors filtres</small>}
           </span>
           <span className="detail-piste" aria-hidden="true">
             {p.km > 0 && (
@@ -106,7 +111,7 @@ export default function Detail({ epreuve, onVoirCarte, onFermer }) {
 
         <section className="detail-section">
           <h3 className="detail-titre">Parcours</h3>
-          <Parcours parcours={e.parcours} />
+          <Parcours parcours={e.parcours} retenus={e.retenus} />
         </section>
 
         {e.description && (

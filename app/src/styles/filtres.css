@@ -82,6 +82,97 @@
   pointer-events: none;
 }
 
+.curseur {
+  flex: 1 1 12rem;
+  max-width: 17rem;
+  min-width: 0;
+  margin-inline: 11px; /* débord des poignées */
+}
+.curseur-texte {
+  display: flex;
+  justify-content: space-between;
+  gap: 0.5rem;
+  font-size: 0.9375rem;
+  line-height: 20px;
+  white-space: nowrap;
+}
+.curseur-texte > :first-child {
+  font-weight: 600;
+}
+.curseur-valeur {
+  font-variant-numeric: tabular-nums;
+}
+.curseur-piste {
+  position: relative;
+  height: 24px;
+}
+.curseur-piste::before,
+.curseur-plage {
+  position: absolute;
+  top: 10px;
+  height: 4px;
+  border-radius: 2px;
+}
+.curseur-piste::before {
+  content: "";
+  inset-inline: 0;
+  background: var(--trait);
+}
+.curseur-plage {
+  background: var(--encre);
+}
+/* Seules les poignées captent le pointeur : les deux champs se superposent.
+   Le débord d'un rayon (11px) aligne leur centre sur la plage. */
+.curseur input {
+  position: absolute;
+  left: -11px;
+  width: calc(100% + 22px);
+  height: 24px;
+  margin: 0;
+  appearance: none;
+  background: none;
+  pointer-events: none;
+}
+.curseur input:focus-visible {
+  outline: none;
+}
+.curseur input::-webkit-slider-runnable-track {
+  background: none;
+}
+.curseur input::-moz-range-track {
+  background: none;
+}
+.curseur input::-webkit-slider-thumb {
+  appearance: none;
+  width: 22px;
+  height: 22px;
+  border: 3px solid var(--encre);
+  border-radius: 50%;
+  background: var(--jaune);
+  cursor: grab;
+  pointer-events: auto;
+  touch-action: pan-y;
+}
+.curseur input::-moz-range-thumb {
+  box-sizing: border-box;
+  width: 22px;
+  height: 22px;
+  border: 3px solid var(--encre);
+  border-radius: 50%;
+  background: var(--jaune);
+  cursor: grab;
+  pointer-events: auto;
+  touch-action: pan-y;
+}
+.curseur input:focus-visible::-webkit-slider-thumb {
+  outline: 3px solid var(--encre);
+  outline-offset: 2px;
+}
+.curseur input:focus-visible::-moz-range-thumb {
+  outline: 3px solid var(--encre);
+  outline-offset: 2px;
+}
+
 .filtres-puces {
   display: flex;
   flex-wrap: wrap;
@@ -166,6 +257,21 @@
   font: 600 1rem var(--texte);
 }
 
+/* Écran moyen : le total rejoint la ligne des curseurs, la barre fait 3 lignes. */
+@media (min-width: 721px) and (max-width: 1180px) {
+  :root {
+    --barre: 11.5rem;
+  }
+  .filtres-recherche,
+  .curseur {
+    flex-basis: 10rem;
+  }
+  .filtres-puces {
+    order: 1;
+    width: 100%;
+  }
+}
+
 /* Téléphone : seul le sélecteur de vue reste collé en haut. */
 @media (max-width: 720px) {
   .filtres,
@@ -198,6 +304,11 @@
   .filtres-choix {
     order: 2;
     flex: 1 1 40%;
+  }
+  .curseur {
+    order: 2;
+    flex: 1 1 100%;
+    max-width: none;
   }
   .filtres-puces {
     order: 3;

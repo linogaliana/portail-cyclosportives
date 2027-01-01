@@ -88,6 +88,16 @@
   height: 100%;
   background: var(--encre);
 }
+.detail-course-hors {
+  color: var(--encre-2);
+}
+.detail-course-hors .detail-barre {
+  background: #b9bdc4;
+}
+.detail-km small {
+  margin-left: 0.6rem;
+  font: 400 0.9375rem var(--texte);
+}
 .detail-denivele {
   display: flex;
   justify-content: space-between;

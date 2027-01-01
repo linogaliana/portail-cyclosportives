@@ -1,4 +1,5 @@
 import { useEffect, useMemo, useRef } from "react";
+import { telechargerICS } from "../lib/agenda.js";
 import { classeDe } from "../lib/difficulte.js";
 import { dateLongue, lienSur, nombre } from "../lib/dates.js";
 import Indice from "./Indice.jsx";
@@ -151,6 +152,13 @@ export default function Detail({ epreuve, onVoirCarte, onFermer }) {
               Site officiel
             </a>
           )}
+          <button
+            type="button"
+            className="detail-bouton"
+            onClick={() => telechargerICS(e)}
+          >
+            Ajouter à mon agenda
+          </button>
           {localisee && (
             <button
               type="button"

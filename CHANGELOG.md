@@ -1,5 +1,28 @@
 # Changelog
 
+## v0.2.0 - 2027-01-01
+
+Nouvelle interface. Les données et leur collecte ne changent pas.
+
+### Site
+
+- En-tête : le nombre de courses par semaine est dessiné comme un profil d'étape, et un clic sur un mois filtre tout le site.
+- Calendrier : un bloc par mois, avec un mini-calendrier, une mini-carte de France et la liste des courses.
+- Carte : fond atténué, légende des difficultés, et calendrier du mois dans la bulle de chaque course.
+- Détail : un volet, commun aux trois vues, avec les parcours, le calendrier et la carte de la course.
+- Filtres regroupés derrière un bouton « Filtrer ». Les filtres actifs s'affichent en étiquettes, à retirer une par une.
+- Choix de plusieurs régions et de plusieurs niveaux de difficulté.
+- Curseurs de distance et de dénivelé. Une course est gardée si l'un de ses parcours respecte les deux plages, et les chiffres affichés sont ceux des parcours retenus.
+
+### Installation
+
+- Nouvelles polices servies par le site : relancer `npm install` dans `app/`.
+
+### Limites connues
+
+- 49 parcours sur 313 n'ont pas de dénivelé dans la source : ils sont exclus dès que ce filtre est utilisé.
+- L'indice de difficulté vaut pour la course entière, pas pour chaque parcours.
+
 ## v0.1.0 - 2027-01-01
 
 Première version : collecte des cyclosportives françaises de 2027 et site pour les explorer.

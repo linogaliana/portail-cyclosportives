@@ -4,11 +4,46 @@
   z-index: 0;
   isolation: isolate;
 }
+.carte-cadre {
+  position: relative;
+}
 .carte-zone {
-  height: calc(100vh - 150px);
+  height: calc(100dvh - var(--barre) - 2rem);
   min-height: 420px;
   overflow: hidden;
   border-radius: var(--rayon);
+}
+/* Légende de difficulté, en superposition en bas à gauche (bureau). */
+.carte-legende {
+  position: absolute;
+  left: 1rem;
+  bottom: 1rem;
+  z-index: 1000;
+  pointer-events: none;
+  padding: 0.5rem 0.75rem;
+  border-radius: 8px;
+  background: var(--fond);
+  box-shadow: var(--ombre);
+  font-size: 0.9375rem;
+}
+.carte-legende-titre {
+  margin-bottom: 0.25rem;
+  font-weight: 600;
+}
+.carte-legende-liste {
+  display: grid;
+  gap: 0.2rem;
+}
+.carte-legende-classe {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+.carte-legende-point {
+  flex: none;
+  width: 0.8rem;
+  height: 0.8rem;
+  border-radius: 50%;
 }
 .carte-zone .carte-leaflet {
   width: 100%;
@@ -76,9 +111,31 @@
   color: var(--encre-2);
   font-size: 0.9375rem;
 }
+/* Téléphone : la légende passe sous la carte, en ligne qui revient à la ligne. */
 @media (max-width: 719px) {
   .carte-zone {
     height: 70vh;
     min-height: 0;
+  }
+  .carte-legende {
+    position: static;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.25rem 1rem;
+    margin-top: 0.5rem;
+    padding: 0;
+    border-radius: 0;
+    background: none;
+    box-shadow: none;
+    z-index: auto;
+  }
+  .carte-legende-titre {
+    margin-bottom: 0;
+  }
+  .carte-legende-liste {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.25rem 1rem;
   }
 }

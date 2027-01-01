@@ -1,4 +1,5 @@
 import { useId } from "react";
+import { resumePlage } from "../lib/filtres.js";
 
 // Curseur à deux poignées : deux champs natifs superposés, utilisables au clavier.
 // bornes = { min, max, pas } ; placée à max, la poignée haute ne limite plus rien.
@@ -9,17 +10,13 @@ export default function Curseur({ libelle, unite, bornes, valeur, onChange }) {
   const fmt = (n) => `${n.toLocaleString("fr-FR")} ${unite}`;
   const pct = (n) => ((n - min) / (max - min)) * 100;
 
-  let resume = "Toutes valeurs";
-  if (bas > min && haut < max)
-    resume = `${bas.toLocaleString("fr-FR")} à ${fmt(haut)}`;
-  else if (bas > min) resume = `${fmt(bas)} et plus`;
-  else if (haut < max) resume = `Jusqu’à ${fmt(haut)}`;
-
   return (
     <div className="curseur" role="group" aria-labelledby={id}>
       <div className="curseur-texte">
         <span id={id}>{libelle}</span>
-        <span className="curseur-valeur">{resume}</span>
+        <span className="curseur-valeur">
+          {resumePlage(valeur, bornes, unite)}
+        </span>
       </div>
       <div className="curseur-piste">
         <span

@@ -10,7 +10,7 @@
   --trait: #e2e2dc;
   --rouge: #98182a;
   /* Hauteur réservée à la barre de filtres collante. */
-  --barre: 8.5rem;
+  --barre: 4.5rem;
   --titre: "Barlow Condensed", "Arial Narrow", sans-serif;
   --texte: "Barlow", system-ui, sans-serif;
   --gouttiere: max(1rem, 4vw);

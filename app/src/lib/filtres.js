@@ -8,15 +8,25 @@ export const BORNES = Object.freeze({
   dplus: Object.freeze({ min: 0, max: 5000, pas: 100 }),
 });
 const plageEntiere = ({ min, max }) => Object.freeze([min, max]);
-const limite = ([bas, haut], { min, max }) => bas > min || haut < max;
+export const limite = ([bas, haut], { min, max }) => bas > min || haut < max;
+
+// « 80 à 120 km », « 80 km et plus », « Jusqu’à 120 km » ou « Toutes valeurs ».
+export function resumePlage([bas, haut], { min, max }, unite) {
+  const n = (v) => v.toLocaleString("fr-FR");
+  if (bas > min && haut < max) return `${n(bas)} à ${n(haut)} ${unite}`;
+  if (bas > min) return `${n(bas)} ${unite} et plus`;
+  if (haut < max) return `Jusqu’à ${n(haut)} ${unite}`;
+  return "Toutes valeurs";
+}
+
 const dans = (v, [bas, haut], { min, max }) =>
   !limite([bas, haut], { min, max }) ||
   (v != null && v >= bas && (haut >= max || v <= haut));
 
-// Valeurs initiales (jamais mutées). classes vide = toutes les difficultés.
+// Valeurs initiales (jamais mutées). classes ou regions vide = toutes.
 export const FILTRES_INITIAUX = Object.freeze({
   texte: "",
-  region: "",
+  regions: Object.freeze([]),
   mois: "",
   classes: Object.freeze([]),
   km: plageEntiere(BORNES.km),
@@ -43,7 +53,7 @@ export function filtrer(epreuves, f) {
       );
       if (!mots.every((m) => texte.includes(m))) return false;
     }
-    if (f.region && e.region !== f.region) return false;
+    if (f.regions.length && !f.regions.includes(e.region)) return false;
     if (f.mois && (e.date ?? "").slice(5, 7) !== f.mois) return false;
     if (f.classes.length && !f.classes.includes(classeDe(e.difficulte).id))
       return false;
@@ -69,7 +79,7 @@ export function filtrer(epreuves, f) {
 export function filtresActifs(f) {
   return Boolean(
     f.texte ||
-    f.region ||
+    f.regions.length ||
     f.mois ||
     f.classes.length ||
     limite(f.km, BORNES.km) ||

@@ -8,7 +8,7 @@ import {
   useMapEvents,
 } from "react-leaflet";
 import "leaflet/dist/leaflet.css";
-import { classeDe } from "../lib/difficulte.js";
+import { CLASSES, classeDe } from "../lib/difficulte.js";
 import { dateLongue, nombre } from "../lib/dates.js";
 import Indice from "./Indice.jsx";
 import "../styles/carte.css";
@@ -193,30 +193,48 @@ export default function Carte({
   const sans = evenements.length - localises.length;
   return (
     <div className="carte">
-      <div
-        className="carte-zone"
-        role="region"
-        aria-label="Carte des cyclosportives"
-      >
-        <MapContainer
-          center={[46.6, 2.5]}
-          zoom={5.5}
-          zoomSnap={0.25}
-          scrollWheelZoom
-          className="carte-leaflet"
+      {/* Le cadre porte la légende : en superposition sur la carte (bureau),
+          ou sous elle (téléphone). La carte, elle, reste en overflow hidden. */}
+      <div className="carte-cadre">
+        <div
+          className="carte-zone"
+          role="region"
+          aria-label="Carte des cyclosportives"
         >
-          <TileLayer
-            url="https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png"
-            attribution={ATTRIBUTION}
-            maxZoom={18}
-          />
-          <Pilotage visible={visible} demande={demande} />
-          <Marqueurs
-            localises={localises}
-            selectionId={selectionId}
-            onSelect={onSelect}
-          />
-        </MapContainer>
+          <MapContainer
+            center={[46.6, 2.5]}
+            zoom={5.5}
+            zoomSnap={0.25}
+            scrollWheelZoom
+            className="carte-leaflet"
+          >
+            <TileLayer
+              url="https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png"
+              attribution={ATTRIBUTION}
+              maxZoom={18}
+            />
+            <Pilotage visible={visible} demande={demande} />
+            <Marqueurs
+              localises={localises}
+              selectionId={selectionId}
+              onSelect={onSelect}
+            />
+          </MapContainer>
+        </div>
+        <div className="carte-legende">
+          <p className="carte-legende-titre">Difficulté</p>
+          <ul className="carte-legende-liste">
+            {CLASSES.map((c) => (
+              <li key={c.id} className="carte-legende-classe">
+                <span
+                  className="carte-legende-point"
+                  style={{ background: c.fond }}
+                />
+                {c.libelle}
+              </li>
+            ))}
+          </ul>
+        </div>
       </div>
       {sans > 0 && (
         <p className="carte-note">

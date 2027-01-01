@@ -1,0 +1,101 @@
+/* Identité : jaune maillot, asphalte, rouge des pois du grimpeur (difficulté). */
+:root {
+  color-scheme: light;
+  --jaune: #ffd21f;
+  --jaune-fonce: #f2bd00;
+  --encre: #16181d;
+  --encre-2: #555b66;
+  --fond: #ffffff;
+  --fond-2: #f4f4f1;
+  --trait: #e2e2dc;
+  --rouge: #98182a;
+  /* Hauteur réservée à la barre de filtres collante. */
+  --barre: 8.5rem;
+  --titre: "Barlow Condensed", "Arial Narrow", sans-serif;
+  --texte: "Barlow", system-ui, sans-serif;
+  --gouttiere: max(1rem, 4vw);
+  --largeur: 1280px;
+  --rayon: 10px;
+  --ombre: 0 12px 32px rgba(22, 24, 29, 0.18);
+}
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+[hidden] {
+  display: none !important;
+}
+body {
+  margin: 0;
+  background: var(--fond);
+  color: var(--encre);
+  font: 400 1rem/1.5 var(--texte);
+}
+h1,
+h2,
+h3,
+h4,
+p,
+ul,
+dl,
+dd {
+  margin: 0;
+  padding: 0;
+}
+ul {
+  list-style: none;
+}
+h1,
+h2,
+h3,
+h4 {
+  font-family: var(--titre);
+  font-weight: 700;
+  line-height: 1.05;
+}
+button,
+input,
+select {
+  font: inherit;
+  color: inherit;
+}
+button {
+  cursor: pointer;
+}
+:focus-visible {
+  outline: 3px solid var(--encre);
+  outline-offset: 2px;
+}
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+.conteneur {
+  width: 100%;
+  max-width: calc(var(--largeur) + 2 * var(--gouttiere));
+  margin-inline: auto;
+  padding-inline: var(--gouttiere);
+}
+/* Indice de difficulté : pastille chiffrée, commune à toutes les vues. */
+.indice {
+  display: inline-grid;
+  place-items: center;
+  min-width: 2.9rem;
+  padding: 0.1rem 0.45rem;
+  border-radius: 99px;
+  font: 700 1rem/1.4 var(--titre);
+  font-variant-numeric: tabular-nums;
+}
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+}

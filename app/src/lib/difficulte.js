@@ -1,14 +1,14 @@
 // Classes de difficulté : définies une seule fois, réutilisées partout.
 export const CLASSES = [
-  { id: "moins-de-10", libelle: "< 10", fond: "#84b9f3", texte: "#1f2328" },
-  { id: "10-13", libelle: "10 à 13", fond: "#338ced", texte: "#1f2328" },
-  { id: "13-16", libelle: "13 à 16", fond: "#1b64be", texte: "#ffffff" },
-  { id: "16-plus", libelle: "16 et plus", fond: "#0e3d7e", texte: "#ffffff" },
+  { id: "moins-de-10", libelle: "< 10", fond: "#f0928a", texte: "#16181d" },
+  { id: "10-13", libelle: "10 à 13", fond: "#cf3a36", texte: "#ffffff" },
+  { id: "13-16", libelle: "13 à 16", fond: "#98182a", texte: "#ffffff" },
+  { id: "16-plus", libelle: "16 et plus", fond: "#520b17", texte: "#ffffff" },
   {
     id: "non-renseignee",
     libelle: "non renseignée",
-    fond: "#9a9a9a",
-    texte: "#1f2328",
+    fond: "#8f949d",
+    texte: "#16181d",
   },
 ];
 

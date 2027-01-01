@@ -1,0 +1,213 @@
+.filtres {
+  position: sticky;
+  top: 0;
+  z-index: 1050; /* au-dessus des contrôles Leaflet */
+  background: var(--fond);
+  border-bottom: 1px solid var(--trait);
+}
+.filtres-rangee {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.6rem 0.75rem;
+  padding-top: 0.6rem;
+  padding-bottom: 0.6rem;
+}
+.filtres-champs {
+  display: contents;
+}
+
+.filtres-onglets {
+  display: flex;
+  background: var(--fond-2);
+  border-radius: var(--rayon);
+}
+.filtres-onglet {
+  flex: 1;
+  min-height: 44px;
+  padding: 0 1rem;
+  border: 0;
+  border-radius: var(--rayon);
+  background: transparent;
+  font: 700 1.15rem var(--titre);
+}
+.filtres-onglet[aria-selected="true"] {
+  background: var(--encre);
+  color: var(--fond);
+}
+
+.filtres-recherche,
+.filtres-choix {
+  position: relative;
+  display: flex;
+  min-width: 0;
+}
+.filtres-recherche {
+  flex: 1 1 14rem;
+}
+.filtres-recherche svg {
+  position: absolute;
+  left: 0.7rem;
+  top: 12px;
+  pointer-events: none;
+}
+.filtres-recherche input,
+.filtres-choix select {
+  width: 100%;
+  min-width: 0;
+  height: 44px;
+  border: 0;
+  border-radius: var(--rayon);
+  background-color: var(--fond-2);
+  font-size: 1rem;
+}
+.filtres-recherche input {
+  padding: 0 0.75rem 0 2.4rem;
+}
+.filtres-choix select {
+  appearance: none;
+  padding: 0 2.2rem 0 0.8rem;
+  text-overflow: ellipsis;
+}
+.filtres-choix::after {
+  content: "";
+  position: absolute;
+  right: 0.9rem;
+  top: 17px;
+  width: 0.5rem;
+  height: 0.5rem;
+  border: solid var(--encre);
+  border-width: 0 2px 2px 0;
+  transform: rotate(45deg);
+  pointer-events: none;
+}
+
+.filtres-puces {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.35rem;
+  min-width: 0;
+}
+.filtres-legende {
+  margin-right: 0.25rem;
+  font-weight: 600;
+  font-size: 0.9375rem;
+}
+.filtres-puce {
+  display: inline-flex;
+  flex: none;
+  align-items: center;
+  gap: 0.4rem;
+  min-height: 44px;
+  padding: 0 0.85rem;
+  border: 0;
+  border-radius: 99px;
+  background: var(--fond-2);
+  font-size: 0.9375rem;
+  white-space: nowrap;
+}
+.filtres-puce[aria-pressed="true"] {
+  background: var(--encre);
+  color: var(--fond);
+}
+.filtres-point {
+  width: 0.8rem;
+  height: 0.8rem;
+  border-radius: 50%;
+}
+.filtres-puce[aria-pressed="true"] .filtres-point {
+  box-shadow: 0 0 0 2px var(--fond);
+}
+
+.filtres-fin {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  margin-left: auto;
+  font: 700 1.2rem var(--titre);
+  white-space: nowrap;
+}
+.filtres-effacer {
+  min-height: 44px;
+  padding: 0;
+  border: 0;
+  background: none;
+  font: 500 0.9375rem var(--texte);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+/* Résultats : la marge évite que la barre collante masque le haut de la vue. */
+.filtres-resultats {
+  min-height: 60vh;
+  padding-top: 1rem;
+  scroll-margin-top: calc(var(--barre) - 1rem);
+}
+.filtres-panneau {
+  min-width: 0;
+}
+.filtres-vide {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+  padding: 3rem 0;
+  text-align: center;
+  font: 600 1.5rem/1.2 var(--titre);
+}
+.filtres-vide button {
+  min-height: 44px;
+  padding: 0 1.25rem;
+  border: 0;
+  border-radius: var(--rayon);
+  background: var(--encre);
+  color: var(--fond);
+  font: 600 1rem var(--texte);
+}
+
+/* Téléphone : seul le sélecteur de vue reste collé en haut. */
+@media (max-width: 720px) {
+  .filtres,
+  .filtres-rangee {
+    display: contents;
+  }
+  .filtres-vue {
+    position: sticky;
+    top: 0;
+    z-index: 1050;
+    padding: 0.5rem var(--gouttiere);
+    background: var(--fond);
+    border-bottom: 1px solid var(--trait);
+  }
+  .filtres-champs {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.5rem var(--gouttiere);
+    border-bottom: 1px solid var(--trait);
+  }
+  .filtres-recherche {
+    flex: 1 1 9rem;
+  }
+  .filtres-fin {
+    order: 1;
+    gap: 0.6rem;
+  }
+  .filtres-choix {
+    order: 2;
+    flex: 1 1 40%;
+  }
+  .filtres-puces {
+    order: 3;
+    flex-wrap: nowrap;
+    width: 100%;
+    overflow-x: auto;
+    padding: 5px; /* place du contour de focus */
+    margin: -5px;
+  }
+  .filtres-resultats {
+    scroll-margin-top: 4rem;
+  }
+}

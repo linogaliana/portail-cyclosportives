@@ -1,0 +1,84 @@
+/* Contient les z-index de Leaflet sous la barre d'outils collante. */
+.carte {
+  position: relative;
+  z-index: 0;
+  isolation: isolate;
+}
+.carte-zone {
+  height: calc(100vh - 150px);
+  min-height: 420px;
+  overflow: hidden;
+  border-radius: var(--rayon);
+}
+.carte-zone .carte-leaflet {
+  width: 100%;
+  height: 100%;
+  background: var(--fond-2);
+  font: 400 1rem/1.4 var(--texte);
+}
+/* Fond atténué pour faire ressortir les marqueurs. */
+.carte-zone .leaflet-tile-pane {
+  filter: grayscale(1) contrast(0.75) brightness(1.18);
+}
+.carte-zone .leaflet-tooltip.carte-bulle {
+  display: grid;
+  justify-items: start;
+  width: max-content;
+  max-width: 260px;
+  padding: 0.6rem 0.75rem;
+  border: 0;
+  border-radius: var(--rayon);
+  background: var(--fond);
+  color: var(--encre);
+  box-shadow: var(--ombre);
+  font-size: 0.9375rem;
+  white-space: normal;
+}
+.carte-zone .carte-bulle::before {
+  display: none;
+}
+.carte-bulle-nom {
+  font-size: 1rem;
+  font-weight: 600;
+  line-height: 1.25;
+}
+.carte-bulle .indice {
+  margin-top: 0.35rem;
+}
+.carte-zone .leaflet-bar {
+  border: 0;
+  border-radius: 0;
+  box-shadow: var(--ombre);
+}
+.carte-zone .leaflet-bar a {
+  width: 40px;
+  height: 40px;
+  border-radius: 0;
+  border-bottom: 1px solid var(--trait);
+  background: var(--fond);
+  color: var(--encre);
+  font: 500 1.375rem/40px var(--texte);
+}
+.carte-zone .leaflet-bar a:last-child {
+  border-bottom: 0;
+}
+.carte-zone .leaflet-bar a:hover {
+  background: var(--fond-2);
+}
+.carte-zone .leaflet-bar a.leaflet-disabled {
+  color: var(--encre-2);
+}
+.carte-zone .leaflet-control-attribution {
+  font-size: 13px;
+}
+.carte-note {
+  padding-top: 0.5rem;
+  color: var(--encre-2);
+  font-size: 0.9375rem;
+}
+@media (max-width: 719px) {
+  .carte-zone {
+    height: 70vh;
+    min-height: 0;
+  }
+}

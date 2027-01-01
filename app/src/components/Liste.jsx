@@ -1,16 +1,31 @@
 import { useMemo, useState } from "react";
-import { classeDe } from "../lib/difficulte.js";
-import { dateTableau, nombre } from "../lib/dates.js";
-import { Pastille } from "./Legende.jsx";
+import Indice from "./Indice.jsx";
+import { dateUTC, nombre } from "../lib/dates.js";
+import "../styles/liste.css";
+
+const SEMAINE = new Intl.DateTimeFormat("fr-FR", {
+  weekday: "short",
+  timeZone: "UTC",
+});
+const JOUR_MOIS = new Intl.DateTimeFormat("fr-FR", {
+  day: "numeric",
+  month: "short",
+  timeZone: "UTC",
+});
 
 const COLONNES = [
   { cle: "date", libelle: "Date" },
   { cle: "nom", libelle: "Nom" },
   { cle: "lieu", libelle: "Lieu" },
   { cle: "region", libelle: "Région" },
-  { cle: "distance_max", libelle: "Distance max", num: true },
+  {
+    cle: "distance_max",
+    libelle: "Distance max",
+    court: "Distance",
+    num: true,
+  },
   { cle: "dplus_max", libelle: "D+ max", num: true },
-  { cle: "difficulte", libelle: "Difficulté", num: true },
+  { cle: "difficulte", libelle: "Difficulté", court: "Indice", num: true },
 ];
 
 // Les valeurs absentes restent en fin de liste, quel que soit le sens.
@@ -30,11 +45,35 @@ function comparer(a, b, tri) {
   return tri.sens * r;
 }
 
+function Fleche({ sens }) {
+  return (
+    <svg
+      className="liste-fleche"
+      viewBox="0 0 10 12"
+      width="10"
+      height="12"
+      aria-hidden="true"
+    >
+      <path
+        d={sens > 0 ? "M5 11V1M1 5l4-4 4 4" : "M5 1v10M1 7l4 4 4-4"}
+        fill="none"
+        stroke="currentColor"
+        strokeWidth="1.8"
+      />
+    </svg>
+  );
+}
+
 export default function Liste({ evenements, selectionId, onSelect }) {
   const [tri, setTri] = useState({ cle: "date", sens: 1 });
   const lignes = useMemo(
     () => [...evenements].sort((a, b) => comparer(a, b, tri)),
     [evenements, tri],
+  );
+  // Référence des barres de distance.
+  const kmMax = useMemo(
+    () => evenements.reduce((m, e) => Math.max(m, e.distance_max ?? 0), 0),
+    [evenements],
   );
 
   function trier(cle) {
@@ -42,7 +81,7 @@ export default function Liste({ evenements, selectionId, onSelect }) {
   }
 
   return (
-    <div className="table-wrap">
+    <div className="liste-cadre">
       <table className="liste-table">
         <caption className="sr-only">Cyclosportives filtrées, triables</caption>
         <thead>
@@ -51,7 +90,7 @@ export default function Liste({ evenements, selectionId, onSelect }) {
               <th
                 key={c.cle}
                 scope="col"
-                className={c.num ? "num" : undefined}
+                className={`liste-col-${c.cle}${c.num ? " liste-num" : ""}`}
                 aria-sort={
                   tri.cle === c.cle
                     ? tri.sens > 0
@@ -62,13 +101,14 @@ export default function Liste({ evenements, selectionId, onSelect }) {
               >
                 <button
                   type="button"
-                  className="tri"
+                  className="liste-tri"
                   onClick={() => trier(c.cle)}
                 >
-                  {c.libelle}
-                  {tri.cle === c.cle && (
-                    <span aria-hidden="true">{tri.sens > 0 ? " ▲" : " ▼"}</span>
-                  )}
+                  <span className={c.court ? "liste-long" : undefined}>
+                    {c.libelle}
+                  </span>
+                  {c.court && <span className="liste-court">{c.court}</span>}
+                  {tri.cle === c.cle && <Fleche sens={tri.sens} />}
                 </button>
               </th>
             ))}
@@ -76,39 +116,58 @@ export default function Liste({ evenements, selectionId, onSelect }) {
         </thead>
         <tbody>
           {lignes.map((e) => {
-            const classe = classeDe(e.difficulte);
+            const date = dateUTC(e.date);
+            const lieu = e.lieu
+              ? `${e.lieu}${e.dept_code ? ` (${e.dept_code})` : ""}`
+              : null;
             return (
               <tr
                 key={e.id}
                 tabIndex={0}
-                className={e.id === selectionId ? "actif" : undefined}
                 aria-current={e.id === selectionId ? "true" : undefined}
                 onClick={() => onSelect(e)}
                 onKeyDown={(ev) => {
-                  if (ev.key === "Enter") {
+                  if (ev.key === "Enter" || ev.key === " ") {
                     ev.preventDefault();
                     onSelect(e);
                   }
                 }}
               >
-                <td>{dateTableau(e.date)}</td>
-                <td>{e.nom}</td>
-                <td>
-                  {e.lieu ?? "–"}
-                  {e.dept_code ? ` (${e.dept_code})` : ""}
+                <td className="liste-col-date">
+                  <span className="liste-semaine">{SEMAINE.format(date)}</span>{" "}
+                  <span className="liste-jour">{JOUR_MOIS.format(date)}</span>
                 </td>
-                <td>{e.region ?? "–"}</td>
-                <td className="num">
-                  {e.distance_max != null
-                    ? `${nombre(e.distance_max)} km`
-                    : "–"}
+                <td className="liste-col-nom">
+                  <span className="liste-nom">{e.nom}</span>
+                  {lieu && <span className="liste-sous">{lieu}</span>}
                 </td>
-                <td className="num">
-                  {e.dplus_max != null ? `${nombre(e.dplus_max)} m` : "–"}
+                <td className="liste-col-lieu">{lieu ?? "–"}</td>
+                <td className="liste-col-region">{e.region ?? "–"}</td>
+                <td className="liste-col-distance_max liste-num">
+                  {e.distance_max != null ? (
+                    <>
+                      <span className="liste-chiffre">
+                        {nombre(e.distance_max)} km
+                      </span>
+                      <span className="liste-barre" aria-hidden="true">
+                        <span
+                          style={{
+                            width: `${kmMax ? (e.distance_max / kmMax) * 100 : 0}%`,
+                          }}
+                        />
+                      </span>
+                    </>
+                  ) : (
+                    "–"
+                  )}
                 </td>
-                <td className="num">
-                  <Pastille classe={classe} />
-                  {nombre(e.difficulte, 1)}
+                <td className="liste-col-dplus_max liste-num">
+                  <span className="liste-chiffre">
+                    {e.dplus_max != null ? `${nombre(e.dplus_max)} m` : "–"}
+                  </span>
+                </td>
+                <td className="liste-col-difficulte liste-num">
+                  <Indice valeur={e.difficulte} />
                 </td>
               </tr>
             );

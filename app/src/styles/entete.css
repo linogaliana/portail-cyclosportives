@@ -1,0 +1,101 @@
+.entete {
+  background: var(--jaune);
+  color: var(--encre);
+}
+.entete-texte {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  gap: 0.5rem 2.5rem;
+  padding-top: 1.75rem;
+  padding-bottom: 0.5rem;
+}
+.entete-titre {
+  font-size: clamp(2.4rem, 6vw, 4rem);
+  line-height: 0.95;
+}
+.entete-accroche {
+  font-size: 1.15rem;
+  font-weight: 500;
+}
+.entete-source {
+  font-size: 0.875rem;
+}
+.entete-source a,
+.entete-pied a {
+  color: inherit;
+  text-underline-offset: 2px;
+}
+.entete-etat {
+  padding-top: 2rem;
+  padding-bottom: 2rem;
+  font-size: 1.15rem;
+}
+.entete-pied {
+  margin-top: 3rem;
+  padding-top: 1.5rem;
+  padding-bottom: 2rem;
+  font-size: 0.875rem;
+  color: var(--encre-2);
+}
+
+.profil-relief svg {
+  display: block;
+  overflow: visible;
+}
+.profil-trace {
+  fill: var(--encre);
+}
+.profil-attenue {
+  opacity: 0.3;
+}
+.profil-sommet {
+  fill: var(--encre);
+  font: 700 1rem var(--titre);
+}
+.profil-base {
+  background: var(--encre);
+}
+.profil-mois {
+  display: grid;
+}
+.profil-bouton {
+  display: flex;
+  justify-content: center;
+  align-items: baseline;
+  gap: 0.35rem;
+  min-width: 0;
+  min-height: 44px;
+  padding: 0.6rem 0;
+  border: 0;
+  background: transparent;
+  color: var(--jaune);
+  font: 700 1.1rem/1.3 var(--titre);
+  white-space: nowrap;
+}
+.profil-compte {
+  font-weight: 600;
+  font-size: 0.875rem;
+  color: var(--fond);
+}
+.profil-vide {
+  opacity: 0.5;
+}
+.profil-bouton:hover {
+  background: rgba(255, 255, 255, 0.12);
+}
+.profil-bouton[aria-pressed="true"] {
+  background: var(--fond);
+  color: var(--encre);
+  opacity: 1;
+}
+.profil-bouton[aria-pressed="true"] .profil-compte {
+  color: var(--encre);
+}
+.profil-bouton:focus-visible {
+  outline-color: var(--jaune);
+  outline-offset: -4px;
+}
+.profil-bouton[aria-pressed="true"]:focus-visible {
+  outline-color: var(--encre);
+}

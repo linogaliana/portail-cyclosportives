@@ -1,12 +1,12 @@
 import { classeDe } from "./difficulte.js";
-import { nomMois, normaliser } from "./dates.js";
+import { dateUTC, normaliser } from "./dates.js";
 
-// Valeurs initiales (jamais mutées).
+// Valeurs initiales (jamais mutées). classes vide = toutes les difficultés.
 export const FILTRES_INITIAUX = Object.freeze({
   texte: "",
   region: "",
   mois: "",
-  classe: "",
+  classes: Object.freeze([]),
   minKm: 0,
 });
 
@@ -25,11 +25,18 @@ export function filtrer(epreuves, f) {
     }
     if (f.region && e.region !== f.region) return false;
     if (f.mois && (e.date ?? "").slice(5, 7) !== f.mois) return false;
-    if (f.classe && classeDe(e.difficulte).id !== f.classe) return false;
+    if (f.classes.length && !f.classes.includes(classeDe(e.difficulte).id))
+      return false;
     if (f.minKm > 0 && !(e.distance_max != null && e.distance_max >= f.minKm))
       return false;
     return true;
   });
+}
+
+export function filtresActifs(f) {
+  return Boolean(
+    f.texte || f.region || f.mois || f.classes.length || f.minKm > 0,
+  );
 }
 
 export function listeRegions(epreuves) {
@@ -38,15 +45,28 @@ export function listeRegions(epreuves) {
   );
 }
 
-export function moisPresents(epreuves) {
-  const mois = [...new Set(epreuves.map((e) => (e.date ?? "").slice(5, 7)))]
-    .filter((m) => /^\d\d$/.test(m))
-    .sort();
-  return mois.map((valeur) => ({ valeur, libelle: nomMois(Number(valeur)) }));
-}
-
-// Plafond du curseur : multiple de 10 supérieur à la plus longue course (minimum 10 km).
-export function plafondKm(epreuves) {
-  const max = Math.max(0, ...epreuves.map((e) => e.distance_max ?? 0));
-  return Math.max(10, Math.ceil(max / 10) * 10);
+// Tous les mois, sans trou, de la première à la dernière épreuve.
+export function plageMois(epreuves) {
+  const temps = epreuves
+    .map((e) => dateUTC(e.date).getTime())
+    .filter(Number.isFinite);
+  if (!temps.length) return [];
+  const debut = new Date(Math.min(...temps));
+  const fin = new Date(Math.max(...temps));
+  const mois = [];
+  let a = debut.getUTCFullYear();
+  let m = debut.getUTCMonth();
+  while (Date.UTC(a, m, 1) <= fin.getTime()) {
+    mois.push({
+      a,
+      m: m + 1,
+      valeur: String(m + 1).padStart(2, "0"),
+      jours: new Date(Date.UTC(a, m + 1, 0)).getUTCDate(),
+    });
+    if (++m > 11) {
+      m = 0;
+      a++;
+    }
+  }
+  return mois;
 }

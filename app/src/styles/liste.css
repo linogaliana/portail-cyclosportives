@@ -1,0 +1,131 @@
+.liste-cadre {
+  container-type: inline-size;
+  overflow-x: auto;
+}
+.liste-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+.liste-table th,
+.liste-table td {
+  padding: 0.35rem 0.6rem;
+  text-align: left;
+  vertical-align: middle;
+}
+.liste-table th {
+  background: var(--fond);
+  border-bottom: 2px solid var(--encre);
+  font-size: 0.875rem;
+  font-weight: 600;
+  vertical-align: bottom;
+}
+.liste-table td {
+  height: 48px;
+  border-bottom: 1px solid var(--trait);
+}
+.liste-table .liste-num {
+  text-align: right;
+}
+.liste-tri {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.25rem;
+  min-height: 2rem;
+  padding: 0;
+  border: 0;
+  background: none;
+  text-align: inherit;
+}
+.liste-tri:hover {
+  box-shadow: 0 3px 0 var(--jaune);
+}
+.liste-fleche {
+  flex: none;
+}
+.liste-court,
+.liste-sous {
+  display: none;
+}
+
+.liste-table tbody tr {
+  cursor: pointer;
+}
+.liste-table tbody tr:hover {
+  background: var(--fond-2);
+}
+.liste-table tbody tr[aria-current="true"] {
+  background: var(--jaune);
+}
+.liste-table tbody tr:focus-visible {
+  outline-offset: -3px;
+}
+.liste-col-date {
+  white-space: nowrap;
+}
+.liste-nom {
+  font-weight: 600;
+  overflow-wrap: anywhere;
+}
+.liste-chiffre {
+  font: 600 1.15rem/1.3 var(--titre);
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+.liste-barre {
+  display: flex;
+  justify-content: flex-end;
+  width: 100%;
+  min-width: 4rem;
+  height: 3px;
+  margin-top: 2px;
+}
+.liste-barre span {
+  background: var(--encre);
+  opacity: 0.25;
+}
+
+/* Vue compacte : date, nom et lieu, distance, difficulté. */
+@container (max-width: 719px) {
+  .liste-table {
+    table-layout: fixed;
+  }
+  .liste-table th,
+  .liste-table td {
+    padding-inline: 0.25rem;
+  }
+  .liste-table .liste-col-lieu,
+  .liste-table .liste-col-region,
+  .liste-table .liste-col-dplus_max,
+  .liste-long {
+    display: none;
+  }
+  .liste-court {
+    display: inline;
+  }
+  .liste-table th.liste-col-date {
+    width: 4rem;
+  }
+  .liste-table th.liste-col-distance_max {
+    width: 5rem;
+  }
+  .liste-table th.liste-col-difficulte {
+    width: 4.25rem;
+  }
+  .liste-col-date {
+    white-space: normal;
+  }
+  .liste-semaine,
+  .liste-jour,
+  .liste-nom,
+  .liste-sous {
+    display: block;
+  }
+  .liste-sous {
+    color: var(--encre-2);
+    font-size: 0.875rem;
+    overflow-wrap: anywhere;
+  }
+  .liste-barre {
+    min-width: 0;
+  }
+}

@@ -4,10 +4,10 @@ Toutes les cyclosportives françaises de 2027 réunies au même endroit, pour ch
 
 **➜ [cyclo.linogaliana.fr](https://cyclo.linogaliana.fr)**
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/images/calendrier-sombre.webp">
-  <img src="docs/images/calendrier-clair.webp" alt="Vue calendrier : le nombre de courses par semaine en profil d'étape, puis les courses de chaque mois">
-</picture>
+<p align="center">
+  <img src="docs/images/calendrier-clair.webp" width="49%" alt="Vue calendrier, en thème clair : le nombre de courses par semaine en profil d'étape, puis les courses de chaque mois">
+  <img src="docs/images/carte-sombre.webp" width="49%" alt="Vue carte, en thème sombre : chaque course est un point coloré selon sa difficulté">
+</p>
 
 ## Ce qu'on peut y faire
 
@@ -16,11 +16,6 @@ Toutes les cyclosportives françaises de 2027 réunies au même endroit, pour ch
 - **Ouvrir la fiche d'une course** : parcours, difficulté, situation en France et lien vers le site officiel.
 - **L'ajouter à son agenda**, sur téléphone comme sur ordinateur.
 - **Passer en thème sombre** avec le bouton sous le logo GitHub.
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/images/carte-sombre.webp">
-  <img src="docs/images/carte-clair.webp" alt="Vue carte : chaque course est un point coloré selon sa difficulté">
-</picture>
 
 ## D'où viennent les données
 
@@ -73,18 +68,3 @@ Depuis la racine du dépôt :
 uv run pytest          # collecte et export
 (cd app && npm test)   # site et données publiées
 ```
-
-## Mise en ligne
-
-Le développement se fait sur `dev`. Chaque pull request fusionnée dans `main` publie le site sur GitHub Pages, si les tests passent. La collecte n'est pas relancée : le site reprend le JSON versionné dans le dépôt.
-
-Les nouveautés de chaque version sont dans le [changelog](CHANGELOG.md).
-
-<details>
-<summary>Réglages du nom de domaine, à faire une seule fois</summary>
-
-1. Dans le DNS de `linogaliana.fr`, créer un enregistrement `CNAME` de `cyclo` vers `linogaliana.github.io.`
-2. Dans **Settings > Pages** du dépôt, mettre **Source** sur « GitHub Actions » et **Custom domain** sur `cyclo.linogaliana.fr`.
-3. Cocher **Enforce HTTPS** une fois le certificat émis.
-
-</details>

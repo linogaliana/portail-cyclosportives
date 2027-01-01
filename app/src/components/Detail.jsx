@@ -1,8 +1,8 @@
 import { useEffect, useMemo, useRef } from "react";
-import { telechargerICS } from "../lib/agenda.js";
 import { classeDe } from "../lib/difficulte.js";
 import { dateLongue, lienSur, nombre } from "../lib/dates.js";
 import Indice from "./Indice.jsx";
+import LienAgenda from "./LienAgenda.jsx";
 import MiniCalendrier from "./MiniCalendrier.jsx";
 import MiniCarte from "./MiniCarte.jsx";
 import "../styles/detail.css";
@@ -97,22 +97,7 @@ export default function Detail({ epreuve, onVoirCarte, onFermer }) {
             />
           </svg>
         </button>
-        <button
-          type="button"
-          className="detail-agenda"
-          aria-label="Ajouter à mon agenda"
-          title="Ajouter à mon agenda"
-          onClick={() => telechargerICS(e)}
-        >
-          <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true">
-            <path
-              d="M4 5.5h16v15H4zM4 10h16M8 2.5v5M16 2.5v5M12 12.5v5.5M9.25 15.25h5.5"
-              fill="none"
-              stroke="currentColor"
-              strokeWidth="2"
-            />
-          </svg>
-        </button>
+        <LienAgenda epreuve={e} className="detail-agenda" />
         <p className="detail-jour">{dateLongue(e.date)}</p>
         <h2 className="detail-nom">{e.nom}</h2>
         {lieu && <p>{lieu}</p>}

@@ -461,39 +461,21 @@ describe("vues et détail", () => {
     },
   );
 
-  it("télécharge la course choisie pour l'agenda", async () => {
+  it("propose l'ajout à l'agenda sur la ligne et dans le détail", async () => {
     stubFetch(OK);
-    let fichier;
-    let nom;
-    const creer = URL.createObjectURL;
-    const revoquer = URL.revokeObjectURL;
-    URL.createObjectURL = (blob) => {
-      fichier = blob;
-      return "blob:agenda";
-    };
-    URL.revokeObjectURL = () => {};
-    const clic = vi
-      .spyOn(HTMLAnchorElement.prototype, "click")
-      .mockImplementation(function () {
-        nom = this.download;
-      });
-    try {
-      await lancer();
-      await user.click(
-        within(calendrier()).getByRole("button", {
-          name: /Étape des Cévennes/,
-        }),
-      );
-      await user.click(
-        within(tiroir()).getByRole("button", { name: "Ajouter à mon agenda" }),
-      );
-      expect(nom).toBe("etape-des-cevennes-2027-05-16.ics");
-      expect(fichier.type).toContain("text/calendar");
-    } finally {
-      clic.mockRestore();
-      URL.createObjectURL = creer;
-      URL.revokeObjectURL = revoquer;
-    }
+    await lancer();
+    const nom = "Ajouter à mon agenda : Étape des Cévennes";
+    const ligne = within(calendrier()).getByRole("link", { name: nom });
+    expect(ligne.getAttribute("href")).toMatch(
+      /agenda\/etape-des-cevennes-2027-05-16-cevennes\.ics$/,
+    );
+
+    await user.click(
+      within(calendrier()).getByRole("button", { name: /Étape des Cévennes/ }),
+    );
+
+    const detail = within(tiroir()).getByRole("link", { name: nom });
+    expect(detail.getAttribute("href")).toBe(ligne.getAttribute("href"));
   });
 
   it("Échap ferme d'abord le panneau de filtres, puis le détail", async () => {

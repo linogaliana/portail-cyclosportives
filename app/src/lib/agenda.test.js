@@ -1,6 +1,6 @@
 import { readFileSync } from "node:fs";
 import { describe, expect, it } from "vitest";
-import { evenementICS, nomFichierICS } from "./agenda.js";
+import { evenementICS, lienAgenda, nomFichierICS } from "./agenda.js";
 
 const COURSE = {
   id: 42,
@@ -55,6 +55,8 @@ describe("evenementICS", () => {
         "utf8",
       ),
     );
+    // Un fichier par course : aucun nom en double.
+    expect(new Set(epreuves.map(nomFichierICS)).size).toBe(epreuves.length);
     for (const e of epreuves) {
       const ics = evenementICS(e, MAINTENANT);
       expect(ics).not.toMatch(/undefined|null|NaN/);
@@ -65,6 +67,26 @@ describe("evenementICS", () => {
   });
 });
 
-it("nomme le fichier sans accents ni espaces", () => {
-  expect(nomFichierICS(COURSE)).toBe("etape-des-cevennes-2027-05-31.ics");
+describe("lienAgenda", () => {
+  it("ouvre Google Agenda prérempli sur Android", () => {
+    const { href, externe } = lienAgenda(
+      COURSE,
+      "Mozilla/5.0 (Linux; Android 16; SM-S931B) Chrome/140.0 Mobile",
+    );
+    const url = new URL(href);
+    expect(externe).toBe(true);
+    expect(url.host).toBe("calendar.google.com");
+    expect(url.searchParams.get("text")).toBe("Étape des Cévennes");
+    expect(url.searchParams.get("dates")).toBe("20270531/20270601");
+    expect(url.searchParams.get("location")).toBe("Florac, Lozère, France");
+  });
+
+  it("renvoie au fichier de la course sur iPhone", () => {
+    const { href, externe } = lienAgenda(
+      COURSE,
+      "Mozilla/5.0 (iPhone; CPU iPhone OS 26_0 like Mac OS X) Safari/604.1",
+    );
+    expect(externe).toBe(false);
+    expect(href).toMatch(/agenda\/etape-des-cevennes-2027-05-31-42\.ics$/);
+  });
 });

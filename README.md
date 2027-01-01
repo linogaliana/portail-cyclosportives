@@ -1,56 +1,90 @@
-# Portail cyclosportives
+# Cyclosportives 2027
 
-Site : <https://cyclo.linogaliana.fr>
+Toutes les cyclosportives françaises de 2027 réunies au même endroit, pour choisir ses courses de la saison.
 
-Explorer les cyclosportives françaises de 2027 sur un calendrier, une carte et une liste, avec des filtres communs (région, mois, difficulté, distance).
+**➜ [cyclo.linogaliana.fr](https://cyclo.linogaliana.fr)**
 
-Données : [velo-cyclosport.com](https://www.velo-cyclosport.com/agenda/cyclosportives-2027.html). Départements et régions : [geo.api.gouv.fr](https://geo.api.gouv.fr).
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/images/calendrier-sombre.webp">
+  <img src="docs/images/calendrier-clair.webp" alt="Vue calendrier : le nombre de courses par semaine en profil d'étape, puis les courses de chaque mois">
+</picture>
 
-## Installation
+## Ce qu'on peut y faire
+
+- **Parcourir la saison** sur un calendrier, une carte ou une liste triable.
+- **Filtrer** par région, mois, distance, dénivelé et difficulté. Les filtres s'appliquent aux trois vues.
+- **Ouvrir la fiche d'une course** : parcours, difficulté, situation en France et lien vers le site officiel.
+- **L'ajouter à son agenda**, sur téléphone comme sur ordinateur.
+- **Passer en thème sombre** avec le bouton sous le logo GitHub.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/images/carte-sombre.webp">
+  <img src="docs/images/carte-clair.webp" alt="Vue carte : chaque course est un point coloré selon sa difficulté">
+</picture>
+
+## D'où viennent les données
+
+Les courses viennent de l'agenda de [velo-cyclosport.com](https://www.velo-cyclosport.com/agenda/cyclosportives-2027.html), les départements et régions de [geo.api.gouv.fr](https://geo.api.gouv.fr), et le fond de carte d'[OpenStreetMap](https://www.openstreetmap.org/copyright).
+
+Ces données sont une photographie de l'agenda, à la date indiquée en haut du site. Certaines courses n'ont pas encore de dénivelé ou de difficulté, et des distances peuvent être fausses : **vérifiez toujours sur le site officiel avant de vous inscrire.**
+
+## Lancer le projet chez soi
+
+Il faut [uv](https://docs.astral.sh/uv/), sous Linux ou macOS. Le script installe le reste, sans droits root : Node s'il manque, les dépendances et les hooks git de formatage.
 
 ```bash
+git clone https://github.com/linogaliana/portail-cyclosportives.git
+cd portail-cyclosportives
 ./init.sh
+cd app
+npm run dev
 ```
 
-Le script installe Node s'il manque (dans `~/.local`, sans droits root), les dépendances Python et JavaScript, puis les hooks git de formatage. Il ajoute `~/.local/bin` au `PATH` dans `~/.bashrc` si besoin. Seul prérequis : [uv](https://docs.astral.sh/uv/).
+Le site est alors sur <http://localhost:5000>. Sur Onyxia, activez plutôt la redirection du port 5000 dans la configuration du service, puis ouvrez l'adresse fournie.
 
-## Mettre à jour les données
+### Comment c'est rangé
+
+| Dossier | Rôle |
+| --- | --- |
+| [`scraper/`](scraper) | Collecte des courses, en Python |
+| [`app/`](app) | Site statique, en React avec Vite et Leaflet |
+| [`app/public/data/cyclosportives.json`](app/public/data/cyclosportives.json) | Les données, seul lien entre les deux |
+
+### Mettre à jour les données
 
 ```bash
 uv run scraper/agenda.py
 ```
 
-Le script écrit deux fichiers :
+Comptez environ 3 minutes : le script fait une pause entre deux pages pour ménager le site source. Il écrit le JSON lu par le site et un fichier parquet, à l'emplacement `data_path` de [`config.toml`](config.toml).
 
-- un parquet, à l'emplacement `data_path` de [`config.toml`](config.toml), local ou S3 (`s3://bucket/dossier/fichier.parquet`). Les identifiants S3 sont lus dans les variables d'environnement `AWS_*`, déjà fournies par Onyxia. `--data-path` remplace cette valeur le temps d'une exécution ;
-- `app/public/data/cyclosportives.json`, lu par le site.
+| Option | Effet |
+| --- | --- |
+| `--data-path <chemin>` | Écrit le parquet ailleurs, le temps d'une exécution |
+| `--cache <dossier>` | Garde les pages téléchargées, utile en développement |
 
-Le script attend 1,5 s entre deux pages pour ménager le site source : comptez environ 3 minutes. En développement, `--cache <dossier>` évite de retélécharger les pages.
+Le parquet peut aller sur S3 (`s3://bucket/dossier/fichier.parquet`). Les identifiants sont lus dans les variables d'environnement `AWS_*`, déjà fournies par Onyxia.
 
-## Lancer le site
+### Lancer les tests
 
-```bash
-cd app
-npm run dev     # développement
-npm run build   # site statique dans app/dist
-```
-
-Le serveur de développement écoute sur le port 5000. Sur Onyxia, activez la redirection de ce port dans la configuration du service.
-
-## Tests
+Depuis la racine du dépôt :
 
 ```bash
-uv run pytest            # collecte et export
-cd app && npm test       # filtres, données publiées et interface
+uv run pytest          # collecte et export
+(cd app && npm test)   # site et données publiées
 ```
 
-GitHub les lance à chaque pull request, à chaque push sur `dev` et avant chaque déploiement.
+## Mise en ligne
 
-## Déploiement
+Le développement se fait sur `dev`. Chaque pull request fusionnée dans `main` publie le site sur GitHub Pages, si les tests passent. La collecte n'est pas relancée : le site reprend le JSON versionné dans le dépôt.
 
-Chaque push sur `main` publie le site sur GitHub Pages ([`pages.yml`](.github/workflows/pages.yml)), si les tests passent. Le site publié reprend le fichier `cyclosportives.json` versionné : le déploiement ne relance pas la collecte.
+Les nouveautés de chaque version sont dans le [changelog](CHANGELOG.md).
 
-À régler une seule fois :
+<details>
+<summary>Réglages du nom de domaine, à faire une seule fois</summary>
 
-1. dans le DNS de `linogaliana.fr`, un enregistrement `CNAME` de `cyclo` vers `linogaliana.github.io.` ;
-2. dans **Settings > Pages** du dépôt, **Source** sur « GitHub Actions » et **Custom domain** sur `cyclo.linogaliana.fr`, puis **Enforce HTTPS** une fois le certificat émis.
+1. Dans le DNS de `linogaliana.fr`, créer un enregistrement `CNAME` de `cyclo` vers `linogaliana.github.io.`
+2. Dans **Settings > Pages** du dépôt, mettre **Source** sur « GitHub Actions » et **Custom domain** sur `cyclo.linogaliana.fr`.
+3. Cocher **Enforce HTTPS** une fois le certificat émis.
+
+</details>

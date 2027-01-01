@@ -1,6 +1,6 @@
 .entete {
-  background: var(--jaune);
-  color: var(--encre);
+  background: var(--entete-fond);
+  color: var(--entete-encre);
 }
 .entete-texte {
   position: relative;
@@ -10,28 +10,44 @@
   gap: 0.5rem 2.5rem;
   padding-top: 1.75rem;
   padding-bottom: 0.5rem;
+  /* Le texte s'arrête avant la colonne des icônes. */
+  padding-right: calc(var(--gouttiere) + 2rem);
 }
 .entete-titre {
   font-size: clamp(2.4rem, 6vw, 4rem);
   line-height: 0.95;
 }
-/* Discret, dans le coin : l'icône s'aligne sur la marge, la zone fait 44px. */
-.entete-github {
+/* Discrètes, dans le coin : les icônes s'alignent sur la marge, chaque zone fait 44px. */
+.entete-outils {
   position: absolute;
   top: 0;
   right: calc(var(--gouttiere) - 12px);
+  display: flex;
+  flex-direction: column;
+}
+.entete-github,
+.entete-theme {
   display: grid;
   place-items: center;
   width: 44px;
   height: 44px;
-  color: var(--encre-2);
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--entete-encre-2);
+  cursor: pointer;
 }
-.entete-github:hover {
-  color: var(--encre);
+.entete-github:hover,
+.entete-theme:hover {
+  color: var(--entete-encre);
 }
-/* Très petit écran : le titre arrive sous l'icône. */
+.entete a:focus-visible,
+.entete-theme:focus-visible {
+  outline-color: var(--entete-encre);
+}
+/* Très petit écran : le titre arrive sous les icônes. */
 @media (max-width: 359px) {
-  .entete-github {
+  .entete-outils {
     top: -8px;
   }
 }
@@ -65,17 +81,17 @@
   overflow: visible;
 }
 .profil-trace {
-  fill: var(--encre);
+  fill: var(--entete-accent);
 }
 .profil-attenue {
   opacity: 0.3;
 }
 .profil-sommet {
-  fill: var(--encre);
+  fill: var(--entete-accent);
   font: 700 1rem var(--titre);
 }
 .profil-base {
-  background: var(--encre);
+  background: var(--entete-base);
 }
 .profil-mois {
   display: grid;
@@ -97,7 +113,7 @@
 .profil-compte {
   font-weight: 600;
   font-size: 0.875rem;
-  color: var(--fond);
+  color: #ffffff;
 }
 .profil-vide {
   opacity: 0.5;
@@ -106,17 +122,17 @@
   background: rgba(255, 255, 255, 0.12);
 }
 .profil-bouton[aria-pressed="true"] {
-  background: var(--fond);
-  color: var(--encre);
+  background: var(--entete-actif);
+  color: var(--sur-jaune);
   opacity: 1;
 }
 .profil-bouton[aria-pressed="true"] .profil-compte {
-  color: var(--encre);
+  color: var(--sur-jaune);
 }
 .profil-bouton:focus-visible {
   outline-color: var(--jaune);
   outline-offset: -4px;
 }
 .profil-bouton[aria-pressed="true"]:focus-visible {
-  outline-color: var(--encre);
+  outline-color: var(--sur-jaune);
 }

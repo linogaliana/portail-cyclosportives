@@ -17,6 +17,69 @@
   --largeur: 1280px;
   --rayon: 10px;
   --ombre: 0 12px 32px rgba(22, 24, 29, 0.18);
+  --fond-eleve: #ffffff;
+  --encre-forte: #000;
+  --barre-hors: #b9bdc4;
+  --region: #cfcfc6;
+  --contour: #ffffff;
+  --lisere: transparent;
+  --filtre-tuiles: grayscale(1) contrast(0.75) brightness(1.18);
+  /* Difficulté : définies ici pour les deux thèmes. */
+  --diff-1: #f0928a;
+  --diff-1-texte: #16181d;
+  --diff-2: #cf3a36;
+  --diff-2-texte: #ffffff;
+  --diff-3: #98182a;
+  --diff-4: #520b17;
+  --diff-0: #8f949d;
+  --sur-jaune: #16181d;
+  --entete-fond: var(--jaune);
+  --entete-encre: #16181d;
+  --entete-encre-2: #555b66;
+  --entete-accent: #16181d;
+  --entete-base: #16181d;
+  --entete-actif: #ffffff;
+}
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --encre: #eceef1;
+  --encre-2: #a6adb9;
+  --fond: #14161b;
+  --fond-2: #282c34;
+  --fond-eleve: #1b1e25;
+  --trait: #343943;
+  --ombre: 0 12px 32px rgba(0, 0, 0, 0.6);
+  --encre-forte: #ffffff;
+  --barre-hors: #5a616d;
+  --region: #4a5260;
+  --contour: #eceef1;
+  --lisere: rgba(255, 255, 255, 0.35);
+  --filtre-tuiles: grayscale(1) invert(1) contrast(0.8) brightness(0.85);
+  --diff-1: #f7b5ae;
+  --diff-2: #ec6a60;
+  --diff-2-texte: #16181d;
+  --diff-3: #c42c3c;
+  --diff-4: #86182f;
+  --entete-fond: #1b1e25;
+  --entete-encre: #eceef1;
+  --entete-encre-2: #a6adb9;
+  --entete-accent: var(--jaune);
+  --entete-base: #0d0f13;
+  --entete-actif: var(--jaune);
+}
+/* Surfaces jaunes : restent jaunes dans les deux thèmes, encre sombre. */
+.detail-entete,
+.cal-ligne[aria-current="true"],
+.liste-table tbody tr[aria-current="true"] {
+  --encre: #16181d;
+  --encre-2: #555b66;
+  color: var(--encre);
+}
+/* Lien d'agenda posé sur la ligne jaune : seules les variables, pour ne pas
+   écraser la couleur de .agenda-lien. */
+.cal-ligne[aria-current="true"] ~ .cal-ajout {
+  --encre: #16181d;
+  --encre-2: #555b66;
 }
 *,
 *::before,

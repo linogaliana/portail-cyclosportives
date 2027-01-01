@@ -180,7 +180,7 @@ function Marqueurs({ localises, selectionId, onSelect }) {
           interactive={false}
           pathOptions={{
             stroke: false,
-            fillColor: "#ffd21f", // --jaune, en dur pour l'attribut SVG
+            fillColor: "var(--jaune)",
             fillOpacity: 0.85,
           }}
         />
@@ -198,7 +198,7 @@ function Marqueurs({ localises, selectionId, onSelect }) {
             center={pos}
             radius={actif ? rayon + 3 : rayon}
             pathOptions={{
-              color: actif ? "#16181d" : "#ffffff",
+              color: actif ? "var(--sur-jaune)" : "var(--contour)",
               weight: actif ? 4 : 1.5,
               fillColor: classe.fond,
               fillOpacity: 1,

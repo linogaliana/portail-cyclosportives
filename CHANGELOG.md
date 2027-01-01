@@ -1,5 +1,26 @@
 # Changelog
 
+## v0.3.0 - 2027-01-01
+
+Thème sombre et ajout des courses à l'agenda. Les données et leur collecte ne changent pas.
+
+### Site
+
+- Thème sombre : il suit le réglage de l'appareil, et un bouton sous le logo GitHub permet d'en changer. Le choix est gardé d'une visite à l'autre.
+- Ajout d'une course à son agenda, depuis le calendrier et la fiche : Google Agenda sur Android, fichier `.ics` ailleurs.
+- Liste : au survol d'une course, aperçu de sa date dans le mois et de sa position en France.
+- Mini-carte de France plus contrastée.
+- Lien vers le dépôt GitHub dans l'en-tête.
+
+### Déploiement
+
+- Le site est publié sur <https://cyclo.linogaliana.fr> à chaque push sur `main`, si les tests passent.
+
+### Limites connues
+
+- Le mode sombre de Samsung Internet peut recolorer le site malgré son propre thème. Ce comportement se règle dans le navigateur.
+- Les courses sont ajoutées à l'agenda en journée entière : l'heure de départ n'est pas dans la source.
+
 ## v0.2.0 - 2027-01-01
 
 Nouvelle interface. Les données et leur collecte ne changent pas.

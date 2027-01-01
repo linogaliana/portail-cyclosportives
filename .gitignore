@@ -221,3 +221,11 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Agents et site
+.claude/
+node_modules/
+!app/src/lib/
+
+# Export parquet local
+/data/

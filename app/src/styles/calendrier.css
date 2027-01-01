@@ -124,7 +124,17 @@
 .cal-ligne[aria-current="true"] {
   background: var(--jaune);
 }
+/* Le lien d'agenda est posé sur la ligne : un bouton ne peut pas en contenir. */
+.cal-item {
+  position: relative;
+}
+.cal-ajout {
+  top: calc(50% - 22px);
+  /* À gauche des trois colonnes de chiffres de .cal-ligne. */
+  right: calc(0.5rem + 4.5rem + 6rem + 3.25rem + 3 * 0.75rem);
+}
 .cal-texte {
+  padding-right: 44px;
   display: flex;
   flex-direction: column;
   overflow-wrap: anywhere;
@@ -161,6 +171,9 @@
     grid-template-columns: 4.5rem 6rem minmax(0, 1fr);
     row-gap: 0.25rem;
     column-gap: 0.5rem;
+  }
+  .cal-ajout {
+    right: 0;
   }
   .cal-texte {
     grid-column: 1 / -1;

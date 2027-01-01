@@ -17,7 +17,8 @@ Rules for the data:
 ## Git
 
 - **Never merge or push to `main`** outside a release: every push to `main` deploys the dashboard (`pages.yml`) and publishes the Docker image (`docker.yml`). Finished branches are merged into `dev`.
-- **Releases** happen only when the user asks: add a `CHANGELOG.md` entry, merge `dev` into `main`, tag `vX.Y.Z`.
+- **Never push**, whatever the branch, `dev` included, and do not offer to: the user pushes. Commit and merge into `dev` locally, then stop there.
+- **Releases** happen only when the user asks: add a `CHANGELOG.md` entry, merge `dev` into `main`, tag `vX.Y.Z`, all locally.
 - **No agent attribution**: no `Co-Authored-By` trailer or "Generated with ..." in commits or pull requests.
 - **Work in a worktree**, never in the main checkout: `git worktree add .claude/worktrees/<branch> -b <branch> dev` (`.claude/` is gitignored). One worktree per subagent. Never use `git stash`.
 - **Every commit is formatted** (ruff for Python, Prettier for JS, JSX and CSS in `app/`) by the git hooks (`.pre-commit-config.yaml`), installed by `./init.sh` and shared by all worktrees. If a hook reformats files, the commit stops: review, `git add`, commit again. Never bypass the hooks with `--no-verify`.

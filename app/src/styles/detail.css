@@ -15,7 +15,7 @@
 .detail-entete {
   position: relative;
   flex: none;
-  padding: 1.25rem 4.25rem 1.25rem 1.5rem;
+  padding: 1.25rem 7rem 1.25rem 1.5rem;
   background: var(--jaune);
   overflow-wrap: anywhere;
 }
@@ -37,6 +37,10 @@
   padding: 0;
   border: 0;
   background: transparent;
+}
+.detail-agenda {
+  top: 0.75rem;
+  right: calc(0.75rem + 44px);
 }
 .detail-fermer:hover {
   background: var(--jaune-fonce);

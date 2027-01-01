@@ -2,6 +2,7 @@ import { useEffect, useMemo, useRef } from "react";
 import { classeDe } from "../lib/difficulte.js";
 import { dateLongue, lienSur, nombre } from "../lib/dates.js";
 import Indice from "./Indice.jsx";
+import LienAgenda from "./LienAgenda.jsx";
 import MiniCalendrier from "./MiniCalendrier.jsx";
 import MiniCarte from "./MiniCarte.jsx";
 import "../styles/detail.css";
@@ -96,6 +97,7 @@ export default function Detail({ epreuve, onVoirCarte, onFermer }) {
             />
           </svg>
         </button>
+        <LienAgenda epreuve={e} className="detail-agenda" />
         <p className="detail-jour">{dateLongue(e.date)}</p>
         <h2 className="detail-nom">{e.nom}</h2>
         {lieu && <p>{lieu}</p>}

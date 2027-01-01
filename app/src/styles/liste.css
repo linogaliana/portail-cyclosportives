@@ -84,6 +84,28 @@
   opacity: 0.25;
 }
 
+/* Aperçu au survol. Sans effet sur la souris, pour passer d'une ligne à l'autre. */
+.liste-apercu {
+  position: fixed;
+  z-index: 1100;
+  display: grid;
+  grid-template-columns: auto 10rem;
+  column-gap: 1.25rem;
+  align-items: center;
+  padding: 0.75rem 1rem;
+  border-radius: var(--rayon);
+  background: var(--fond);
+  box-shadow: var(--ombre);
+  pointer-events: none;
+  /* Court délai : rien ne clignote quand la souris ne fait que passer. */
+  animation: liste-apercu-entree 120ms 120ms ease-out backwards;
+}
+@keyframes liste-apercu-entree {
+  from {
+    opacity: 0;
+  }
+}
+
 /* Vue compacte : date, nom et lieu, distance, difficulté. */
 @container (max-width: 719px) {
   .liste-table {

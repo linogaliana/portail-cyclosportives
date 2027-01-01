@@ -1,5 +1,12 @@
 # Cyclosportives 2027
 
+[![Site](https://img.shields.io/badge/site-cyclo.linogaliana.fr-ffd21f)](https://cyclo.linogaliana.fr)
+[![Mise en ligne](https://github.com/linogaliana/portail-cyclosportives/actions/workflows/pages.yml/badge.svg?branch=main)](https://github.com/linogaliana/portail-cyclosportives/actions/workflows/pages.yml)
+[![Tests](https://github.com/linogaliana/portail-cyclosportives/actions/workflows/tests.yml/badge.svg?branch=dev)](https://github.com/linogaliana/portail-cyclosportives/actions/workflows/tests.yml)
+[![Version](https://img.shields.io/github/v/tag/linogaliana/portail-cyclosportives?label=version&color=16181d)](CHANGELOG.md)
+![Python 3.12+](https://img.shields.io/badge/python-3.12%2B-3776ab?logo=python&logoColor=white)
+![React 19](https://img.shields.io/badge/react-19-61dafb?logo=react&logoColor=black)
+
 Toutes les cyclosportives françaises de 2027 réunies au même endroit, pour choisir ses courses de la saison.
 
 **➜ [cyclo.linogaliana.fr](https://cyclo.linogaliana.fr)**

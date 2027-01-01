@@ -17,6 +17,7 @@ Rules for the data:
 ## Git
 
 - **Never merge or push to `main`** outside a release: every push to `main` deploys the dashboard (`pages.yml`) and publishes the Docker image (`docker.yml`). Finished branches are merged into `dev`.
+- **Never push without the user's explicit approval**, whatever the branch, `dev` included. Commit and merge into `dev` locally, then ask. An approval covers one push, not the following ones.
 - **Releases** happen only when the user asks: add a `CHANGELOG.md` entry, merge `dev` into `main`, tag `vX.Y.Z`.
 - **No agent attribution**: no `Co-Authored-By` trailer or "Generated with ..." in commits or pull requests.
 - **Work in a worktree**, never in the main checkout: `git worktree add .claude/worktrees/<branch> -b <branch> dev` (`.claude/` is gitignored). One worktree per subagent. Never use `git stash`.

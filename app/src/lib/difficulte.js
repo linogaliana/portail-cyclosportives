@@ -1,13 +1,29 @@
 // Classes de difficulté : définies une seule fois, réutilisées partout.
+// Couleurs définies dans tokens.css, pour les deux thèmes.
 export const CLASSES = [
-  { id: "moins-de-10", libelle: "< 10", fond: "#f0928a", texte: "#16181d" },
-  { id: "10-13", libelle: "10 à 13", fond: "#cf3a36", texte: "#ffffff" },
-  { id: "13-16", libelle: "13 à 16", fond: "#98182a", texte: "#ffffff" },
-  { id: "16-plus", libelle: "16 et plus", fond: "#520b17", texte: "#ffffff" },
+  {
+    id: "moins-de-10",
+    libelle: "< 10",
+    fond: "var(--diff-1)",
+    texte: "var(--diff-1-texte)",
+  },
+  {
+    id: "10-13",
+    libelle: "10 à 13",
+    fond: "var(--diff-2)",
+    texte: "var(--diff-2-texte)",
+  },
+  { id: "13-16", libelle: "13 à 16", fond: "var(--diff-3)", texte: "#ffffff" },
+  {
+    id: "16-plus",
+    libelle: "16 et plus",
+    fond: "var(--diff-4)",
+    texte: "#ffffff",
+  },
   {
     id: "non-renseignee",
     libelle: "non renseignée",
-    fond: "#8f949d",
+    fond: "var(--diff-0)",
     texte: "#16181d",
   },
 ];

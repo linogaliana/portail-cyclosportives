@@ -9,7 +9,7 @@
   overflow: visible;
 }
 .minicarte-region {
-  fill: #e9e9e4;
+  fill: var(--region);
   stroke: var(--fond);
   stroke-width: 1;
   stroke-linejoin: round;
@@ -22,11 +22,11 @@
 }
 .minicarte-halo {
   fill: var(--jaune);
-  stroke: var(--encre);
+  stroke: var(--sur-jaune);
   stroke-width: 1.5;
 }
 .minicarte-pastille {
-  stroke: var(--fond);
+  stroke: var(--contour);
   stroke-width: 1.5;
 }
 .minicarte-bulle {

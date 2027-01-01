@@ -92,7 +92,7 @@
   padding-inline: 0.3rem;
   border-radius: 99px;
   background: var(--jaune);
-  color: var(--encre);
+  color: var(--sur-jaune);
   font: 700 0.875rem/1 var(--titre);
   font-variant-numeric: tabular-nums;
 }
@@ -157,7 +157,7 @@
   right: 0;
   max-height: calc(100dvh - var(--barre));
   overflow-y: auto;
-  background: var(--fond);
+  background: var(--fond-eleve);
   box-shadow: var(--ombre);
   border-bottom: 1px solid var(--trait);
 }
@@ -317,6 +317,7 @@
   width: 0.8rem;
   height: 0.8rem;
   border-radius: 50%;
+  outline: 1px solid var(--lisere);
 }
 .filtres-puce[aria-pressed="true"] .filtres-point {
   box-shadow: 0 0 0 2px var(--fond);
@@ -437,4 +438,7 @@
 /* Barre à une rangée (4.5rem, tokens.css) ; avec des filtres actifs, la ligne d'étiquettes s'ajoute. */
 :root:has(.filtres-actifs) {
   --barre: 7.4rem;
+}
+:root[data-theme="dark"] .filtres-recherche input::placeholder {
+  color: var(--encre-2);
 }

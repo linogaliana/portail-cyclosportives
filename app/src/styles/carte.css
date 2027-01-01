@@ -22,7 +22,7 @@
   pointer-events: none;
   padding: 0.5rem 0.75rem;
   border-radius: 8px;
-  background: var(--fond);
+  background: var(--fond-eleve);
   box-shadow: var(--ombre);
   font-size: 0.9375rem;
 }
@@ -44,6 +44,7 @@
   width: 0.8rem;
   height: 0.8rem;
   border-radius: 50%;
+  outline: 1px solid var(--lisere);
 }
 .carte-zone .carte-leaflet {
   width: 100%;
@@ -53,7 +54,7 @@
 }
 /* Fond atténué pour faire ressortir les marqueurs. */
 .carte-zone .leaflet-tile-pane {
-  filter: grayscale(1) contrast(0.75) brightness(1.18);
+  filter: var(--filtre-tuiles);
 }
 /* Bulle : texte à gauche, mini calendrier à droite (téléphone : empilés). */
 .carte-zone .leaflet-tooltip.carte-bulle {
@@ -66,7 +67,7 @@
   padding: 0.6rem 0.75rem;
   border: 0;
   border-radius: var(--rayon);
-  background: var(--fond);
+  background: var(--fond-eleve);
   color: var(--encre);
   box-shadow: var(--ombre);
   font-size: 0.9375rem;
@@ -74,6 +75,10 @@
 }
 .carte-zone .carte-bulle::before {
   display: none;
+}
+/* Sombre : la flèche de Leaflet ne doit pas rester blanche. */
+:root[data-theme="dark"] .carte-zone .leaflet-tooltip::before {
+  border-color: transparent;
 }
 .carte-bulle-texte {
   display: grid;
@@ -100,7 +105,7 @@
   height: 40px;
   border-radius: 0;
   border-bottom: 1px solid var(--trait);
-  background: var(--fond);
+  background: var(--fond-eleve);
   color: var(--encre);
   font: 500 1.375rem/40px var(--texte);
 }
@@ -115,6 +120,13 @@
 }
 .carte-zone .leaflet-control-attribution {
   font-size: 13px;
+}
+:root[data-theme="dark"] .carte-zone .leaflet-control-attribution {
+  background: var(--fond-eleve);
+  color: var(--encre-2);
+}
+:root[data-theme="dark"] .carte-zone .leaflet-control-attribution a {
+  color: var(--encre);
 }
 .carte-note {
   padding-top: 0.5rem;

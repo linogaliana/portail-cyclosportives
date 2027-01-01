@@ -1,5 +1,7 @@
 # Portail cyclosportives
 
+Site : <https://cyclo.linogaliana.fr>
+
 Explorer les cyclosportives françaises de 2027 sur un calendrier, une carte et une liste, avec des filtres communs (région, mois, difficulté, distance).
 
 Données : [velo-cyclosport.com](https://www.velo-cyclosport.com/agenda/cyclosportives-2027.html). Départements et régions : [geo.api.gouv.fr](https://geo.api.gouv.fr).
@@ -42,4 +44,13 @@ uv run pytest            # collecte et export
 cd app && npm test       # filtres, données publiées et interface
 ```
 
-GitHub les lance à chaque pull request et à chaque push sur `dev`.
+GitHub les lance à chaque pull request, à chaque push sur `dev` et avant chaque déploiement.
+
+## Déploiement
+
+Chaque push sur `main` publie le site sur GitHub Pages ([`pages.yml`](.github/workflows/pages.yml)), si les tests passent. Le site publié reprend le fichier `cyclosportives.json` versionné : le déploiement ne relance pas la collecte.
+
+À régler une seule fois :
+
+1. dans le DNS de `linogaliana.fr`, un enregistrement `CNAME` de `cyclo` vers `linogaliana.github.io.` ;
+2. dans **Settings > Pages** du dépôt, **Source** sur « GitHub Actions » et **Custom domain** sur `cyclo.linogaliana.fr`, puis **Enforce HTTPS** une fois le certificat émis.

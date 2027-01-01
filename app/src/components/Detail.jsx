@@ -97,6 +97,22 @@ export default function Detail({ epreuve, onVoirCarte, onFermer }) {
             />
           </svg>
         </button>
+        <button
+          type="button"
+          className="detail-agenda"
+          aria-label="Ajouter à mon agenda"
+          title="Ajouter à mon agenda"
+          onClick={() => telechargerICS(e)}
+        >
+          <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true">
+            <path
+              d="M4 5.5h16v15H4zM4 10h16M8 2.5v5M16 2.5v5M12 12.5v5.5M9.25 15.25h5.5"
+              fill="none"
+              stroke="currentColor"
+              strokeWidth="2"
+            />
+          </svg>
+        </button>
         <p className="detail-jour">{dateLongue(e.date)}</p>
         <h2 className="detail-nom">{e.nom}</h2>
         {lieu && <p>{lieu}</p>}
@@ -152,13 +168,6 @@ export default function Detail({ epreuve, onVoirCarte, onFermer }) {
               Site officiel
             </a>
           )}
-          <button
-            type="button"
-            className="detail-bouton"
-            onClick={() => telechargerICS(e)}
-          >
-            Ajouter à mon agenda
-          </button>
           {localisee && (
             <button
               type="button"
